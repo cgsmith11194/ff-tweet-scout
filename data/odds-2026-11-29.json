@@ -1,0 +1,117 @@
+{
+ "captured_at": "2026-11-29",
+ "games": [
+  {
+   "game": "NE @ LAC",
+   "date": "2026-11-29T21:05Z",
+   "spread": null,
+   "over_under": null,
+   "provider": null
+  },
+  {
+   "game": "WSH @ ARI",
+   "date": "2026-11-29T21:25Z",
+   "spread": null,
+   "over_under": null,
+   "provider": null
+  },
+  {
+   "game": "SEA @ SF",
+   "date": "2026-11-29T21:25Z",
+   "spread": null,
+   "over_under": null,
+   "provider": null
+  },
+  {
+   "game": "NO @ CIN",
+   "date": "2026-11-29T18:00Z",
+   "spread": null,
+   "over_under": null,
+   "provider": null
+  },
+  {
+   "game": "NYG @ IND",
+   "date": "2026-11-29T18:00Z",
+   "spread": null,
+   "over_under": null,
+   "provider": null
+  },
+  {
+   "game": "NYJ @ MIA",
+   "date": "2026-11-29T18:00Z",
+   "spread": null,
+   "over_under": null,
+   "provider": null
+  },
+  {
+   "game": "ATL @ MIN",
+   "date": "2026-11-29T18:00Z",
+   "spread": null,
+   "over_under": null,
+   "provider": null
+  },
+  {
+   "game": "TEN @ JAX",
+   "date": "2026-11-29T18:00Z",
+   "spread": null,
+   "over_under": null,
+   "provider": null
+  },
+  {
+   "game": "BAL @ HOU",
+   "date": "2026-11-29T18:00Z",
+   "spread": null,
+   "over_under": null,
+   "provider": null
+  },
+  {
+   "game": "LV @ CLE",
+   "date": "2026-11-30T01:20Z",
+   "spread": "CLE -5.5",
+   "over_under": 38.5,
+   "provider": "Draft Kings"
+  },
+  {
+   "game": "GB @ LAR",
+   "date": "2026-11-26T01:00Z",
+   "spread": null,
+   "over_under": null,
+   "provider": null
+  },
+  {
+   "game": "CHI @ DET",
+   "date": "2026-11-26T18:00Z",
+   "spread": null,
+   "over_under": null,
+   "provider": null
+  },
+  {
+   "game": "PHI @ DAL",
+   "date": "2026-11-26T21:30Z",
+   "spread": null,
+   "over_under": null,
+   "provider": null
+  },
+  {
+   "game": "KC @ BUF",
+   "date": "2026-11-27T01:20Z",
+   "spread": null,
+   "over_under": null,
+   "provider": null
+  },
+  {
+   "game": "DEN @ PIT",
+   "date": "2026-11-27T20:00Z",
+   "spread": null,
+   "over_under": null,
+   "provider": null
+  },
+  {
+   "game": "CAR @ TB",
+   "date": "2026-12-01T01:15Z",
+   "spread": "TB -3",
+   "over_under": 43.5,
+   "provider": "Draft Kings"
+  }
+ ]
+}
