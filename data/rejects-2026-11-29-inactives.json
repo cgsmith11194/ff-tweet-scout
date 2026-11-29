@@ -1,0 +1,544 @@
+{
+ "generated_at": "2026-11-29T22:45:59.251786+00:00",
+ "window": {
+  "since": "2026-11-29",
+  "until": "2026-11-30",
+  "days": 0.292
+ },
+ "counts": {
+  "raw": 570,
+  "unique": 105,
+  "kept": 47,
+  "kills": {
+   "low_score": 55,
+   "out_of_window": 465,
+   "reply": 2,
+   "retweet": 1
+  }
+ },
+ "note": "Every collected tweet that did not make candidates, with reason. Near-full text kept (2000-char cap) as a corpus for later league-wide analysis; raw Apify datasets also persist ~1 week in the console.",
+ "rejects": [
+  {
+   "id": "2127125403521229178",
+   "url": "https://x.com/MySportsUpdate/status/2127125403521229178",
+   "handle": "MySportsUpdate",
+   "reason": "low_score(analysis_hype)",
+   "score": 24.7,
+   "likes": 2282,
+   "text": "Tyler Shough clearly has a throwing-shoulder injury, and the #Saints left him in. He threw three straight passes while grimacing each time after each throw.\n\nHe finally just took himself out."
+  },
+  {
+   "id": "2127141946233864643",
+   "url": "https://x.com/MySportsUpdate/status/2127141946233864643",
+   "handle": "MySportsUpdate",
+   "reason": "low_score(analysis_hype)",
+   "score": 24.5,
+   "likes": 2477,
+   "text": "The #Giants have a punt returner and his name is Xavier Gipson. A miracle! https://t.co/eEat0Mjw45"
+  },
+  {
+   "id": "2127113872700014713",
+   "url": "https://x.com/MySportsUpdate/status/2127113872700014713",
+   "handle": "MySportsUpdate",
+   "reason": "low_score(analysis_hype)",
+   "score": 24.4,
+   "likes": 2884,
+   "text": "Your weekly \u201cI can\u2019t believe they called that\u201d roughing-the-passer call in the NFL. https://t.co/Pwr4vn7Hk3"
+  },
+  {
+   "id": "2127150974049423366",
+   "url": "https://x.com/Ihartitz/status/2127150974049423366",
+   "handle": "Ihartitz",
+   "reason": "low_score(analysis_hype)",
+   "score": 24.2,
+   "likes": 376,
+   "text": "Ravens 0-3 with losses to the Chargers, Panthers and Texans since this"
+  },
+  {
+   "id": "2127128823372083655",
+   "url": "https://x.com/Ihartitz/status/2127128823372083655",
+   "handle": "Ihartitz",
+   "reason": "low_score(analysis_hype)",
+   "score": 23.6,
+   "likes": 55,
+   "text": "Bengals haven't drafted a running back earlier than Round 4 in 10 years https://t.co/Y0ONhrpYsU"
+  },
+  {
+   "id": "2127115543547453657",
+   "url": "https://x.com/MikeClayNFL/status/2127115543547453657",
+   "handle": "MikeClayNFL",
+   "reason": "low_score(analysis_hype)",
+   "score": 22.9,
+   "likes": 45,
+   "text": "Midway through the 2nd quarter, Chris Rodriguez has 3 (THREE) touchdowns."
+  },
+  {
+   "id": "2127126733149417821",
+   "url": "https://x.com/Ihartitz/status/2127126733149417821",
+   "handle": "Ihartitz",
+   "reason": "low_score(analysis_hype)",
+   "score": 22.8,
+   "likes": 328,
+   "text": "Travis Etienne with four carries inside the five-yard line today for -2 yards and 0 TD"
+  },
+  {
+   "id": "2127157397596610909",
+   "url": "https://x.com/UnderdogNFL/status/2127157397596610909",
+   "handle": "UnderdogNFL",
+   "reason": "low_score(analysis_hype)",
+   "score": 22.6,
+   "likes": 100,
+   "text": "Will Anderson Jr. (eye) went to local hospital for evaluation."
+  },
+  {
+   "id": "2127148101131718778",
+   "url": "https://x.com/Ihartitz/status/2127148101131718778",
+   "handle": "Ihartitz",
+   "reason": "low_score(analysis_hype)",
+   "score": 22.4,
+   "likes": 455,
+   "text": "Carnell Tate up to 68 yards per game this season just ahead of Nico Collins, Luther Burden and Justin Jefferson"
+  },
+  {
+   "id": "2127104190413734045",
+   "url": "https://x.com/BenjaminSolak/status/2127104190413734045",
+   "handle": "BenjaminSolak",
+   "reason": "low_score(analysis_hype)",
+   "score": 22.0,
+   "likes": 581,
+   "text": "Malachi Fields is such a quality player. Does everything the Giants ask of him well + has the athleticism to grow into a higher volume target."
+  },
+  {
+   "id": "2127142272361767282",
+   "url": "https://x.com/Ihartitz/status/2127142272361767282",
+   "handle": "Ihartitz",
+   "reason": "low_score(analysis_hype)",
+   "score": 21.6,
+   "likes": 51,
+   "text": "Players with a punt return and rushing touchdown in the same game over the past 15 years:\n\nDarren Sproles\nTavon Austin\nDevin Hester\n...\nXavier Gipson"
+  },
+  {
+   "id": "2127125221186388411",
+   "url": "https://x.com/Ihartitz/status/2127125221186388411",
+   "handle": "Ihartitz",
+   "reason": "low_score(analysis_hype)",
+   "score": 20.9,
+   "likes": 334,
+   "text": "Tyler Shough actively holding his injured shoulder after every pass.\n\nMeanwhile Kellen Moore seen on the sideline giving Audric Estime a foot massage."
+  },
+  {
+   "id": "2127171553595191363",
+   "url": "https://x.com/UnderdogNFL/status/2127171553595191363",
+   "handle": "UnderdogNFL",
+   "reason": "low_score(analysis_hype)",
+   "score": 20.5,
+   "likes": 95,
+   "text": "Last five WRs with multiple 140+ receiving yard games during rookie season:\n\nCarnell Tate\nPuka Nacua\nTank Dell\nJa\u2019Marr Chase\nJustin Jefferson https://t.co/kWPUjeFkC4"
+  },
+  {
+   "id": "2127124227061137807",
+   "url": "https://x.com/Patriots/status/2127124227061137807",
+   "handle": "Patriots",
+   "reason": "low_score(analysis_hype)",
+   "score": 20.3,
+   "likes": 336,
+   "text": "Patriots inactives for NE vs. LAC. https://t.co/6Vzz1M1e9m"
+  },
+  {
+   "id": "2127159653473599576",
+   "url": "https://x.com/UnderdogNFL/status/2127159653473599576",
+   "handle": "UnderdogNFL",
+   "reason": "low_score(analysis_hype)",
+   "score": 20.2,
+   "likes": 143,
+   "text": "Status alert: Zach Charbonnet headed to locker room Sunday."
+  },
+  {
+   "id": "2127164245443850650",
+   "url": "https://x.com/BenjaminSolak/status/2127164245443850650",
+   "handle": "BenjaminSolak",
+   "reason": "low_score(analysis_hype)",
+   "score": 19.9,
+   "likes": 44,
+   "text": "Special tackle-breaking from Tyler Allgeier in space. Turns a behind-the-LOS checkdown (after QB fell over!) into a 13-yard TD catch-and-run. \n\nGood player!"
+  },
+  {
+   "id": "2127169289606299862",
+   "url": "https://x.com/Ihartitz/status/2127169289606299862",
+   "handle": "Ihartitz",
+   "reason": "low_score(analysis_hype)",
+   "score": 19.5,
+   "likes": 67,
+   "text": "This was a 5-yard running into the kicker penalty instead of a 15-yard roughing call because the punter was still technically breathing after the play"
+  },
+  {
+   "id": "2127157125361312084",
+   "url": "https://x.com/UnderdogNFL/status/2127157125361312084",
+   "handle": "UnderdogNFL",
+   "reason": "low_score(analysis_hype)",
+   "score": 19.4,
+   "likes": 89,
+   "text": "Status alert: Treylon Burks carted to locker room Sunday."
+  },
+  {
+   "id": "2127164498406510987",
+   "url": "https://x.com/UnderdogNFL/status/2127164498406510987",
+   "handle": "UnderdogNFL",
+   "reason": "low_score(analysis_hype)",
+   "score": 18.9,
+   "likes": 100,
+   "text": "Status alert: Zach Charbonnet (shoulder) has returned to Sunday's game."
+  },
+  {
+   "id": "2127070337309258084",
+   "url": "https://x.com/CoopAFiasco/status/2127070337309258084",
+   "handle": "CoopAFiasco",
+   "reason": "low_score(analysis_hype)",
+   "score": 18.9,
+   "likes": 0,
+   "text": "Fantasy Football Week 12 Start/Sit, Best Bets &amp; DFS Picks &amp; NFL Inactives https://t.co/gMeqlmsH4c"
+  },
+  {
+   "id": "2127158744262095014",
+   "url": "https://x.com/UnderdogNFL/status/2127158744262095014",
+   "handle": "UnderdogNFL",
+   "reason": "low_score(analysis_hype)",
+   "score": 18.7,
+   "likes": 83,
+   "text": "David Bailey said he's confident his knee will be fine, via @ZackBlatt."
+  },
+  {
+   "id": "2127144853238927576",
+   "url": "https://x.com/UnderdogNFL/status/2127144853238927576",
+   "handle": "UnderdogNFL",
+   "reason": "low_score(analysis_hype)",
+   "score": 18.7,
+   "likes": 71,
+   "text": "Status alert: Brenton Strange (concussion) won't return Sunday."
+  },
+  {
+   "id": "2127095660336025717",
+   "url": "https://x.com/LateRoundQB/status/2127095660336025717",
+   "handle": "LateRoundQB",
+   "reason": "low_score(analysis_hype)",
+   "score": 18.5,
+   "likes": 394,
+   "text": "https://t.co/Fc0lVaBEVb"
+  },
+  {
+   "id": "2127149318779855263",
+   "url": "https://x.com/Ihartitz/status/2127149318779855263",
+   "handle": "Ihartitz",
+   "reason": "low_score(analysis_hype)",
+   "score": 18.2,
+   "likes": 128,
+   "text": "CJ Stroud with back-to-back deep ball DIMES to Nico Collins with the game (season?) on the line in OT. Great day to be great!"
+  },
+  {
+   "id": "2127166622863704195",
+   "url": "https://x.com/UnderdogNFL/status/2127166622863704195",
+   "handle": "UnderdogNFL",
+   "reason": "low_score(analysis_hype)",
+   "score": 18.1,
+   "likes": 47,
+   "text": "Status alert: Treylon Burks (hip) has returned to Sunday's game."
+  },
+  {
+   "id": "2127161214673244340",
+   "url": "https://x.com/UnderdogNFL/status/2127161214673244340",
+   "handle": "UnderdogNFL",
+   "reason": "low_score(analysis_hype)",
+   "score": 18.1,
+   "likes": 306,
+   "text": "Kirk Cousins brought Georgia pound cake he received from Falcons\u2019 equipment staff to his postgame presser, via @LindseyThiry: https://t.co/HFBIAZwFKH"
+  },
+  {
+   "id": "2127146596647252112",
+   "url": "https://x.com/Ihartitz/status/2127146596647252112",
+   "handle": "Ihartitz",
+   "reason": "low_score(analysis_hype)",
+   "score": 18.0,
+   "likes": 306,
+   "text": "Chase Brown scored more fantasy points than Ja'Marr Chase today"
+  },
+  {
+   "id": "2127135150475743693",
+   "url": "https://x.com/Ihartitz/status/2127135150475743693",
+   "handle": "Ihartitz",
+   "reason": "low_score(analysis_hype)",
+   "score": 17.2,
+   "likes": 191,
+   "text": "Let's add Drew Mestemaker to this Falcons offense and see what happens"
+  },
+  {
+   "id": "2127152758172037208",
+   "url": "https://x.com/BenjaminSolak/status/2127152758172037208",
+   "handle": "BenjaminSolak",
+   "reason": "low_score(analysis_hype)",
+   "score": 17.2,
+   "likes": 68,
+   "text": "Julian Love just anticipated and drove on a Mac Jones throw so well that he well overran it and couldn't get a hand on it.\n\nJosh Jobe also anticipated it and undercut it but failed to catch it with Julian Love flashing in front of him."
+  },
+  {
+   "id": "2127164794914386414",
+   "url": "https://x.com/Ihartitz/status/2127164794914386414",
+   "handle": "Ihartitz",
+   "reason": "low_score(analysis_hype)",
+   "score": 16.9,
+   "likes": 151,
+   "text": "Yes officer I\u2019d like to report a dead body https://t.co/155wG3sxBY"
+  },
+  {
+   "id": "2127171105206985160",
+   "url": "https://x.com/Ihartitz/status/2127171105206985160",
+   "handle": "Ihartitz",
+   "reason": "low_score(analysis_hype)",
+   "score": 16.6,
+   "likes": 122,
+   "text": "Why doesn't Mac Jones just follow the system"
+  },
+  {
+   "id": "2127094618344886727",
+   "url": "https://x.com/nflrums/status/2127094618344886727",
+   "handle": "nflrums",
+   "reason": "low_score(analysis_hype)",
+   "score": 16.4,
+   "likes": 640,
+   "text": "\ud83d\udea8 49ers Mike Evans will play today.\n\nMac Jones will have his number 1 WR https://t.co/HUOc9qkqJO"
+  },
+  {
+   "id": "2127089016072020239",
+   "url": "https://x.com/CoopAFiasco/status/2127089016072020239",
+   "handle": "CoopAFiasco",
+   "reason": "low_score(analysis_hype)",
+   "score": 16.2,
+   "likes": 1,
+   "text": "With so many moving parts in terms of injuries, weather, QB changes etc, I did one last update to the tight end rankings.\n\nBrock Bowers is unlikely to play so make sure you have a pivot.\n\nhttps://t.co/ve6Zvg88Vu"
+  },
+  {
+   "id": "2127137894527643975",
+   "url": "https://x.com/BenjaminSolak/status/2127137894527643975",
+   "handle": "BenjaminSolak",
+   "reason": "low_score(analysis_hype)",
+   "score": 16.1,
+   "likes": 99,
+   "text": "Starting TE Brenton Strange now down after hitting his head hard on the turf"
+  },
+  {
+   "id": "2127169034831679852",
+   "url": "https://x.com/BenjaminSolak/status/2127169034831679852",
+   "handle": "BenjaminSolak",
+   "reason": "low_score(analysis_hype)",
+   "score": 15.9,
+   "likes": 91,
+   "text": "Kyle,,,just go for it"
+  },
+  {
+   "id": "2127132789548212593",
+   "url": "https://x.com/Ihartitz/status/2127132789548212593",
+   "handle": "Ihartitz",
+   "reason": "low_score(analysis_hype)",
+   "score": 14.2,
+   "likes": 34,
+   "text": "What a route Dalton Schultz!\n\n https://t.co/Ma2bOoAo2U"
+  },
+  {
+   "id": "2127098688166367490",
+   "url": "https://x.com/ffdataroma/status/2127098688166367490",
+   "handle": "ffdataroma",
+   "reason": "low_score(analysis_hype)",
+   "score": 14.0,
+   "likes": 23,
+   "text": "It\u2019s gotta be a bit at this point"
+  },
+  {
+   "id": "2127151985078022184",
+   "url": "https://x.com/CoopAFiasco/status/2127151985078022184",
+   "handle": "CoopAFiasco",
+   "reason": "low_score(analysis_hype)",
+   "score": 14.0,
+   "likes": 6,
+   "text": "Greg Dulcich touchdown https://t.co/CfV43sP3N8"
+  },
+  {
+   "id": "2127143766150795494",
+   "url": "https://x.com/CoopAFiasco/status/2127143766150795494",
+   "handle": "CoopAFiasco",
+   "reason": "low_score(analysis_hype)",
+   "score": 14.0,
+   "likes": 6,
+   "text": "Colts today https://t.co/0RjCCBdPRx"
+  },
+  {
+   "id": "2127070515105825128",
+   "url": "https://x.com/CoopAFiasco/status/2127070515105825128",
+   "handle": "CoopAFiasco",
+   "reason": "low_score(analysis_hype)",
+   "score": 14.0,
+   "likes": 3,
+   "text": "LIVE TIME! Get those questions in and we'll hit em"
+  },
+  {
+   "id": "2127090973092270375",
+   "url": "https://x.com/MikeClayNFL/status/2127090973092270375",
+   "handle": "MikeClayNFL",
+   "reason": "low_score(analysis_hype)",
+   "score": 14.0,
+   "likes": 11,
+   "text": "\ud83d\ude4f\ud83d\ude4f\ud83d\ude4f"
+  },
+  {
+   "id": "2127129465407017237",
+   "url": "https://x.com/nwagoner/status/2127129465407017237",
+   "handle": "nwagoner",
+   "reason": "low_score(analysis_hype)",
+   "score": 11.8,
+   "likes": 84,
+   "text": "#49ers inactives vs. Seahawks: \n\nQB Brock Purdy (ankle)\nWR Jordan Watkins (groin)\nOL Enrique Cruz Jr. \nDE Khalid Kareem \nCB Ephesians Prysock"
+  },
+  {
+   "id": "2127130029767471552",
+   "url": "https://x.com/Coach_Yac/status/2127130029767471552",
+   "handle": "Coach_Yac",
+   "reason": "low_score(analysis_hype)",
+   "score": 6.1,
+   "likes": 954,
+   "text": "Dre Greenlaw is ACTIVE for today\u2019s game against the Seahawks https://t.co/8uTR3SZaun"
+  },
+  {
+   "id": "2127085201402855710",
+   "url": "https://x.com/Coach_Yac/status/2127085201402855710",
+   "handle": "Coach_Yac",
+   "reason": "low_score(analysis_hype)",
+   "score": 5.5,
+   "likes": 700,
+   "text": "Mike Evans (Achilles) is officially ACTIVE for today\u2019s game against the Seahawks, per @AdamSchefter https://t.co/2KaC4kEiVW"
+  },
+  {
+   "id": "2127079752280273242",
+   "url": "https://x.com/MiamiDolphins/status/2127079752280273242",
+   "handle": "MiamiDolphins",
+   "reason": "low_score(analysis_hype)",
+   "score": 3.6,
+   "likes": 184,
+   "text": "Inactives for #NYJvsMIA https://t.co/urR9vq5sJS"
+  },
+  {
+   "id": "2127078455632187850",
+   "url": "https://x.com/nick_underhill/status/2127078455632187850",
+   "handle": "nick_underhill",
+   "reason": "low_score(analysis_hype)",
+   "score": 3.4,
+   "likes": 194,
+   "text": "Inactives:\nTaliese Fuaga\nJuwan Johnson\nNathan Shepherd\nZach Wilson\nCJ Donaldson \nAsim Richards"
+  },
+  {
+   "id": "2127077635213983851",
+   "url": "https://x.com/HoustonTexans/status/2127077635213983851",
+   "handle": "HoustonTexans",
+   "reason": "low_score(analysis_hype)",
+   "score": 3.1,
+   "likes": 137,
+   "text": "Our inactives for #BALvsHOU \u2b07\ufe0f https://t.co/wFOBykOo3w"
+  },
+  {
+   "id": "2127078183686000726",
+   "url": "https://x.com/AtlantaFalcons/status/2127078183686000726",
+   "handle": "AtlantaFalcons",
+   "reason": "low_score(analysis_hype)",
+   "score": 3.0,
+   "likes": 126,
+   "text": "Full list of today's inactives \n\nhttps://t.co/9vKuO4xKwj https://t.co/fZknqy9Tqu"
+  },
+  {
+   "id": "2127077867431362927",
+   "url": "https://x.com/AaronWilson_NFL/status/2127077867431362927",
+   "handle": "AaronWilson_NFL",
+   "reason": "low_score(analysis_hype)",
+   "score": 2.9,
+   "likes": 73,
+   "text": "#Texans inactives: Blake Fisher, Nate Thomas, Danielle Hunter, Kayshon Boutte, Keylan Rutledge, Brevin Jordan.\nNext men up; Jadeveon Clowney, Febechi Nwaiwu\nRight tackle is Braden Smith https://t.co/iPoSPjyYN3"
+  },
+  {
+   "id": "2127077651227779136",
+   "url": "https://x.com/nyjets/status/2127077651227779136",
+   "handle": "nyjets",
+   "reason": "low_score(analysis_hype)",
+   "score": 2.8,
+   "likes": 113,
+   "text": "Inactives for #NYJvsMIA"
+  },
+  {
+   "id": "2127078359796437400",
+   "url": "https://x.com/MiaOBrienTV/status/2127078359796437400",
+   "handle": "MiaOBrienTV",
+   "reason": "low_score(analysis_hype)",
+   "score": 2.2,
+   "likes": 94,
+   "text": "#Jaguars inactives vs #Titans\n\nWR Parker Washington\nRB Bhayshul Tuten\nS Jalen Huskey\nDE Danny Striggow\nDT Matt Dickerson\nDT Albert Regis\n\nWesley Williams active for second straight game; CJ Williams with his second NFL game"
+  },
+  {
+   "id": "2127135580530385372",
+   "url": "https://x.com/BenjaminSolak/status/2127135580530385372",
+   "handle": "BenjaminSolak",
+   "reason": "low_score(cold_water)",
+   "score": 22.0,
+   "likes": 723,
+   "text": "Jaguars, who lost WR Parker Washington to a practice injury this week of unknown intensity, have lost LT Walker Little (who was already in as LT2) and CB Jarrian Jones to injuries today.\n\nJacksonville starting to accumulate injuries at the wrong time."
+  },
+  {
+   "id": "2127138538206671088",
+   "url": "https://x.com/BenjaminSolak/status/2127138538206671088",
+   "handle": "BenjaminSolak",
+   "reason": "low_score(cold_water)",
+   "score": 19.4,
+   "likes": 653,
+   "text": "Potentially the single worst quarterback play of the season there from Michael Penix in the pocket"
+  },
+  {
+   "id": "2127140495281295511",
+   "url": "https://x.com/Ihartitz/status/2127140495281295511",
+   "handle": "Ihartitz",
+   "reason": "low_score(cold_water)",
+   "score": 19.3,
+   "likes": 619,
+   "text": "Travis Etienne has now been tackled at the one-yard line and did NOT score a touchdown on *three* separate drives today"
+  },
+  {
+   "id": "2127089224046490022",
+   "url": "https://x.com/JoshMCallaway/status/2127089224046490022",
+   "handle": "JoshMCallaway",
+   "reason": "low_score(fun)",
+   "score": 3.2,
+   "likes": 185,
+   "text": "One of the biggest plays of the night: PJ Adebawore flushes out Austin Simmons before David Stone cleans it up for a huge sack\n\nPut Missouri behind the chains shortly before the game-clinching fumble\n\nDavid Stone will play in the NFL for a long time\n\n#Sooners: https://t.co/kZIVASYIol"
+  },
+  {
+   "id": "2127149801284288596",
+   "url": "https://x.com/Ihartitz/status/2127149801284288596",
+   "handle": "Ihartitz",
+   "reason": "reply",
+   "score": null,
+   "likes": 26,
+   "text": "(Nico is now ahead after that amazing catch in OT lmao)"
+  },
+  {
+   "id": "2127137203742728582",
+   "url": "https://x.com/BenjaminSolak/status/2127137203742728582",
+   "handle": "BenjaminSolak",
+   "reason": "reply",
+   "score": null,
+   "likes": 115,
+   "text": "(still only 24 years old)"
+  },
+  {
+   "id": "2127102382593249541",
+   "url": "https://x.com/danorlovsky7/status/2127102382593249541",
+   "handle": "danorlovsky7",
+   "reason": "retweet",
+   "score": null,
+   "likes": 246,
+   "text": "RT @matthew_west: There will always be something you could complain about. But there will also always be something to thank God for. So cho\u2026"
+  }
+ ]
+}

@@ -67,9 +67,9 @@
   {
    "game": "LV @ CLE",
    "date": "2026-11-30T01:20Z",
-   "spread": "CLE -5.5",
-   "over_under": 38.5,
-   "provider": "Draft Kings"
+   "spread": "CLE -6",
+   "over_under": 37.5,
+   "provider": "DraftKings"
   },
   {
    "game": "GB @ LAR",
@@ -111,7 +111,7 @@
    "date": "2026-12-01T01:15Z",
    "spread": "TB -3",
    "over_under": 43.5,
-   "provider": "Draft Kings"
+   "provider": "DraftKings"
   }
  ]
 }
