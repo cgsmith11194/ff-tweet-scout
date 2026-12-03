@@ -1,23 +1,22 @@
 [
  {
   "type": "tweet",
-  "id": "2127171553595191363",
-  "url": "https://x.com/UnderdogNFL/status/2127171553595191363",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2127171553595191363",
-  "text": "Last five WRs with multiple 140+ receiving yard games during rookie season:\n\nCarnell Tate\nPuka Nacua\nTank Dell\nJa\u2019Marr Chase\nJustin Jefferson https://t.co/kWPUjeFkC4",
-  "fullText": "Last five WRs with multiple 140+ receiving yard games during rookie season:\n\nCarnell Tate\nPuka Nacua\nTank Dell\nJa\u2019Marr Chase\nJustin Jefferson https://t.co/kWPUjeFkC4",
+  "id": "2128278666321011186",
+  "url": "https://x.com/UnderdogNFL/status/2128278666321011186",
+  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2128278666321011186",
+  "text": "Giants have \"some interest\" in JK Dobbins, per @NYPost_Schwartz.",
+  "fullText": "Giants have \"some interest\" in JK Dobbins, per @NYPost_Schwartz.",
   "source": "",
-  "retweetCount": 8,
-  "replyCount": 8,
-  "likeCount": 95,
-  "quoteCount": 0,
-  "viewCount": 20886,
-  "createdAt": "Sun Nov 29 22:43:13 +0000 2026",
+  "retweetCount": 35,
+  "replyCount": 34,
+  "likeCount": 983,
+  "quoteCount": 23,
+  "viewCount": 145578,
+  "createdAt": "Thu Dec 03 00:02:30 +0000 2026",
   "lang": "en",
-  "bookmarkCount": 2,
+  "bookmarkCount": 26,
   "isReply": false,
-  "conversationId": "2127171553595191363",
-  "possiblySensitive": false,
+  "conversationId": "2128278666321011186",
   "author": {
    "type": "user",
    "userName": "UnderdogNFL",
@@ -32,7 +31,7 @@
    "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
    "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
    "location": "",
-   "followers": 436920,
+   "followers": 437696,
    "following": 12,
    "protected": false,
    "status": "",
@@ -59,899 +58,8 @@
    "favouritesCount": 10,
    "hasCustomTimelines": false,
    "isTranslator": false,
-   "mediaCount": 6598,
-   "statusesCount": 37847,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
-     },
-     "description": "Underdog",
-     "url": {
-      "url": "https://twitter.com/Underdog",
-      "urlType": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel"
-    }
-   },
-   "possiblySensitive": false,
-   "professional": {
-    "category": [],
-    "professional_type": "Business",
-    "rest_id": "2093064754826977383"
-   }
-  },
-  "extendedEntities": {
-   "media": [
-    {
-     "allow_download_status": {
-      "allow_download": true
-     },
-     "display_url": "pic.x.com/kWPUjeFkC4",
-     "expanded_url": "https://x.com/UnderdogNFL/status/2127171553595191363/photo/1",
-     "ext_media_availability": {
-      "status": "Available"
-     },
-     "features": {
-      "large": {
-       "faces": [
-        {
-         "h": 58,
-         "w": 58,
-         "x": 73,
-         "y": 717
-        },
-        {
-         "h": 79,
-         "w": 79,
-         "x": 27,
-         "y": 200
-        }
-       ]
-      },
-      "medium": {
-       "faces": [
-        {
-         "h": 58,
-         "w": 58,
-         "x": 73,
-         "y": 717
-        },
-        {
-         "h": 79,
-         "w": 79,
-         "x": 27,
-         "y": 200
-        }
-       ]
-      },
-      "orig": {
-       "faces": [
-        {
-         "h": 58,
-         "w": 58,
-         "x": 73,
-         "y": 717
-        },
-        {
-         "h": 79,
-         "w": 79,
-         "x": 27,
-         "y": 200
-        }
-       ]
-      },
-      "small": {
-       "faces": [
-        {
-         "h": 43,
-         "w": 43,
-         "x": 55,
-         "y": 541
-        },
-        {
-         "h": 59,
-         "w": 59,
-         "x": 20,
-         "y": 151
-        }
-       ]
-      }
-     },
-     "id_str": "2127171064811704320",
-     "indices": [
-      142,
-      165
-     ],
-     "media_key": "3_2127171064811704320",
-     "media_results": {
-      "result": {
-       "media_key": "3_2127171064811704320"
-      }
-     },
-     "media_url_https": "https://pbs.twimg.com/media/HYU60C6XUAAlaNT.jpg",
-     "original_info": {
-      "focus_rects": [
-       {
-        "h": 504,
-        "w": 900,
-        "x": 0,
-        "y": 355
-       },
-       {
-        "h": 900,
-        "w": 900,
-        "x": 0,
-        "y": 0
-       },
-       {
-        "h": 900,
-        "w": 789,
-        "x": 0,
-        "y": 0
-       },
-       {
-        "h": 900,
-        "w": 450,
-        "x": 0,
-        "y": 0
-       },
-       {
-        "h": 900,
-        "w": 900,
-        "x": 0,
-        "y": 0
-       }
-      ],
-      "height": 900,
-      "width": 900
-     },
-     "sizes": {
-      "large": {
-       "h": 900,
-       "resize": "fit",
-       "w": 900
-      },
-      "medium": {
-       "h": 900,
-       "resize": "fit",
-       "w": 900
-      },
-      "small": {
-       "h": 680,
-       "resize": "fit",
-       "w": 680
-      },
-      "thumb": {
-       "h": 150,
-       "resize": "crop",
-       "w": 150
-      }
-     },
-     "type": "photo",
-     "url": "https://t.co/kWPUjeFkC4"
-    }
-   ]
-  },
-  "card": {},
-  "place": {},
-  "entities": {
-   "media": [
-    {
-     "allow_download_status": {
-      "allow_download": true
-     },
-     "display_url": "pic.x.com/kWPUjeFkC4",
-     "expanded_url": "https://x.com/UnderdogNFL/status/2127171553595191363/photo/1",
-     "ext_media_availability": {
-      "status": "Available"
-     },
-     "features": {
-      "large": {
-       "faces": [
-        {
-         "h": 58,
-         "w": 58,
-         "x": 73,
-         "y": 717
-        },
-        {
-         "h": 79,
-         "w": 79,
-         "x": 27,
-         "y": 200
-        }
-       ]
-      },
-      "medium": {
-       "faces": [
-        {
-         "h": 58,
-         "w": 58,
-         "x": 73,
-         "y": 717
-        },
-        {
-         "h": 79,
-         "w": 79,
-         "x": 27,
-         "y": 200
-        }
-       ]
-      },
-      "orig": {
-       "faces": [
-        {
-         "h": 58,
-         "w": 58,
-         "x": 73,
-         "y": 717
-        },
-        {
-         "h": 79,
-         "w": 79,
-         "x": 27,
-         "y": 200
-        }
-       ]
-      },
-      "small": {
-       "faces": [
-        {
-         "h": 43,
-         "w": 43,
-         "x": 55,
-         "y": 541
-        },
-        {
-         "h": 59,
-         "w": 59,
-         "x": 20,
-         "y": 151
-        }
-       ]
-      }
-     },
-     "id_str": "2127171064811704320",
-     "indices": [
-      142,
-      165
-     ],
-     "media_key": "3_2127171064811704320",
-     "media_results": {
-      "result": {
-       "media_key": "3_2127171064811704320"
-      }
-     },
-     "media_url_https": "https://pbs.twimg.com/media/HYU60C6XUAAlaNT.jpg",
-     "original_info": {
-      "focus_rects": [
-       {
-        "h": 504,
-        "w": 900,
-        "x": 0,
-        "y": 355
-       },
-       {
-        "h": 900,
-        "w": 900,
-        "x": 0,
-        "y": 0
-       },
-       {
-        "h": 900,
-        "w": 789,
-        "x": 0,
-        "y": 0
-       },
-       {
-        "h": 900,
-        "w": 450,
-        "x": 0,
-        "y": 0
-       },
-       {
-        "h": 900,
-        "w": 900,
-        "x": 0,
-        "y": 0
-       }
-      ],
-      "height": 900,
-      "width": 900
-     },
-     "sizes": {
-      "large": {
-       "h": 900,
-       "resize": "fit",
-       "w": 900
-      },
-      "medium": {
-       "h": 900,
-       "resize": "fit",
-       "w": 900
-      },
-      "small": {
-       "h": 680,
-       "resize": "fit",
-       "w": 680
-      },
-      "thumb": {
-       "h": 150,
-       "resize": "crop",
-       "w": 150
-      }
-     },
-     "type": "photo",
-     "url": "https://t.co/kWPUjeFkC4"
-    }
-   ]
-  },
-  "isRetweet": false,
-  "isQuote": false,
-  "media": [
-   "https://pbs.twimg.com/media/HYU60C6XUAAlaNT.jpg"
-  ],
-  "videos": [],
-  "isConversationControlled": false
- },
- {
-  "type": "tweet",
-  "id": "2127170070870937671",
-  "url": "https://x.com/UnderdogNFL/status/2127170070870937671",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2127170070870937671",
-  "text": "JAXON SMITH-NJIGBA 56-YARD TD\n\nhttps://t.co/ymWEMZLHO5",
-  "fullText": "JAXON SMITH-NJIGBA 56-YARD TD\n\nhttps://t.co/ymWEMZLHO5",
-  "source": "",
-  "retweetCount": 60,
-  "replyCount": 22,
-  "likeCount": 701,
-  "quoteCount": 27,
-  "viewCount": 47752,
-  "createdAt": "Sun Nov 29 22:37:20 +0000 2026",
-  "lang": "en",
-  "bookmarkCount": 18,
-  "isReply": false,
-  "conversationId": "2127170070870937671",
-  "possiblySensitive": false,
-  "author": {
-   "type": "user",
-   "userName": "UnderdogNFL",
-   "url": "https://x.com/UnderdogNFL",
-   "twitterUrl": "https://twitter.com/UnderdogNFL",
-   "id": "1449054490062110725",
-   "name": "Underdog NFL",
-   "isVerified": false,
-   "verifiedType": "Business",
-   "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
-   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
-   "location": "",
-   "followers": 436920,
-   "following": 12,
-   "protected": false,
-   "status": "",
-   "canDm": false,
-   "canMediaTag": true,
-   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
-   "entities": {
-    "description": {},
-    "url": {
-     "urls": [
-      {
-       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
-       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
-       "indices": [
-        0,
-        23
-       ],
-       "url": "https://t.co/3wHuxASkII"
-      }
-     ]
-    }
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 10,
-   "hasCustomTimelines": false,
-   "isTranslator": false,
-   "mediaCount": 6598,
-   "statusesCount": 37847,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
-     },
-     "description": "Underdog",
-     "url": {
-      "url": "https://twitter.com/Underdog",
-      "urlType": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel"
-    }
-   },
-   "possiblySensitive": false,
-   "professional": {
-    "category": [],
-    "professional_type": "Business",
-    "rest_id": "2093064754826977383"
-   }
-  },
-  "extendedEntities": {
-   "media": [
-    {
-     "additional_media_info": {
-      "description": "",
-      "embeddable": false,
-      "monetizable": true,
-      "source_user": {
-       "user_results": {
-        "result": {
-         "__typename": "User",
-         "affiliates_highlighted_label": {},
-         "has_graduated_access": true,
-         "id": "VXNlcjoxOTQyNjU1MQ==",
-         "is_blue_verified": true,
-         "legacy": {
-          "blocked_by": false,
-          "blocking": false,
-          "can_dm": false,
-          "can_media_tag": true,
-          "created_at": "Sat Jan 24 01:28:06 +0000 2009",
-          "default_profile": false,
-          "default_profile_image": false,
-          "description": "a Thanksgiving week full of football!",
-          "entities": {
-           "description": {},
-           "url": {
-            "urls": [
-             {
-              "display_url": "linktr.ee/nfl",
-              "expanded_url": "https://linktr.ee/nfl",
-              "indices": [
-               0,
-               23
-              ],
-              "url": "https://t.co/5ianypESib"
-             }
-            ]
-           }
-          },
-          "fast_followers_count": 0,
-          "favourites_count": 4637,
-          "follow_request_sent": false,
-          "followed_by": false,
-          "followers_count": 36923909,
-          "following": false,
-          "friends_count": 2799,
-          "has_custom_timelines": true,
-          "is_translator": false,
-          "listed_count": 52938,
-          "location": "",
-          "media_count": 162754,
-          "muting": false,
-          "name": "NFL",
-          "needs_phone_verification": false,
-          "normal_followers_count": 36923909,
-          "notifications": false,
-          "possibly_sensitive": false,
-          "profile_banner_url": "https://pbs.twimg.com/profile_banners/19426551/1795963022",
-          "profile_image_url_https": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
-          "profile_interstitial_type": "",
-          "protected": false,
-          "screen_name": "NFL",
-          "statuses_count": 312190,
-          "time_zone": "",
-          "translator_type": "regular",
-          "url": "https://t.co/5ianypESib",
-          "utc_offset": 0,
-          "verified": false,
-          "verified_type": "Business",
-          "want_retweets": false,
-          "withheld_description": "",
-          "withheld_scope": ""
-         },
-         "professional": {
-          "category": [
-           {
-            "icon_name": "IconBriefcaseStroke",
-            "id": 1003,
-            "name": "Professional Sports League"
-           }
-          ],
-          "professional_type": "Business",
-          "rest_id": "1559645300599373824"
-         },
-         "profile_image_shape": "Square",
-         "rest_id": "19426551",
-         "super_follow_eligible": false,
-         "super_followed_by": false,
-         "super_following": false,
-         "tipjar_settings": {}
-        }
-       }
-      },
-      "title": ""
-     },
-     "allow_download_status": {
-      "allow_download": false
-     },
-     "display_url": "pic.x.com/ymWEMZLHO5",
-     "expanded_url": "https://x.com/NFL/status/2127169930638545351/video/1",
-     "ext_media_availability": {
-      "status": "Available"
-     },
-     "id_str": "2127169882068561920",
-     "indices": [
-      31,
-      54
-     ],
-     "media_key": "13_2127169882068561920",
-     "media_results": {
-      "result": {
-       "media_key": "13_2127169882068561920"
-      }
-     },
-     "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2127169882068561920/img/qd--5PglQNLgLfsL.jpg",
-     "original_info": {
-      "focus_rects": [],
-      "height": 1080,
-      "width": 1920
-     },
-     "sizes": {
-      "large": {
-       "h": 1080,
-       "resize": "fit",
-       "w": 1920
-      },
-      "medium": {
-       "h": 675,
-       "resize": "fit",
-       "w": 1200
-      },
-      "small": {
-       "h": 383,
-       "resize": "fit",
-       "w": 680
-      },
-      "thumb": {
-       "h": 150,
-       "resize": "crop",
-       "w": 150
-      }
-     },
-     "source_status_id_str": "2127169930638545351",
-     "source_user_id_str": "19426551",
-     "type": "video",
-     "url": "https://t.co/ymWEMZLHO5",
-     "video_info": {
-      "aspect_ratio": [
-       16,
-       9
-      ],
-      "duration_millis": 17740,
-      "variants": [
-       {
-        "content_type": "application/x-mpegURL",
-        "url": "https://video.twimg.com/amplify_video/2127169882068561920/pl/zcSAc49hSg_0wNvJ.m3u8?tag=29&v=7ba"
-       },
-       {
-        "bitrate": 256000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/amplify_video/2127169882068561920/vid/avc1/480x270/C-N6fDhNXeed2UGv.mp4?tag=29"
-       },
-       {
-        "bitrate": 832000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/amplify_video/2127169882068561920/vid/avc1/640x360/K51vNZ4fps4tsSsM.mp4?tag=29"
-       },
-       {
-        "bitrate": 2176000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/amplify_video/2127169882068561920/vid/avc1/1280x720/RM7eP6gALDyVdvjN.mp4?tag=29"
-       },
-       {
-        "bitrate": 10368000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/amplify_video/2127169882068561920/vid/avc1/1920x1080/pNPHy_KVMh0YidLT.mp4?tag=29"
-       }
-      ]
-     }
-    }
-   ]
-  },
-  "card": {
-   "rest_id": "https://t.co/ymWEMZLHO5"
-  },
-  "place": {},
-  "entities": {
-   "media": [
-    {
-     "additional_media_info": {
-      "description": "",
-      "embeddable": false,
-      "monetizable": true,
-      "source_user": {
-       "user_results": {
-        "result": {
-         "__typename": "User",
-         "affiliates_highlighted_label": {},
-         "has_graduated_access": true,
-         "id": "VXNlcjoxOTQyNjU1MQ==",
-         "is_blue_verified": true,
-         "legacy": {
-          "blocked_by": false,
-          "blocking": false,
-          "can_dm": false,
-          "can_media_tag": true,
-          "created_at": "Sat Jan 24 01:28:06 +0000 2009",
-          "default_profile": false,
-          "default_profile_image": false,
-          "description": "a Thanksgiving week full of football!",
-          "entities": {
-           "description": {},
-           "url": {
-            "urls": [
-             {
-              "display_url": "linktr.ee/nfl",
-              "expanded_url": "https://linktr.ee/nfl",
-              "indices": [
-               0,
-               23
-              ],
-              "url": "https://t.co/5ianypESib"
-             }
-            ]
-           }
-          },
-          "fast_followers_count": 0,
-          "favourites_count": 4637,
-          "follow_request_sent": false,
-          "followed_by": false,
-          "followers_count": 36923909,
-          "following": false,
-          "friends_count": 2799,
-          "has_custom_timelines": true,
-          "is_translator": false,
-          "listed_count": 52938,
-          "location": "",
-          "media_count": 162754,
-          "muting": false,
-          "name": "NFL",
-          "needs_phone_verification": false,
-          "normal_followers_count": 36923909,
-          "notifications": false,
-          "possibly_sensitive": false,
-          "profile_banner_url": "https://pbs.twimg.com/profile_banners/19426551/1795963022",
-          "profile_image_url_https": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
-          "profile_interstitial_type": "",
-          "protected": false,
-          "screen_name": "NFL",
-          "statuses_count": 312190,
-          "time_zone": "",
-          "translator_type": "regular",
-          "url": "https://t.co/5ianypESib",
-          "utc_offset": 0,
-          "verified": false,
-          "verified_type": "Business",
-          "want_retweets": false,
-          "withheld_description": "",
-          "withheld_scope": ""
-         },
-         "professional": {
-          "category": [
-           {
-            "icon_name": "IconBriefcaseStroke",
-            "id": 1003,
-            "name": "Professional Sports League"
-           }
-          ],
-          "professional_type": "Business",
-          "rest_id": "1559645300599373824"
-         },
-         "profile_image_shape": "Square",
-         "rest_id": "19426551",
-         "super_follow_eligible": false,
-         "super_followed_by": false,
-         "super_following": false,
-         "tipjar_settings": {}
-        }
-       }
-      },
-      "title": ""
-     },
-     "allow_download_status": {
-      "allow_download": false
-     },
-     "display_url": "pic.x.com/ymWEMZLHO5",
-     "expanded_url": "https://x.com/NFL/status/2127169930638545351/video/1",
-     "ext_media_availability": {
-      "status": "Available"
-     },
-     "id_str": "2127169882068561920",
-     "indices": [
-      31,
-      54
-     ],
-     "media_key": "13_2127169882068561920",
-     "media_results": {
-      "result": {
-       "media_key": "13_2127169882068561920"
-      }
-     },
-     "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2127169882068561920/img/qd--5PglQNLgLfsL.jpg",
-     "original_info": {
-      "focus_rects": [],
-      "height": 1080,
-      "width": 1920
-     },
-     "sizes": {
-      "large": {
-       "h": 1080,
-       "resize": "fit",
-       "w": 1920
-      },
-      "medium": {
-       "h": 675,
-       "resize": "fit",
-       "w": 1200
-      },
-      "small": {
-       "h": 383,
-       "resize": "fit",
-       "w": 680
-      },
-      "thumb": {
-       "h": 150,
-       "resize": "crop",
-       "w": 150
-      }
-     },
-     "source_status_id_str": "2127169930638545351",
-     "source_user_id_str": "19426551",
-     "type": "video",
-     "url": "https://t.co/ymWEMZLHO5",
-     "video_info": {
-      "aspect_ratio": [
-       16,
-       9
-      ],
-      "duration_millis": 17740,
-      "variants": [
-       {
-        "content_type": "application/x-mpegURL",
-        "url": "https://video.twimg.com/amplify_video/2127169882068561920/pl/zcSAc49hSg_0wNvJ.m3u8?tag=29&v=7ba"
-       },
-       {
-        "bitrate": 256000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/amplify_video/2127169882068561920/vid/avc1/480x270/C-N6fDhNXeed2UGv.mp4?tag=29"
-       },
-       {
-        "bitrate": 832000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/amplify_video/2127169882068561920/vid/avc1/640x360/K51vNZ4fps4tsSsM.mp4?tag=29"
-       },
-       {
-        "bitrate": 2176000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/amplify_video/2127169882068561920/vid/avc1/1280x720/RM7eP6gALDyVdvjN.mp4?tag=29"
-       },
-       {
-        "bitrate": 10368000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/amplify_video/2127169882068561920/vid/avc1/1920x1080/pNPHy_KVMh0YidLT.mp4?tag=29"
-       }
-      ]
-     }
-    }
-   ]
-  },
-  "isRetweet": false,
-  "isQuote": false,
-  "media": [
-   "https://pbs.twimg.com/amplify_video_thumb/2127169882068561920/img/qd--5PglQNLgLfsL.jpg"
-  ],
-  "videos": [
-   {
-    "durationMillis": 17740,
-    "aspectRatio": [
-     16,
-     9
-    ],
-    "variants": [
-     {
-      "contentType": "application/x-mpegURL",
-      "url": "https://video.twimg.com/amplify_video/2127169882068561920/pl/zcSAc49hSg_0wNvJ.m3u8?tag=29&v=7ba"
-     },
-     {
-      "bitrate": 256000,
-      "contentType": "video/mp4",
-      "url": "https://video.twimg.com/amplify_video/2127169882068561920/vid/avc1/480x270/C-N6fDhNXeed2UGv.mp4?tag=29"
-     },
-     {
-      "bitrate": 832000,
-      "contentType": "video/mp4",
-      "url": "https://video.twimg.com/amplify_video/2127169882068561920/vid/avc1/640x360/K51vNZ4fps4tsSsM.mp4?tag=29"
-     },
-     {
-      "bitrate": 2176000,
-      "contentType": "video/mp4",
-      "url": "https://video.twimg.com/amplify_video/2127169882068561920/vid/avc1/1280x720/RM7eP6gALDyVdvjN.mp4?tag=29"
-     },
-     {
-      "bitrate": 10368000,
-      "contentType": "video/mp4",
-      "url": "https://video.twimg.com/amplify_video/2127169882068561920/vid/avc1/1920x1080/pNPHy_KVMh0YidLT.mp4?tag=29"
-     }
-    ]
-   }
-  ],
-  "isConversationControlled": false
- },
- {
-  "type": "tweet",
-  "id": "2127168977814048995",
-  "url": "https://x.com/UnderdogNFL/status/2127168977814048995",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2127168977814048995",
-  "text": "Status alert: DeForest Buckner (stinger) questionable to return Sunday.",
-  "fullText": "Status alert: DeForest Buckner (stinger) questionable to return Sunday.",
-  "source": "",
-  "retweetCount": 6,
-  "replyCount": 0,
-  "likeCount": 43,
-  "quoteCount": 1,
-  "viewCount": 37705,
-  "createdAt": "Sun Nov 29 22:32:59 +0000 2026",
-  "lang": "en",
-  "bookmarkCount": 0,
-  "isReply": false,
-  "conversationId": "2127168977814048995",
-  "author": {
-   "type": "user",
-   "userName": "UnderdogNFL",
-   "url": "https://x.com/UnderdogNFL",
-   "twitterUrl": "https://twitter.com/UnderdogNFL",
-   "id": "1449054490062110725",
-   "name": "Underdog NFL",
-   "isVerified": false,
-   "verifiedType": "Business",
-   "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
-   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
-   "location": "",
-   "followers": 436920,
-   "following": 12,
-   "protected": false,
-   "status": "",
-   "canDm": false,
-   "canMediaTag": true,
-   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
-   "entities": {
-    "description": {},
-    "url": {
-     "urls": [
-      {
-       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
-       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
-       "indices": [
-        0,
-        23
-       ],
-       "url": "https://t.co/3wHuxASkII"
-      }
-     ]
-    }
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 10,
-   "hasCustomTimelines": false,
-   "isTranslator": false,
-   "mediaCount": 6598,
-   "statusesCount": 37847,
+   "mediaCount": 6650,
+   "statusesCount": 38029,
    "affiliatesHighlightedLabel": {
     "label": {
      "badge": {
@@ -976,594 +84,19 @@
   "extendedEntities": {},
   "card": {},
   "place": {},
-  "entities": {},
-  "isRetweet": false,
-  "isQuote": false,
-  "media": [],
-  "videos": [],
-  "isConversationControlled": false
- },
- {
-  "type": "tweet",
-  "id": "2127167669241880853",
-  "url": "https://x.com/UnderdogNFL/status/2127167669241880853",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2127167669241880853",
-  "text": "Josh Johnson so far in first half:\n\n4 completions\n3 INT\n\nhttps://t.co/P3r1e84nWG",
-  "fullText": "Josh Johnson so far in first half:\n\n4 completions\n3 INT\n\nhttps://t.co/P3r1e84nWG",
-  "source": "",
-  "retweetCount": 18,
-  "replyCount": 23,
-  "likeCount": 286,
-  "quoteCount": 14,
-  "viewCount": 57963,
-  "createdAt": "Sun Nov 29 22:27:47 +0000 2026",
-  "lang": "en",
-  "bookmarkCount": 7,
-  "isReply": false,
-  "conversationId": "2127167669241880853",
-  "possiblySensitive": false,
-  "author": {
-   "type": "user",
-   "userName": "UnderdogNFL",
-   "url": "https://x.com/UnderdogNFL",
-   "twitterUrl": "https://twitter.com/UnderdogNFL",
-   "id": "1449054490062110725",
-   "name": "Underdog NFL",
-   "isVerified": false,
-   "verifiedType": "Business",
-   "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
-   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
-   "location": "",
-   "followers": 436920,
-   "following": 12,
-   "protected": false,
-   "status": "",
-   "canDm": false,
-   "canMediaTag": true,
-   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
-   "entities": {
-    "description": {},
-    "url": {
-     "urls": [
-      {
-       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
-       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
-       "indices": [
-        0,
-        23
-       ],
-       "url": "https://t.co/3wHuxASkII"
-      }
-     ]
-    }
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 10,
-   "hasCustomTimelines": false,
-   "isTranslator": false,
-   "mediaCount": 6598,
-   "statusesCount": 37847,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
-     },
-     "description": "Underdog",
-     "url": {
-      "url": "https://twitter.com/Underdog",
-      "urlType": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel"
-    }
-   },
-   "possiblySensitive": false,
-   "professional": {
-    "category": [],
-    "professional_type": "Business",
-    "rest_id": "2093064754826977383"
-   }
-  },
-  "extendedEntities": {
-   "media": [
-    {
-     "additional_media_info": {
-      "description": "",
-      "embeddable": false,
-      "monetizable": true,
-      "source_user": {
-       "user_results": {
-        "result": {
-         "__typename": "User",
-         "affiliates_highlighted_label": {},
-         "has_graduated_access": true,
-         "id": "VXNlcjoxOTQyNjU1MQ==",
-         "is_blue_verified": true,
-         "legacy": {
-          "blocked_by": false,
-          "blocking": false,
-          "can_dm": false,
-          "can_media_tag": true,
-          "created_at": "Sat Jan 24 01:28:06 +0000 2009",
-          "default_profile": false,
-          "default_profile_image": false,
-          "description": "a Thanksgiving week full of football!",
-          "entities": {
-           "description": {},
-           "url": {
-            "urls": [
-             {
-              "display_url": "linktr.ee/nfl",
-              "expanded_url": "https://linktr.ee/nfl",
-              "indices": [
-               0,
-               23
-              ],
-              "url": "https://t.co/5ianypESib"
-             }
-            ]
-           }
-          },
-          "fast_followers_count": 0,
-          "favourites_count": 4637,
-          "follow_request_sent": false,
-          "followed_by": false,
-          "followers_count": 36923909,
-          "following": false,
-          "friends_count": 2799,
-          "has_custom_timelines": true,
-          "is_translator": false,
-          "listed_count": 52938,
-          "location": "",
-          "media_count": 162754,
-          "muting": false,
-          "name": "NFL",
-          "needs_phone_verification": false,
-          "normal_followers_count": 36923909,
-          "notifications": false,
-          "possibly_sensitive": false,
-          "profile_banner_url": "https://pbs.twimg.com/profile_banners/19426551/1795963022",
-          "profile_image_url_https": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
-          "profile_interstitial_type": "",
-          "protected": false,
-          "screen_name": "NFL",
-          "statuses_count": 312190,
-          "time_zone": "",
-          "translator_type": "regular",
-          "url": "https://t.co/5ianypESib",
-          "utc_offset": 0,
-          "verified": false,
-          "verified_type": "Business",
-          "want_retweets": false,
-          "withheld_description": "",
-          "withheld_scope": ""
-         },
-         "professional": {
-          "category": [
-           {
-            "icon_name": "IconBriefcaseStroke",
-            "id": 1003,
-            "name": "Professional Sports League"
-           }
-          ],
-          "professional_type": "Business",
-          "rest_id": "1559645300599373824"
-         },
-         "profile_image_shape": "Square",
-         "rest_id": "19426551",
-         "super_follow_eligible": false,
-         "super_followed_by": false,
-         "super_following": false,
-         "tipjar_settings": {}
-        }
-       }
-      },
-      "title": ""
-     },
-     "allow_download_status": {
-      "allow_download": false
-     },
-     "display_url": "pic.x.com/P3r1e84nWG",
-     "expanded_url": "https://x.com/NFL/status/2127167461128864195/video/1",
-     "ext_media_availability": {
-      "status": "Available"
-     },
-     "id_str": "2127167343935823872",
-     "indices": [
-      57,
-      80
-     ],
-     "media_key": "13_2127167343935823872",
-     "media_results": {
-      "result": {
-       "media_key": "13_2127167343935823872"
-      }
-     },
-     "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2127167343935823872/img/mDSBwxllUda2XBv7.jpg",
-     "original_info": {
-      "focus_rects": [],
-      "height": 1080,
-      "width": 1920
-     },
-     "sizes": {
-      "large": {
-       "h": 1080,
-       "resize": "fit",
-       "w": 1920
-      },
-      "medium": {
-       "h": 675,
-       "resize": "fit",
-       "w": 1200
-      },
-      "small": {
-       "h": 383,
-       "resize": "fit",
-       "w": 680
-      },
-      "thumb": {
-       "h": 150,
-       "resize": "crop",
-       "w": 150
-      }
-     },
-     "source_status_id_str": "2127167461128864195",
-     "source_user_id_str": "19426551",
-     "type": "video",
-     "url": "https://t.co/P3r1e84nWG",
-     "video_info": {
-      "aspect_ratio": [
-       16,
-       9
-      ],
-      "duration_millis": 9390,
-      "variants": [
-       {
-        "content_type": "application/x-mpegURL",
-        "url": "https://video.twimg.com/amplify_video/2127167343935823872/pl/7aqeSawwA7kF46Xd.m3u8?tag=29"
-       },
-       {
-        "bitrate": 256000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/amplify_video/2127167343935823872/vid/avc1/480x270/51EuuQvhQTjcgnPZ.mp4?tag=29"
-       },
-       {
-        "bitrate": 832000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/amplify_video/2127167343935823872/vid/avc1/640x360/ifr5hchsZodmOO47.mp4?tag=29"
-       },
-       {
-        "bitrate": 2176000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/amplify_video/2127167343935823872/vid/avc1/1280x720/gXx0kIBZEeTp3wzT.mp4?tag=29"
-       },
-       {
-        "bitrate": 10368000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/amplify_video/2127167343935823872/vid/avc1/1920x1080/wgYeCj69jb9ojkVw.mp4?tag=29"
-       }
-      ]
-     }
-    }
-   ]
-  },
-  "card": {
-   "rest_id": "https://t.co/P3r1e84nWG"
-  },
-  "place": {},
   "entities": {
-   "media": [
+   "user_mentions": [
     {
-     "additional_media_info": {
-      "description": "",
-      "embeddable": false,
-      "monetizable": true,
-      "source_user": {
-       "user_results": {
-        "result": {
-         "__typename": "User",
-         "affiliates_highlighted_label": {},
-         "has_graduated_access": true,
-         "id": "VXNlcjoxOTQyNjU1MQ==",
-         "is_blue_verified": true,
-         "legacy": {
-          "blocked_by": false,
-          "blocking": false,
-          "can_dm": false,
-          "can_media_tag": true,
-          "created_at": "Sat Jan 24 01:28:06 +0000 2009",
-          "default_profile": false,
-          "default_profile_image": false,
-          "description": "a Thanksgiving week full of football!",
-          "entities": {
-           "description": {},
-           "url": {
-            "urls": [
-             {
-              "display_url": "linktr.ee/nfl",
-              "expanded_url": "https://linktr.ee/nfl",
-              "indices": [
-               0,
-               23
-              ],
-              "url": "https://t.co/5ianypESib"
-             }
-            ]
-           }
-          },
-          "fast_followers_count": 0,
-          "favourites_count": 4637,
-          "follow_request_sent": false,
-          "followed_by": false,
-          "followers_count": 36923909,
-          "following": false,
-          "friends_count": 2799,
-          "has_custom_timelines": true,
-          "is_translator": false,
-          "listed_count": 52938,
-          "location": "",
-          "media_count": 162754,
-          "muting": false,
-          "name": "NFL",
-          "needs_phone_verification": false,
-          "normal_followers_count": 36923909,
-          "notifications": false,
-          "possibly_sensitive": false,
-          "profile_banner_url": "https://pbs.twimg.com/profile_banners/19426551/1795963022",
-          "profile_image_url_https": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
-          "profile_interstitial_type": "",
-          "protected": false,
-          "screen_name": "NFL",
-          "statuses_count": 312190,
-          "time_zone": "",
-          "translator_type": "regular",
-          "url": "https://t.co/5ianypESib",
-          "utc_offset": 0,
-          "verified": false,
-          "verified_type": "Business",
-          "want_retweets": false,
-          "withheld_description": "",
-          "withheld_scope": ""
-         },
-         "professional": {
-          "category": [
-           {
-            "icon_name": "IconBriefcaseStroke",
-            "id": 1003,
-            "name": "Professional Sports League"
-           }
-          ],
-          "professional_type": "Business",
-          "rest_id": "1559645300599373824"
-         },
-         "profile_image_shape": "Square",
-         "rest_id": "19426551",
-         "super_follow_eligible": false,
-         "super_followed_by": false,
-         "super_following": false,
-         "tipjar_settings": {}
-        }
-       }
-      },
-      "title": ""
-     },
-     "allow_download_status": {
-      "allow_download": false
-     },
-     "display_url": "pic.x.com/P3r1e84nWG",
-     "expanded_url": "https://x.com/NFL/status/2127167461128864195/video/1",
-     "ext_media_availability": {
-      "status": "Available"
-     },
-     "id_str": "2127167343935823872",
+     "id_str": "51190021",
      "indices": [
-      57,
-      80
+      47,
+      63
      ],
-     "media_key": "13_2127167343935823872",
-     "media_results": {
-      "result": {
-       "media_key": "13_2127167343935823872"
-      }
-     },
-     "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2127167343935823872/img/mDSBwxllUda2XBv7.jpg",
-     "original_info": {
-      "focus_rects": [],
-      "height": 1080,
-      "width": 1920
-     },
-     "sizes": {
-      "large": {
-       "h": 1080,
-       "resize": "fit",
-       "w": 1920
-      },
-      "medium": {
-       "h": 675,
-       "resize": "fit",
-       "w": 1200
-      },
-      "small": {
-       "h": 383,
-       "resize": "fit",
-       "w": 680
-      },
-      "thumb": {
-       "h": 150,
-       "resize": "crop",
-       "w": 150
-      }
-     },
-     "source_status_id_str": "2127167461128864195",
-     "source_user_id_str": "19426551",
-     "type": "video",
-     "url": "https://t.co/P3r1e84nWG",
-     "video_info": {
-      "aspect_ratio": [
-       16,
-       9
-      ],
-      "duration_millis": 9390,
-      "variants": [
-       {
-        "content_type": "application/x-mpegURL",
-        "url": "https://video.twimg.com/amplify_video/2127167343935823872/pl/7aqeSawwA7kF46Xd.m3u8?tag=29"
-       },
-       {
-        "bitrate": 256000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/amplify_video/2127167343935823872/vid/avc1/480x270/51EuuQvhQTjcgnPZ.mp4?tag=29"
-       },
-       {
-        "bitrate": 832000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/amplify_video/2127167343935823872/vid/avc1/640x360/ifr5hchsZodmOO47.mp4?tag=29"
-       },
-       {
-        "bitrate": 2176000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/amplify_video/2127167343935823872/vid/avc1/1280x720/gXx0kIBZEeTp3wzT.mp4?tag=29"
-       },
-       {
-        "bitrate": 10368000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/amplify_video/2127167343935823872/vid/avc1/1920x1080/wgYeCj69jb9ojkVw.mp4?tag=29"
-       }
-      ]
-     }
+     "name": "Paul Schwartz",
+     "screen_name": "NYPost_Schwartz"
     }
    ]
   },
-  "isRetweet": false,
-  "isQuote": false,
-  "media": [
-   "https://pbs.twimg.com/amplify_video_thumb/2127167343935823872/img/mDSBwxllUda2XBv7.jpg"
-  ],
-  "videos": [
-   {
-    "durationMillis": 9390,
-    "aspectRatio": [
-     16,
-     9
-    ],
-    "variants": [
-     {
-      "contentType": "application/x-mpegURL",
-      "url": "https://video.twimg.com/amplify_video/2127167343935823872/pl/7aqeSawwA7kF46Xd.m3u8?tag=29"
-     },
-     {
-      "bitrate": 256000,
-      "contentType": "video/mp4",
-      "url": "https://video.twimg.com/amplify_video/2127167343935823872/vid/avc1/480x270/51EuuQvhQTjcgnPZ.mp4?tag=29"
-     },
-     {
-      "bitrate": 832000,
-      "contentType": "video/mp4",
-      "url": "https://video.twimg.com/amplify_video/2127167343935823872/vid/avc1/640x360/ifr5hchsZodmOO47.mp4?tag=29"
-     },
-     {
-      "bitrate": 2176000,
-      "contentType": "video/mp4",
-      "url": "https://video.twimg.com/amplify_video/2127167343935823872/vid/avc1/1280x720/gXx0kIBZEeTp3wzT.mp4?tag=29"
-     },
-     {
-      "bitrate": 10368000,
-      "contentType": "video/mp4",
-      "url": "https://video.twimg.com/amplify_video/2127167343935823872/vid/avc1/1920x1080/wgYeCj69jb9ojkVw.mp4?tag=29"
-     }
-    ]
-   }
-  ],
-  "isConversationControlled": false
- },
- {
-  "type": "tweet",
-  "id": "2127166622863704195",
-  "url": "https://x.com/UnderdogNFL/status/2127166622863704195",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2127166622863704195",
-  "text": "Status alert: Treylon Burks (hip) has returned to Sunday's game.",
-  "fullText": "Status alert: Treylon Burks (hip) has returned to Sunday's game.",
-  "source": "",
-  "retweetCount": 3,
-  "replyCount": 11,
-  "likeCount": 47,
-  "quoteCount": 1,
-  "viewCount": 45348,
-  "createdAt": "Sun Nov 29 22:23:38 +0000 2026",
-  "lang": "en",
-  "bookmarkCount": 1,
-  "isReply": false,
-  "conversationId": "2127166622863704195",
-  "author": {
-   "type": "user",
-   "userName": "UnderdogNFL",
-   "url": "https://x.com/UnderdogNFL",
-   "twitterUrl": "https://twitter.com/UnderdogNFL",
-   "id": "1449054490062110725",
-   "name": "Underdog NFL",
-   "isVerified": false,
-   "verifiedType": "Business",
-   "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
-   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
-   "location": "",
-   "followers": 436920,
-   "following": 12,
-   "protected": false,
-   "status": "",
-   "canDm": false,
-   "canMediaTag": true,
-   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
-   "entities": {
-    "description": {},
-    "url": {
-     "urls": [
-      {
-       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
-       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
-       "indices": [
-        0,
-        23
-       ],
-       "url": "https://t.co/3wHuxASkII"
-      }
-     ]
-    }
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 10,
-   "hasCustomTimelines": false,
-   "isTranslator": false,
-   "mediaCount": 6598,
-   "statusesCount": 37847,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
-     },
-     "description": "Underdog",
-     "url": {
-      "url": "https://twitter.com/Underdog",
-      "urlType": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel"
-    }
-   },
-   "possiblySensitive": false,
-   "professional": {
-    "category": [],
-    "professional_type": "Business",
-    "rest_id": "2093064754826977383"
-   }
-  },
-  "extendedEntities": {},
-  "card": {},
-  "place": {},
-  "entities": {},
   "isRetweet": false,
   "isQuote": false,
   "media": [],
@@ -1572,609 +105,22 @@
  },
  {
   "type": "tweet",
-  "id": "2127164777994850750",
-  "url": "https://x.com/UnderdogNFL/status/2127164777994850750",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2127164777994850750",
-  "text": "Commanders missed tackles galore on this Tyler Allgeier TD\n\nhttps://t.co/EuPm5jOTmQ",
-  "fullText": "Commanders missed tackles galore on this Tyler Allgeier TD\n\nhttps://t.co/EuPm5jOTmQ",
-  "source": "",
-  "retweetCount": 10,
-  "replyCount": 10,
-  "likeCount": 243,
-  "quoteCount": 10,
-  "viewCount": 64076,
-  "createdAt": "Sun Nov 29 22:16:18 +0000 2026",
-  "lang": "en",
-  "bookmarkCount": 8,
-  "isReply": false,
-  "conversationId": "2127164777994850750",
-  "possiblySensitive": false,
-  "author": {
-   "type": "user",
-   "userName": "UnderdogNFL",
-   "url": "https://x.com/UnderdogNFL",
-   "twitterUrl": "https://twitter.com/UnderdogNFL",
-   "id": "1449054490062110725",
-   "name": "Underdog NFL",
-   "isVerified": false,
-   "verifiedType": "Business",
-   "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
-   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
-   "location": "",
-   "followers": 436920,
-   "following": 12,
-   "protected": false,
-   "status": "",
-   "canDm": false,
-   "canMediaTag": true,
-   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
-   "entities": {
-    "description": {},
-    "url": {
-     "urls": [
-      {
-       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
-       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
-       "indices": [
-        0,
-        23
-       ],
-       "url": "https://t.co/3wHuxASkII"
-      }
-     ]
-    }
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 10,
-   "hasCustomTimelines": false,
-   "isTranslator": false,
-   "mediaCount": 6598,
-   "statusesCount": 37847,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
-     },
-     "description": "Underdog",
-     "url": {
-      "url": "https://twitter.com/Underdog",
-      "urlType": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel"
-    }
-   },
-   "possiblySensitive": false,
-   "professional": {
-    "category": [],
-    "professional_type": "Business",
-    "rest_id": "2093064754826977383"
-   }
-  },
-  "extendedEntities": {
-   "media": [
-    {
-     "additional_media_info": {
-      "description": "",
-      "embeddable": false,
-      "monetizable": true,
-      "source_user": {
-       "user_results": {
-        "result": {
-         "__typename": "User",
-         "affiliates_highlighted_label": {},
-         "has_graduated_access": true,
-         "id": "VXNlcjoxOTQyNjU1MQ==",
-         "is_blue_verified": true,
-         "legacy": {
-          "blocked_by": false,
-          "blocking": false,
-          "can_dm": false,
-          "can_media_tag": true,
-          "created_at": "Sat Jan 24 01:28:06 +0000 2009",
-          "default_profile": false,
-          "default_profile_image": false,
-          "description": "a Thanksgiving week full of football!",
-          "entities": {
-           "description": {},
-           "url": {
-            "urls": [
-             {
-              "display_url": "linktr.ee/nfl",
-              "expanded_url": "https://linktr.ee/nfl",
-              "indices": [
-               0,
-               23
-              ],
-              "url": "https://t.co/5ianypESib"
-             }
-            ]
-           }
-          },
-          "fast_followers_count": 0,
-          "favourites_count": 4637,
-          "follow_request_sent": false,
-          "followed_by": false,
-          "followers_count": 36923909,
-          "following": false,
-          "friends_count": 2799,
-          "has_custom_timelines": true,
-          "is_translator": false,
-          "listed_count": 52938,
-          "location": "",
-          "media_count": 162754,
-          "muting": false,
-          "name": "NFL",
-          "needs_phone_verification": false,
-          "normal_followers_count": 36923909,
-          "notifications": false,
-          "possibly_sensitive": false,
-          "profile_banner_url": "https://pbs.twimg.com/profile_banners/19426551/1795963022",
-          "profile_image_url_https": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
-          "profile_interstitial_type": "",
-          "protected": false,
-          "screen_name": "NFL",
-          "statuses_count": 312190,
-          "time_zone": "",
-          "translator_type": "regular",
-          "url": "https://t.co/5ianypESib",
-          "utc_offset": 0,
-          "verified": false,
-          "verified_type": "Business",
-          "want_retweets": false,
-          "withheld_description": "",
-          "withheld_scope": ""
-         },
-         "professional": {
-          "category": [
-           {
-            "icon_name": "IconBriefcaseStroke",
-            "id": 1003,
-            "name": "Professional Sports League"
-           }
-          ],
-          "professional_type": "Business",
-          "rest_id": "1559645300599373824"
-         },
-         "profile_image_shape": "Square",
-         "rest_id": "19426551",
-         "super_follow_eligible": false,
-         "super_followed_by": false,
-         "super_following": false,
-         "tipjar_settings": {}
-        }
-       }
-      },
-      "title": ""
-     },
-     "allow_download_status": {
-      "allow_download": false
-     },
-     "display_url": "pic.x.com/EuPm5jOTmQ",
-     "expanded_url": "https://x.com/NFL/status/2127164218000728405/video/1",
-     "ext_media_availability": {
-      "status": "Available"
-     },
-     "id_str": "2127164082868674560",
-     "indices": [
-      60,
-      83
-     ],
-     "media_key": "13_2127164082868674560",
-     "media_results": {
-      "result": {
-       "media_key": "13_2127164082868674560"
-      }
-     },
-     "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2127164082868674560/img/fbhk4YkzGVjoqFr8.jpg",
-     "original_info": {
-      "focus_rects": [],
-      "height": 1080,
-      "width": 1920
-     },
-     "sizes": {
-      "large": {
-       "h": 1080,
-       "resize": "fit",
-       "w": 1920
-      },
-      "medium": {
-       "h": 675,
-       "resize": "fit",
-       "w": 1200
-      },
-      "small": {
-       "h": 383,
-       "resize": "fit",
-       "w": 680
-      },
-      "thumb": {
-       "h": 150,
-       "resize": "crop",
-       "w": 150
-      }
-     },
-     "source_status_id_str": "2127164218000728405",
-     "source_user_id_str": "19426551",
-     "type": "video",
-     "url": "https://t.co/EuPm5jOTmQ",
-     "video_info": {
-      "aspect_ratio": [
-       16,
-       9
-      ],
-      "duration_millis": 12980,
-      "variants": [
-       {
-        "content_type": "application/x-mpegURL",
-        "url": "https://video.twimg.com/amplify_video/2127164082868674560/pl/B7HZgvxdxQfJKWVA.m3u8?tag=29&v=6c6"
-       },
-       {
-        "bitrate": 256000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/amplify_video/2127164082868674560/vid/avc1/480x270/VyPs4sFYsQeogDSr.mp4?tag=29"
-       },
-       {
-        "bitrate": 832000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/amplify_video/2127164082868674560/vid/avc1/640x360/8HAboK52bwhLNCYz.mp4?tag=29"
-       },
-       {
-        "bitrate": 2176000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/amplify_video/2127164082868674560/vid/avc1/1280x720/XRR5hPcuUxcr2d_5.mp4?tag=29"
-       },
-       {
-        "bitrate": 10368000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/amplify_video/2127164082868674560/vid/avc1/1920x1080/tznZhNfBU4qibS7B.mp4?tag=29"
-       }
-      ]
-     }
-    }
-   ]
-  },
-  "card": {
-   "rest_id": "https://t.co/EuPm5jOTmQ"
-  },
-  "place": {},
-  "entities": {
-   "media": [
-    {
-     "additional_media_info": {
-      "description": "",
-      "embeddable": false,
-      "monetizable": true,
-      "source_user": {
-       "user_results": {
-        "result": {
-         "__typename": "User",
-         "affiliates_highlighted_label": {},
-         "has_graduated_access": true,
-         "id": "VXNlcjoxOTQyNjU1MQ==",
-         "is_blue_verified": true,
-         "legacy": {
-          "blocked_by": false,
-          "blocking": false,
-          "can_dm": false,
-          "can_media_tag": true,
-          "created_at": "Sat Jan 24 01:28:06 +0000 2009",
-          "default_profile": false,
-          "default_profile_image": false,
-          "description": "a Thanksgiving week full of football!",
-          "entities": {
-           "description": {},
-           "url": {
-            "urls": [
-             {
-              "display_url": "linktr.ee/nfl",
-              "expanded_url": "https://linktr.ee/nfl",
-              "indices": [
-               0,
-               23
-              ],
-              "url": "https://t.co/5ianypESib"
-             }
-            ]
-           }
-          },
-          "fast_followers_count": 0,
-          "favourites_count": 4637,
-          "follow_request_sent": false,
-          "followed_by": false,
-          "followers_count": 36923909,
-          "following": false,
-          "friends_count": 2799,
-          "has_custom_timelines": true,
-          "is_translator": false,
-          "listed_count": 52938,
-          "location": "",
-          "media_count": 162754,
-          "muting": false,
-          "name": "NFL",
-          "needs_phone_verification": false,
-          "normal_followers_count": 36923909,
-          "notifications": false,
-          "possibly_sensitive": false,
-          "profile_banner_url": "https://pbs.twimg.com/profile_banners/19426551/1795963022",
-          "profile_image_url_https": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
-          "profile_interstitial_type": "",
-          "protected": false,
-          "screen_name": "NFL",
-          "statuses_count": 312190,
-          "time_zone": "",
-          "translator_type": "regular",
-          "url": "https://t.co/5ianypESib",
-          "utc_offset": 0,
-          "verified": false,
-          "verified_type": "Business",
-          "want_retweets": false,
-          "withheld_description": "",
-          "withheld_scope": ""
-         },
-         "professional": {
-          "category": [
-           {
-            "icon_name": "IconBriefcaseStroke",
-            "id": 1003,
-            "name": "Professional Sports League"
-           }
-          ],
-          "professional_type": "Business",
-          "rest_id": "1559645300599373824"
-         },
-         "profile_image_shape": "Square",
-         "rest_id": "19426551",
-         "super_follow_eligible": false,
-         "super_followed_by": false,
-         "super_following": false,
-         "tipjar_settings": {}
-        }
-       }
-      },
-      "title": ""
-     },
-     "allow_download_status": {
-      "allow_download": false
-     },
-     "display_url": "pic.x.com/EuPm5jOTmQ",
-     "expanded_url": "https://x.com/NFL/status/2127164218000728405/video/1",
-     "ext_media_availability": {
-      "status": "Available"
-     },
-     "id_str": "2127164082868674560",
-     "indices": [
-      60,
-      83
-     ],
-     "media_key": "13_2127164082868674560",
-     "media_results": {
-      "result": {
-       "media_key": "13_2127164082868674560"
-      }
-     },
-     "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2127164082868674560/img/fbhk4YkzGVjoqFr8.jpg",
-     "original_info": {
-      "focus_rects": [],
-      "height": 1080,
-      "width": 1920
-     },
-     "sizes": {
-      "large": {
-       "h": 1080,
-       "resize": "fit",
-       "w": 1920
-      },
-      "medium": {
-       "h": 675,
-       "resize": "fit",
-       "w": 1200
-      },
-      "small": {
-       "h": 383,
-       "resize": "fit",
-       "w": 680
-      },
-      "thumb": {
-       "h": 150,
-       "resize": "crop",
-       "w": 150
-      }
-     },
-     "source_status_id_str": "2127164218000728405",
-     "source_user_id_str": "19426551",
-     "type": "video",
-     "url": "https://t.co/EuPm5jOTmQ",
-     "video_info": {
-      "aspect_ratio": [
-       16,
-       9
-      ],
-      "duration_millis": 12980,
-      "variants": [
-       {
-        "content_type": "application/x-mpegURL",
-        "url": "https://video.twimg.com/amplify_video/2127164082868674560/pl/B7HZgvxdxQfJKWVA.m3u8?tag=29&v=6c6"
-       },
-       {
-        "bitrate": 256000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/amplify_video/2127164082868674560/vid/avc1/480x270/VyPs4sFYsQeogDSr.mp4?tag=29"
-       },
-       {
-        "bitrate": 832000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/amplify_video/2127164082868674560/vid/avc1/640x360/8HAboK52bwhLNCYz.mp4?tag=29"
-       },
-       {
-        "bitrate": 2176000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/amplify_video/2127164082868674560/vid/avc1/1280x720/XRR5hPcuUxcr2d_5.mp4?tag=29"
-       },
-       {
-        "bitrate": 10368000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/amplify_video/2127164082868674560/vid/avc1/1920x1080/tznZhNfBU4qibS7B.mp4?tag=29"
-       }
-      ]
-     }
-    }
-   ]
-  },
-  "isRetweet": false,
-  "isQuote": false,
-  "media": [
-   "https://pbs.twimg.com/amplify_video_thumb/2127164082868674560/img/fbhk4YkzGVjoqFr8.jpg"
-  ],
-  "videos": [
-   {
-    "durationMillis": 12980,
-    "aspectRatio": [
-     16,
-     9
-    ],
-    "variants": [
-     {
-      "contentType": "application/x-mpegURL",
-      "url": "https://video.twimg.com/amplify_video/2127164082868674560/pl/B7HZgvxdxQfJKWVA.m3u8?tag=29&v=6c6"
-     },
-     {
-      "bitrate": 256000,
-      "contentType": "video/mp4",
-      "url": "https://video.twimg.com/amplify_video/2127164082868674560/vid/avc1/480x270/VyPs4sFYsQeogDSr.mp4?tag=29"
-     },
-     {
-      "bitrate": 832000,
-      "contentType": "video/mp4",
-      "url": "https://video.twimg.com/amplify_video/2127164082868674560/vid/avc1/640x360/8HAboK52bwhLNCYz.mp4?tag=29"
-     },
-     {
-      "bitrate": 2176000,
-      "contentType": "video/mp4",
-      "url": "https://video.twimg.com/amplify_video/2127164082868674560/vid/avc1/1280x720/XRR5hPcuUxcr2d_5.mp4?tag=29"
-     },
-     {
-      "bitrate": 10368000,
-      "contentType": "video/mp4",
-      "url": "https://video.twimg.com/amplify_video/2127164082868674560/vid/avc1/1920x1080/tznZhNfBU4qibS7B.mp4?tag=29"
-     }
-    ]
-   }
-  ],
-  "isConversationControlled": false
- },
- {
-  "type": "tweet",
-  "id": "2127164498406510987",
-  "url": "https://x.com/UnderdogNFL/status/2127164498406510987",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2127164498406510987",
-  "text": "Status alert: Zach Charbonnet (shoulder) has returned to Sunday's game.",
-  "fullText": "Status alert: Zach Charbonnet (shoulder) has returned to Sunday's game.",
-  "source": "",
-  "retweetCount": 3,
-  "replyCount": 8,
-  "likeCount": 100,
-  "quoteCount": 2,
-  "viewCount": 53437,
-  "createdAt": "Sun Nov 29 22:15:11 +0000 2026",
-  "lang": "en",
-  "bookmarkCount": 1,
-  "isReply": false,
-  "conversationId": "2127164498406510987",
-  "author": {
-   "type": "user",
-   "userName": "UnderdogNFL",
-   "url": "https://x.com/UnderdogNFL",
-   "twitterUrl": "https://twitter.com/UnderdogNFL",
-   "id": "1449054490062110725",
-   "name": "Underdog NFL",
-   "isVerified": false,
-   "verifiedType": "Business",
-   "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
-   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
-   "location": "",
-   "followers": 436920,
-   "following": 12,
-   "protected": false,
-   "status": "",
-   "canDm": false,
-   "canMediaTag": true,
-   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
-   "entities": {
-    "description": {},
-    "url": {
-     "urls": [
-      {
-       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
-       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
-       "indices": [
-        0,
-        23
-       ],
-       "url": "https://t.co/3wHuxASkII"
-      }
-     ]
-    }
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 10,
-   "hasCustomTimelines": false,
-   "isTranslator": false,
-   "mediaCount": 6598,
-   "statusesCount": 37847,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
-     },
-     "description": "Underdog",
-     "url": {
-      "url": "https://twitter.com/Underdog",
-      "urlType": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel"
-    }
-   },
-   "possiblySensitive": false,
-   "professional": {
-    "category": [],
-    "professional_type": "Business",
-    "rest_id": "2093064754826977383"
-   }
-  },
-  "extendedEntities": {},
-  "card": {},
-  "place": {},
-  "entities": {},
-  "isRetweet": false,
-  "isQuote": false,
-  "media": [],
-  "videos": [],
-  "isConversationControlled": false
- },
- {
-  "type": "tweet",
-  "id": "2127163666608922908",
-  "url": "https://x.com/UnderdogNFL/status/2127163666608922908",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2127163666608922908",
-  "text": "Status alert: Luke McCaffrey being evaluated for concussion and is questionable to return.",
-  "fullText": "Status alert: Luke McCaffrey being evaluated for concussion and is questionable to return.",
+  "id": "2128261276854001848",
+  "url": "https://x.com/UnderdogNFL/status/2128261276854001848",
+  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2128261276854001848",
+  "text": "RJ Harvey (knee) fully practices Wednesday.",
+  "fullText": "RJ Harvey (knee) fully practices Wednesday.",
   "source": "",
   "retweetCount": 2,
   "replyCount": 1,
-  "likeCount": 50,
-  "quoteCount": 1,
-  "viewCount": 54044,
-  "createdAt": "Sun Nov 29 22:11:53 +0000 2026",
+  "likeCount": 197,
+  "quoteCount": 7,
+  "viewCount": 141795,
+  "createdAt": "Wed Dec 02 22:53:24 +0000 2026",
   "lang": "en",
   "bookmarkCount": 1,
   "isReply": false,
-  "conversationId": "2127163666608922908",
+  "conversationId": "2128261276854001848",
   "author": {
    "type": "user",
    "userName": "UnderdogNFL",
@@ -2189,7 +135,7 @@
    "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
    "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
    "location": "",
-   "followers": 436920,
+   "followers": 437696,
    "following": 12,
    "protected": false,
    "status": "",
@@ -2216,8 +162,8 @@
    "favouritesCount": 10,
    "hasCustomTimelines": false,
    "isTranslator": false,
-   "mediaCount": 6598,
-   "statusesCount": 37847,
+   "mediaCount": 6650,
+   "statusesCount": 38029,
    "affiliatesHighlightedLabel": {
     "label": {
      "badge": {
@@ -2251,23 +197,22 @@
  },
  {
   "type": "tweet",
-  "id": "2127161214673244340",
-  "url": "https://x.com/UnderdogNFL/status/2127161214673244340",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2127161214673244340",
-  "text": "Kirk Cousins brought Georgia pound cake he received from Falcons\u2019 equipment staff to his postgame presser, via @LindseyThiry: https://t.co/HFBIAZwFKH",
-  "fullText": "Kirk Cousins brought Georgia pound cake he received from Falcons\u2019 equipment staff to his postgame presser, via @LindseyThiry: https://t.co/HFBIAZwFKH",
+  "id": "2128260270552432721",
+  "url": "https://x.com/UnderdogNFL/status/2128260270552432721",
+  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2128260270552432721",
+  "text": "Saquon Barkley (neck) limited in practice Wednesday.",
+  "fullText": "Saquon Barkley (neck) limited in practice Wednesday.",
   "source": "",
-  "retweetCount": 14,
-  "replyCount": 2,
-  "likeCount": 306,
-  "quoteCount": 3,
-  "viewCount": 78284,
-  "createdAt": "Sun Nov 29 22:02:08 +0000 2026",
+  "retweetCount": 0,
+  "replyCount": 10,
+  "likeCount": 136,
+  "quoteCount": 0,
+  "viewCount": 100928,
+  "createdAt": "Wed Dec 02 22:49:24 +0000 2026",
   "lang": "en",
-  "bookmarkCount": 6,
+  "bookmarkCount": 2,
   "isReply": false,
-  "conversationId": "2127161214673244340",
-  "possiblySensitive": false,
+  "conversationId": "2128260270552432721",
   "author": {
    "type": "user",
    "userName": "UnderdogNFL",
@@ -2282,7 +227,7 @@
    "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
    "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
    "location": "",
-   "followers": 436920,
+   "followers": 437696,
    "following": 12,
    "protected": false,
    "status": "",
@@ -2309,8 +254,8 @@
    "favouritesCount": 10,
    "hasCustomTimelines": false,
    "isTranslator": false,
-   "mediaCount": 6598,
-   "statusesCount": 37847,
+   "mediaCount": 6650,
+   "statusesCount": 38029,
    "affiliatesHighlightedLabel": {
     "label": {
      "badge": {
@@ -2332,391 +277,34 @@
     "rest_id": "2093064754826977383"
    }
   },
-  "extendedEntities": {
-   "media": [
-    {
-     "display_url": "pic.x.com/HFBIAZwFKH",
-     "expanded_url": "https://x.com/UnderdogNFL/status/2127161214673244340/photo/1",
-     "ext_media_availability": {
-      "status": "Available"
-     },
-     "features": {
-      "large": {
-       "faces": [
-        {
-         "h": 102,
-         "w": 102,
-         "x": 872,
-         "y": 1076
-        },
-        {
-         "h": 178,
-         "w": 178,
-         "x": 610,
-         "y": 558
-        },
-        {
-         "h": 154,
-         "w": 154,
-         "x": 734,
-         "y": 1468
-        }
-       ]
-      },
-      "medium": {
-       "faces": [
-        {
-         "h": 59,
-         "w": 59,
-         "x": 510,
-         "y": 630
-        },
-        {
-         "h": 104,
-         "w": 104,
-         "x": 357,
-         "y": 326
-        },
-        {
-         "h": 90,
-         "w": 90,
-         "x": 430,
-         "y": 860
-        }
-       ]
-      },
-      "orig": {
-       "faces": [
-        {
-         "h": 102,
-         "w": 102,
-         "x": 872,
-         "y": 1076
-        },
-        {
-         "h": 178,
-         "w": 178,
-         "x": 610,
-         "y": 558
-        },
-        {
-         "h": 154,
-         "w": 154,
-         "x": 734,
-         "y": 1468
-        }
-       ]
-      },
-      "small": {
-       "faces": [
-        {
-         "h": 33,
-         "w": 33,
-         "x": 289,
-         "y": 357
-        },
-        {
-         "h": 59,
-         "w": 59,
-         "x": 202,
-         "y": 185
-        },
-        {
-         "h": 51,
-         "w": 51,
-         "x": 243,
-         "y": 487
-        }
-       ]
-      }
-     },
-     "id_str": "2127161100030353409",
-     "indices": [
-      126,
-      149
-     ],
-     "media_key": "3_2127161100030353409",
-     "media_results": {
-      "result": {
-       "media_key": "3_2127161100030353409"
-      }
-     },
-     "media_url_https": "https://pbs.twimg.com/media/HYUxwBNWoAER2YA.jpg",
-     "original_info": {
-      "focus_rects": [
-       {
-        "h": 860,
-        "w": 1536,
-        "x": 0,
-        "y": 747
-       },
-       {
-        "h": 1536,
-        "w": 1536,
-        "x": 0,
-        "y": 409
-       },
-       {
-        "h": 1751,
-        "w": 1536,
-        "x": 0,
-        "y": 297
-       },
-       {
-        "h": 2048,
-        "w": 1024,
-        "x": 0,
-        "y": 0
-       },
-       {
-        "h": 2048,
-        "w": 1536,
-        "x": 0,
-        "y": 0
-       }
-      ],
-      "height": 2048,
-      "width": 1536
-     },
-     "sizes": {
-      "large": {
-       "h": 2048,
-       "resize": "fit",
-       "w": 1536
-      },
-      "medium": {
-       "h": 1200,
-       "resize": "fit",
-       "w": 900
-      },
-      "small": {
-       "h": 680,
-       "resize": "fit",
-       "w": 510
-      },
-      "thumb": {
-       "h": 150,
-       "resize": "crop",
-       "w": 150
-      }
-     },
-     "type": "photo",
-     "url": "https://t.co/HFBIAZwFKH"
-    }
-   ]
-  },
+  "extendedEntities": {},
   "card": {},
   "place": {},
-  "entities": {
-   "media": [
-    {
-     "display_url": "pic.x.com/HFBIAZwFKH",
-     "expanded_url": "https://x.com/UnderdogNFL/status/2127161214673244340/photo/1",
-     "ext_media_availability": {
-      "status": "Available"
-     },
-     "features": {
-      "large": {
-       "faces": [
-        {
-         "h": 102,
-         "w": 102,
-         "x": 872,
-         "y": 1076
-        },
-        {
-         "h": 178,
-         "w": 178,
-         "x": 610,
-         "y": 558
-        },
-        {
-         "h": 154,
-         "w": 154,
-         "x": 734,
-         "y": 1468
-        }
-       ]
-      },
-      "medium": {
-       "faces": [
-        {
-         "h": 59,
-         "w": 59,
-         "x": 510,
-         "y": 630
-        },
-        {
-         "h": 104,
-         "w": 104,
-         "x": 357,
-         "y": 326
-        },
-        {
-         "h": 90,
-         "w": 90,
-         "x": 430,
-         "y": 860
-        }
-       ]
-      },
-      "orig": {
-       "faces": [
-        {
-         "h": 102,
-         "w": 102,
-         "x": 872,
-         "y": 1076
-        },
-        {
-         "h": 178,
-         "w": 178,
-         "x": 610,
-         "y": 558
-        },
-        {
-         "h": 154,
-         "w": 154,
-         "x": 734,
-         "y": 1468
-        }
-       ]
-      },
-      "small": {
-       "faces": [
-        {
-         "h": 33,
-         "w": 33,
-         "x": 289,
-         "y": 357
-        },
-        {
-         "h": 59,
-         "w": 59,
-         "x": 202,
-         "y": 185
-        },
-        {
-         "h": 51,
-         "w": 51,
-         "x": 243,
-         "y": 487
-        }
-       ]
-      }
-     },
-     "id_str": "2127161100030353409",
-     "indices": [
-      126,
-      149
-     ],
-     "media_key": "3_2127161100030353409",
-     "media_results": {
-      "result": {
-       "media_key": "3_2127161100030353409"
-      }
-     },
-     "media_url_https": "https://pbs.twimg.com/media/HYUxwBNWoAER2YA.jpg",
-     "original_info": {
-      "focus_rects": [
-       {
-        "h": 860,
-        "w": 1536,
-        "x": 0,
-        "y": 747
-       },
-       {
-        "h": 1536,
-        "w": 1536,
-        "x": 0,
-        "y": 409
-       },
-       {
-        "h": 1751,
-        "w": 1536,
-        "x": 0,
-        "y": 297
-       },
-       {
-        "h": 2048,
-        "w": 1024,
-        "x": 0,
-        "y": 0
-       },
-       {
-        "h": 2048,
-        "w": 1536,
-        "x": 0,
-        "y": 0
-       }
-      ],
-      "height": 2048,
-      "width": 1536
-     },
-     "sizes": {
-      "large": {
-       "h": 2048,
-       "resize": "fit",
-       "w": 1536
-      },
-      "medium": {
-       "h": 1200,
-       "resize": "fit",
-       "w": 900
-      },
-      "small": {
-       "h": 680,
-       "resize": "fit",
-       "w": 510
-      },
-      "thumb": {
-       "h": 150,
-       "resize": "crop",
-       "w": 150
-      }
-     },
-     "type": "photo",
-     "url": "https://t.co/HFBIAZwFKH"
-    }
-   ],
-   "user_mentions": [
-    {
-     "id_str": "30142826",
-     "indices": [
-      111,
-      124
-     ],
-     "name": "Lindsey Thiry",
-     "screen_name": "LindseyThiry"
-    }
-   ]
-  },
+  "entities": {},
   "isRetweet": false,
   "isQuote": false,
-  "media": [
-   "https://pbs.twimg.com/media/HYUxwBNWoAER2YA.jpg"
-  ],
+  "media": [],
   "videos": [],
   "isConversationControlled": false
  },
  {
   "type": "tweet",
-  "id": "2127160286042026340",
-  "url": "https://x.com/UnderdogNFL/status/2127160286042026340",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2127160286042026340",
-  "text": "Status alert: Zach Charbonnet (shoulder) questionable to return Sunday.",
-  "fullText": "Status alert: Zach Charbonnet (shoulder) questionable to return Sunday.",
+  "id": "2128260227438952712",
+  "url": "https://x.com/UnderdogNFL/status/2128260227438952712",
+  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2128260227438952712",
+  "text": "DeVonta Smith (glute, elbow) doesn't practice Wednesday.",
+  "fullText": "DeVonta Smith (glute, elbow) doesn't practice Wednesday.",
   "source": "",
-  "retweetCount": 9,
-  "replyCount": 14,
-  "likeCount": 123,
-  "quoteCount": 7,
-  "viewCount": 76466,
-  "createdAt": "Sun Nov 29 21:58:27 +0000 2026",
+  "retweetCount": 5,
+  "replyCount": 10,
+  "likeCount": 363,
+  "quoteCount": 2,
+  "viewCount": 111638,
+  "createdAt": "Wed Dec 02 22:49:14 +0000 2026",
   "lang": "en",
-  "bookmarkCount": 1,
+  "bookmarkCount": 4,
   "isReply": false,
-  "conversationId": "2127160286042026340",
+  "conversationId": "2128260227438952712",
   "author": {
    "type": "user",
    "userName": "UnderdogNFL",
@@ -2731,7 +319,7 @@
    "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
    "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
    "location": "",
-   "followers": 436920,
+   "followers": 437696,
    "following": 12,
    "protected": false,
    "status": "",
@@ -2758,8 +346,560 @@
    "favouritesCount": 10,
    "hasCustomTimelines": false,
    "isTranslator": false,
-   "mediaCount": 6598,
-   "statusesCount": 37847,
+   "mediaCount": 6650,
+   "statusesCount": 38029,
+   "affiliatesHighlightedLabel": {
+    "label": {
+     "badge": {
+      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
+     },
+     "description": "Underdog",
+     "url": {
+      "url": "https://twitter.com/Underdog",
+      "urlType": "DeepLink"
+     },
+     "userLabelDisplayType": "Badge",
+     "userLabelType": "BusinessLabel"
+    }
+   },
+   "possiblySensitive": false,
+   "professional": {
+    "category": [],
+    "professional_type": "Business",
+    "rest_id": "2093064754826977383"
+   }
+  },
+  "extendedEntities": {},
+  "card": {},
+  "place": {},
+  "entities": {},
+  "isRetweet": false,
+  "isQuote": false,
+  "media": [],
+  "videos": [],
+  "isConversationControlled": false
+ },
+ {
+  "type": "tweet",
+  "id": "2128258340597989841",
+  "url": "https://x.com/UnderdogNFL/status/2128258340597989841",
+  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2128258340597989841",
+  "text": "Kayshon Boutte (hip) doesn't practice Wednesday.",
+  "fullText": "Kayshon Boutte (hip) doesn't practice Wednesday.",
+  "source": "",
+  "retweetCount": 0,
+  "replyCount": 2,
+  "likeCount": 61,
+  "quoteCount": 0,
+  "viewCount": 90482,
+  "createdAt": "Wed Dec 02 22:41:44 +0000 2026",
+  "lang": "en",
+  "bookmarkCount": 1,
+  "isReply": false,
+  "conversationId": "2128258340597989841",
+  "author": {
+   "type": "user",
+   "userName": "UnderdogNFL",
+   "url": "https://x.com/UnderdogNFL",
+   "twitterUrl": "https://twitter.com/UnderdogNFL",
+   "id": "1449054490062110725",
+   "name": "Underdog NFL",
+   "isVerified": false,
+   "verifiedType": "Business",
+   "isBlueVerified": true,
+   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
+   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
+   "location": "",
+   "followers": 437696,
+   "following": 12,
+   "protected": false,
+   "status": "",
+   "canDm": false,
+   "canMediaTag": true,
+   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
+       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/3wHuxASkII"
+      }
+     ]
+    }
+   },
+   "fastFollowersCount": 0,
+   "favouritesCount": 10,
+   "hasCustomTimelines": false,
+   "isTranslator": false,
+   "mediaCount": 6650,
+   "statusesCount": 38029,
+   "affiliatesHighlightedLabel": {
+    "label": {
+     "badge": {
+      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
+     },
+     "description": "Underdog",
+     "url": {
+      "url": "https://twitter.com/Underdog",
+      "urlType": "DeepLink"
+     },
+     "userLabelDisplayType": "Badge",
+     "userLabelType": "BusinessLabel"
+    }
+   },
+   "possiblySensitive": false,
+   "professional": {
+    "category": [],
+    "professional_type": "Business",
+    "rest_id": "2093064754826977383"
+   }
+  },
+  "extendedEntities": {},
+  "card": {},
+  "place": {},
+  "entities": {},
+  "isRetweet": false,
+  "isQuote": false,
+  "media": [],
+  "videos": [],
+  "isConversationControlled": false
+ },
+ {
+  "type": "tweet",
+  "id": "2128258221471072422",
+  "url": "https://x.com/UnderdogNFL/status/2128258221471072422",
+  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2128258221471072422",
+  "text": "Jalen McMillan (knee, calf) fully practices Wednesday.",
+  "fullText": "Jalen McMillan (knee, calf) fully practices Wednesday.",
+  "source": "",
+  "retweetCount": 2,
+  "replyCount": 1,
+  "likeCount": 66,
+  "quoteCount": 1,
+  "viewCount": 87162,
+  "createdAt": "Wed Dec 02 22:41:15 +0000 2026",
+  "lang": "en",
+  "bookmarkCount": 0,
+  "isReply": false,
+  "conversationId": "2128258221471072422",
+  "author": {
+   "type": "user",
+   "userName": "UnderdogNFL",
+   "url": "https://x.com/UnderdogNFL",
+   "twitterUrl": "https://twitter.com/UnderdogNFL",
+   "id": "1449054490062110725",
+   "name": "Underdog NFL",
+   "isVerified": false,
+   "verifiedType": "Business",
+   "isBlueVerified": true,
+   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
+   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
+   "location": "",
+   "followers": 437696,
+   "following": 12,
+   "protected": false,
+   "status": "",
+   "canDm": false,
+   "canMediaTag": true,
+   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
+       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/3wHuxASkII"
+      }
+     ]
+    }
+   },
+   "fastFollowersCount": 0,
+   "favouritesCount": 10,
+   "hasCustomTimelines": false,
+   "isTranslator": false,
+   "mediaCount": 6650,
+   "statusesCount": 38029,
+   "affiliatesHighlightedLabel": {
+    "label": {
+     "badge": {
+      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
+     },
+     "description": "Underdog",
+     "url": {
+      "url": "https://twitter.com/Underdog",
+      "urlType": "DeepLink"
+     },
+     "userLabelDisplayType": "Badge",
+     "userLabelType": "BusinessLabel"
+    }
+   },
+   "possiblySensitive": false,
+   "professional": {
+    "category": [],
+    "professional_type": "Business",
+    "rest_id": "2093064754826977383"
+   }
+  },
+  "extendedEntities": {},
+  "card": {},
+  "place": {},
+  "entities": {},
+  "isRetweet": false,
+  "isQuote": false,
+  "media": [],
+  "videos": [],
+  "isConversationControlled": false
+ },
+ {
+  "type": "tweet",
+  "id": "2128257729575940246",
+  "url": "https://x.com/UnderdogNFL/status/2128257729575940246",
+  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2128257729575940246",
+  "text": "Jordan Addison (thumb) limited in practice Wednesday.",
+  "fullText": "Jordan Addison (thumb) limited in practice Wednesday.",
+  "source": "",
+  "retweetCount": 1,
+  "replyCount": 1,
+  "likeCount": 85,
+  "quoteCount": 0,
+  "viewCount": 85723,
+  "createdAt": "Wed Dec 02 22:39:18 +0000 2026",
+  "lang": "en",
+  "bookmarkCount": 1,
+  "isReply": false,
+  "conversationId": "2128257729575940246",
+  "author": {
+   "type": "user",
+   "userName": "UnderdogNFL",
+   "url": "https://x.com/UnderdogNFL",
+   "twitterUrl": "https://twitter.com/UnderdogNFL",
+   "id": "1449054490062110725",
+   "name": "Underdog NFL",
+   "isVerified": false,
+   "verifiedType": "Business",
+   "isBlueVerified": true,
+   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
+   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
+   "location": "",
+   "followers": 437696,
+   "following": 12,
+   "protected": false,
+   "status": "",
+   "canDm": false,
+   "canMediaTag": true,
+   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
+       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/3wHuxASkII"
+      }
+     ]
+    }
+   },
+   "fastFollowersCount": 0,
+   "favouritesCount": 10,
+   "hasCustomTimelines": false,
+   "isTranslator": false,
+   "mediaCount": 6650,
+   "statusesCount": 38029,
+   "affiliatesHighlightedLabel": {
+    "label": {
+     "badge": {
+      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
+     },
+     "description": "Underdog",
+     "url": {
+      "url": "https://twitter.com/Underdog",
+      "urlType": "DeepLink"
+     },
+     "userLabelDisplayType": "Badge",
+     "userLabelType": "BusinessLabel"
+    }
+   },
+   "possiblySensitive": false,
+   "professional": {
+    "category": [],
+    "professional_type": "Business",
+    "rest_id": "2093064754826977383"
+   }
+  },
+  "extendedEntities": {},
+  "card": {},
+  "place": {},
+  "entities": {},
+  "isRetweet": false,
+  "isQuote": false,
+  "media": [],
+  "videos": [],
+  "isConversationControlled": false
+ },
+ {
+  "type": "tweet",
+  "id": "2128255272518905879",
+  "url": "https://x.com/UnderdogNFL/status/2128255272518905879",
+  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2128255272518905879",
+  "text": "Justin Herbert (concussion) officially limited in practice Wednesday.",
+  "fullText": "Justin Herbert (concussion) officially limited in practice Wednesday.",
+  "source": "",
+  "retweetCount": 2,
+  "replyCount": 2,
+  "likeCount": 90,
+  "quoteCount": 1,
+  "viewCount": 88458,
+  "createdAt": "Wed Dec 02 22:29:32 +0000 2026",
+  "lang": "en",
+  "bookmarkCount": 0,
+  "isReply": false,
+  "conversationId": "2128255272518905879",
+  "author": {
+   "type": "user",
+   "userName": "UnderdogNFL",
+   "url": "https://x.com/UnderdogNFL",
+   "twitterUrl": "https://twitter.com/UnderdogNFL",
+   "id": "1449054490062110725",
+   "name": "Underdog NFL",
+   "isVerified": false,
+   "verifiedType": "Business",
+   "isBlueVerified": true,
+   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
+   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
+   "location": "",
+   "followers": 437696,
+   "following": 12,
+   "protected": false,
+   "status": "",
+   "canDm": false,
+   "canMediaTag": true,
+   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
+       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/3wHuxASkII"
+      }
+     ]
+    }
+   },
+   "fastFollowersCount": 0,
+   "favouritesCount": 10,
+   "hasCustomTimelines": false,
+   "isTranslator": false,
+   "mediaCount": 6650,
+   "statusesCount": 38029,
+   "affiliatesHighlightedLabel": {
+    "label": {
+     "badge": {
+      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
+     },
+     "description": "Underdog",
+     "url": {
+      "url": "https://twitter.com/Underdog",
+      "urlType": "DeepLink"
+     },
+     "userLabelDisplayType": "Badge",
+     "userLabelType": "BusinessLabel"
+    }
+   },
+   "possiblySensitive": false,
+   "professional": {
+    "category": [],
+    "professional_type": "Business",
+    "rest_id": "2093064754826977383"
+   }
+  },
+  "extendedEntities": {},
+  "card": {},
+  "place": {},
+  "entities": {},
+  "isRetweet": false,
+  "isQuote": false,
+  "media": [],
+  "videos": [],
+  "isConversationControlled": false
+ },
+ {
+  "type": "tweet",
+  "id": "2128252916746355080",
+  "url": "https://x.com/UnderdogNFL/status/2128252916746355080",
+  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2128252916746355080",
+  "text": "Najee Harris worked out for the Chargers on Wednesday.",
+  "fullText": "Najee Harris worked out for the Chargers on Wednesday.",
+  "source": "",
+  "retweetCount": 6,
+  "replyCount": 26,
+  "likeCount": 311,
+  "quoteCount": 14,
+  "viewCount": 127665,
+  "createdAt": "Wed Dec 02 22:20:11 +0000 2026",
+  "lang": "en",
+  "bookmarkCount": 3,
+  "isReply": false,
+  "conversationId": "2128252916746355080",
+  "author": {
+   "type": "user",
+   "userName": "UnderdogNFL",
+   "url": "https://x.com/UnderdogNFL",
+   "twitterUrl": "https://twitter.com/UnderdogNFL",
+   "id": "1449054490062110725",
+   "name": "Underdog NFL",
+   "isVerified": false,
+   "verifiedType": "Business",
+   "isBlueVerified": true,
+   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
+   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
+   "location": "",
+   "followers": 437696,
+   "following": 12,
+   "protected": false,
+   "status": "",
+   "canDm": false,
+   "canMediaTag": true,
+   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
+       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/3wHuxASkII"
+      }
+     ]
+    }
+   },
+   "fastFollowersCount": 0,
+   "favouritesCount": 10,
+   "hasCustomTimelines": false,
+   "isTranslator": false,
+   "mediaCount": 6650,
+   "statusesCount": 38029,
+   "affiliatesHighlightedLabel": {
+    "label": {
+     "badge": {
+      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
+     },
+     "description": "Underdog",
+     "url": {
+      "url": "https://twitter.com/Underdog",
+      "urlType": "DeepLink"
+     },
+     "userLabelDisplayType": "Badge",
+     "userLabelType": "BusinessLabel"
+    }
+   },
+   "possiblySensitive": false,
+   "professional": {
+    "category": [],
+    "professional_type": "Business",
+    "rest_id": "2093064754826977383"
+   }
+  },
+  "extendedEntities": {},
+  "card": {},
+  "place": {},
+  "entities": {},
+  "isRetweet": false,
+  "isQuote": false,
+  "media": [],
+  "videos": [],
+  "isConversationControlled": false
+ },
+ {
+  "type": "tweet",
+  "id": "2128248531534188821",
+  "url": "https://x.com/UnderdogNFL/status/2128248531534188821",
+  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2128248531534188821",
+  "text": "Romeo Doubs (shoulder) limited in practice Wednesday.",
+  "fullText": "Romeo Doubs (shoulder) limited in practice Wednesday.",
+  "source": "",
+  "retweetCount": 1,
+  "replyCount": 0,
+  "likeCount": 69,
+  "quoteCount": 1,
+  "viewCount": 92830,
+  "createdAt": "Wed Dec 02 22:02:45 +0000 2026",
+  "lang": "en",
+  "bookmarkCount": 1,
+  "isReply": false,
+  "conversationId": "2128248531534188821",
+  "author": {
+   "type": "user",
+   "userName": "UnderdogNFL",
+   "url": "https://x.com/UnderdogNFL",
+   "twitterUrl": "https://twitter.com/UnderdogNFL",
+   "id": "1449054490062110725",
+   "name": "Underdog NFL",
+   "isVerified": false,
+   "verifiedType": "Business",
+   "isBlueVerified": true,
+   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
+   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
+   "location": "",
+   "followers": 437696,
+   "following": 12,
+   "protected": false,
+   "status": "",
+   "canDm": false,
+   "canMediaTag": true,
+   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
+       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/3wHuxASkII"
+      }
+     ]
+    }
+   },
+   "fastFollowersCount": 0,
+   "favouritesCount": 10,
+   "hasCustomTimelines": false,
+   "isTranslator": false,
+   "mediaCount": 6650,
+   "statusesCount": 38029,
    "affiliatesHighlightedLabel": {
     "label": {
      "badge": {
