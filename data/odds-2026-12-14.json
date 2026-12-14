@@ -1,0 +1,110 @@
+{
+ "captured_at": "2026-12-14",
+ "games": [
+  {
+   "game": "PIT @ JAX",
+   "date": "2026-12-15T01:15Z",
+   "spread": "JAX -6",
+   "over_under": 37.5,
+   "provider": "DraftKings"
+  },
+  {
+   "game": "MIN @ NE",
+   "date": "2026-12-11T01:15Z",
+   "spread": null,
+   "over_under": null,
+   "provider": null
+  },
+  {
+   "game": "KC @ CIN",
+   "date": "2026-12-13T18:00Z",
+   "spread": null,
+   "over_under": null,
+   "provider": null
+  },
+  {
+   "game": "ATL @ CLE",
+   "date": "2026-12-13T18:00Z",
+   "spread": null,
+   "over_under": null,
+   "provider": null
+  },
+  {
+   "game": "TEN @ DET",
+   "date": "2026-12-13T18:00Z",
+   "spread": null,
+   "over_under": null,
+   "provider": null
+  },
+  {
+   "game": "CHI @ MIA",
+   "date": "2026-12-13T18:00Z",
+   "spread": null,
+   "over_under": null,
+   "provider": null
+  },
+  {
+   "game": "DEN @ NYJ",
+   "date": "2026-12-13T18:00Z",
+   "spread": null,
+   "over_under": null,
+   "provider": null
+  },
+  {
+   "game": "IND @ PHI",
+   "date": "2026-12-13T18:00Z",
+   "spread": null,
+   "over_under": null,
+   "provider": null
+  },
+  {
+   "game": "HOU @ WSH",
+   "date": "2026-12-13T18:00Z",
+   "spread": null,
+   "over_under": null,
+   "provider": null
+  },
+  {
+   "game": "NO @ CAR",
+   "date": "2026-12-13T18:00Z",
+   "spread": null,
+   "over_under": null,
+   "provider": null
+  },
+  {
+   "game": "TB @ BAL",
+   "date": "2026-12-13T18:00Z",
+   "spread": null,
+   "over_under": null,
+   "provider": null
+  },
+  {
+   "game": "LAC @ LV",
+   "date": "2026-12-13T21:05Z",
+   "spread": null,
+   "over_under": null,
+   "provider": null
+  },
+  {
+   "game": "LAR @ SF",
+   "date": "2026-12-13T21:25Z",
+   "spread": null,
+   "over_under": null,
+   "provider": null
+  },
+  {
+   "game": "NYG @ SEA",
+   "date": "2026-12-13T21:25Z",
+   "spread": null,
+   "over_under": null,
+   "provider": null
+  },
+  {
+   "game": "BUF @ GB",
+   "date": "2026-12-14T01:20Z",
+   "spread": null,
+   "over_under": null,
+   "provider": null
+  }
+ ]
+}
