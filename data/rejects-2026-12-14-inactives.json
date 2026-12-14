@@ -1,0 +1,373 @@
+{
+ "generated_at": "2026-12-14T06:35:36.183035+00:00",
+ "window": {
+  "since": "2026-12-13",
+  "until": "2026-12-15",
+  "days": 0.292
+ },
+ "counts": {
+  "raw": 570,
+  "unique": 82,
+  "kept": 43,
+  "kills": {
+   "out_of_window": 486,
+   "low_score": 29,
+   "retweet": 7,
+   "reply": 3
+  }
+ },
+ "note": "Every collected tweet that did not make candidates, with reason. Near-full text kept (2000-char cap) as a corpus for later league-wide analysis; raw Apify datasets also persist ~1 week in the console.",
+ "rejects": [
+  {
+   "id": "2132315436955861243",
+   "url": "https://x.com/BenjaminSolak/status/2132315436955861243",
+   "handle": "BenjaminSolak",
+   "reason": "low_score(analysis_hype)",
+   "score": 24.2,
+   "likes": 271,
+   "text": "He's got his warts but few playcallers' peak games are as peak as Matt LaFleur's peak games. So much cool stuff and so much of it hits fast."
+  },
+  {
+   "id": "2132310754846244945",
+   "url": "https://x.com/HaydenWinks/status/2132310754846244945",
+   "handle": "HaydenWinks",
+   "reason": "low_score(analysis_hype)",
+   "score": 23.8,
+   "likes": 331,
+   "text": "great analysis as usual. big changes to the chargers offense right away."
+  },
+  {
+   "id": "2132333978803671127",
+   "url": "https://x.com/BenjaminSolak/status/2132333978803671127",
+   "handle": "BenjaminSolak",
+   "reason": "low_score(analysis_hype)",
+   "score": 23.7,
+   "likes": 340,
+   "text": "Remarkable, remarkable execution from the Bills. What a spectacular drive."
+  },
+  {
+   "id": "2132350651564802375",
+   "url": "https://x.com/BenjaminSolak/status/2132350651564802375",
+   "handle": "BenjaminSolak",
+   "reason": "low_score(analysis_hype)",
+   "score": 23.1,
+   "likes": 155,
+   "text": "After a week of open questions on Joe Brady's ability to wear the HC/CEO hat and the OC hat...what a day for Brady.\n\n*Circled the wagons during a 17-point deficit\n*5 straight TD drives punctuated by a *gorgeous* 5 minute execution to eat the remainder of the clock"
+  },
+  {
+   "id": "2132340263649456557",
+   "url": "https://x.com/UnderdogNFL/status/2132340263649456557",
+   "handle": "UnderdogNFL",
+   "reason": "low_score(analysis_hype)",
+   "score": 22.5,
+   "likes": 651,
+   "text": "LaFleur: Tucker Kraft not believed to have suffered ACL injury."
+  },
+  {
+   "id": "2132330963967603150",
+   "url": "https://x.com/UnderdogNFL/status/2132330963967603150",
+   "handle": "UnderdogNFL",
+   "reason": "low_score(analysis_hype)",
+   "score": 22.3,
+   "likes": 3156,
+   "text": "\"Pass interference\"\n\nhttps://t.co/giCjQ4mhHu"
+  },
+  {
+   "id": "2132295130627629399",
+   "url": "https://x.com/UnderdogNFL/status/2132295130627629399",
+   "handle": "UnderdogNFL",
+   "reason": "low_score(analysis_hype)",
+   "score": 22.3,
+   "likes": 442,
+   "text": "Status alert: Tucker Kraft carted to locker room Sunday."
+  },
+  {
+   "id": "2132281493569384816",
+   "url": "https://x.com/UnderdogNFL/status/2132281493569384816",
+   "handle": "UnderdogNFL",
+   "reason": "low_score(analysis_hype)",
+   "score": 22.2,
+   "likes": 1421,
+   "text": "Malik Nabers has seven stitches on inside of right ring finger after getting stepped on at Thursday's practice, via @PLeonardNYDN."
+  },
+  {
+   "id": "2132313835281457208",
+   "url": "https://x.com/UnderdogNFL/status/2132313835281457208",
+   "handle": "UnderdogNFL",
+   "reason": "low_score(analysis_hype)",
+   "score": 21.6,
+   "likes": 287,
+   "text": "Status alert: Tucker Kraft (knee) won't return Sunday."
+  },
+  {
+   "id": "2132326305333121273",
+   "url": "https://x.com/UnderdogNFL/status/2132326305333121273",
+   "handle": "UnderdogNFL",
+   "reason": "low_score(analysis_hype)",
+   "score": 21.3,
+   "likes": 255,
+   "text": "Status alert: Josh Jacobs headed to medical tent Sunday."
+  },
+  {
+   "id": "2132306035855745486",
+   "url": "https://x.com/UnderdogNFL/status/2132306035855745486",
+   "handle": "UnderdogNFL",
+   "reason": "low_score(analysis_hype)",
+   "score": 20.9,
+   "likes": 1515,
+   "text": "MATTHEW GOLDEN TO THE HOUSE\n\nhttps://t.co/i2OCIdUq7G"
+  },
+  {
+   "id": "2132261973798875238",
+   "url": "https://x.com/Ihartitz/status/2132261973798875238",
+   "handle": "Ihartitz",
+   "reason": "low_score(analysis_hype)",
+   "score": 20.6,
+   "likes": 1418,
+   "text": "Trey McBride: \u201cWhy is Brock Bowers out? What is going on?\u201d https://t.co/XS13Cpo1XQ"
+  },
+  {
+   "id": "2132329022637940821",
+   "url": "https://x.com/UnderdogNFL/status/2132329022637940821",
+   "handle": "UnderdogNFL",
+   "reason": "low_score(analysis_hype)",
+   "score": 19.9,
+   "likes": 119,
+   "text": "Status alert: Josh Jacobs has returned to Sunday's game."
+  },
+  {
+   "id": "2132267690727543246",
+   "url": "https://x.com/UnderdogNFL/status/2132267690727543246",
+   "handle": "UnderdogNFL",
+   "reason": "low_score(analysis_hype)",
+   "score": 19.8,
+   "likes": 828,
+   "text": "jameis winston\u2019s first pass of the game\n\nhttps://t.co/2HVGTwp7Ge"
+  },
+  {
+   "id": "2132264194254700943",
+   "url": "https://x.com/BenjaminSolak/status/2132264194254700943",
+   "handle": "BenjaminSolak",
+   "reason": "low_score(analysis_hype)",
+   "score": 19.8,
+   "likes": 830,
+   "text": "JSN CALVIN JOHNSON RECORD CHASE IS LIIIIIIVE"
+  },
+  {
+   "id": "2132268073293922515",
+   "url": "https://x.com/UnderdogNFL/status/2132268073293922515",
+   "handle": "UnderdogNFL",
+   "reason": "low_score(analysis_hype)",
+   "score": 19.4,
+   "likes": 141,
+   "text": "Lineup alert: Jalen Milroe enters game in place of Sam Darnold on Sunday."
+  },
+  {
+   "id": "2132267535605096823",
+   "url": "https://x.com/Ihartitz/status/2132267535605096823",
+   "handle": "Ihartitz",
+   "reason": "low_score(analysis_hype)",
+   "score": 19.1,
+   "likes": 553,
+   "text": "Jameis \ud83d\ude2d\ud83d\ude2d\ud83d\ude2d https://t.co/Bl1ytbvCgO"
+  },
+  {
+   "id": "2132300929659539650",
+   "url": "https://x.com/BenjaminSolak/status/2132300929659539650",
+   "handle": "BenjaminSolak",
+   "reason": "low_score(analysis_hype)",
+   "score": 19.1,
+   "likes": 304,
+   "text": "I do not find the Packers alternates nearly as offensive as most people do\n\nThe fact that their windbreakers and overcoats on the sideline are in the modern color scheme? C\u2019mon."
+  },
+  {
+   "id": "2132334162287997159",
+   "url": "https://x.com/BenjaminSolak/status/2132334162287997159",
+   "handle": "BenjaminSolak",
+   "reason": "low_score(analysis_hype)",
+   "score": 17.3,
+   "likes": 208,
+   "text": "look at this absolute idiot"
+  },
+  {
+   "id": "2132280964248113163",
+   "url": "https://x.com/Ihartitz/status/2132280964248113163",
+   "handle": "Ihartitz",
+   "reason": "low_score(analysis_hype)",
+   "score": 16.4,
+   "likes": 16,
+   "text": "Week 14 fantasy football takeaways alongside Mr. @dwainmcfarland !\n\n-Have a day Anthony Richardson!\n-Chuba Hubbard (fantasy) MVP\n-The Chargers offense is suddenly amazing\n-Utilization changes, beyond-the-box-score missed opportunities, and MORE\n\n\ud83d\udcfd\ufe0f https://t.co/xI2dVA6F18"
+  },
+  {
+   "id": "2132332956093919583",
+   "url": "https://x.com/BenjaminSolak/status/2132332956093919583",
+   "handle": "BenjaminSolak",
+   "reason": "low_score(analysis_hype)",
+   "score": 15.4,
+   "likes": 69,
+   "text": "Keisean?"
+  },
+  {
+   "id": "2132263101961478248",
+   "url": "https://x.com/NFL_Talk_Sports/status/2132263101961478248",
+   "handle": "NFL_Talk_Sports",
+   "reason": "low_score(analysis_hype)",
+   "score": 15.2,
+   "likes": 71,
+   "text": "Update:\n\nPackers\u2019 RB Josh Jacobs (finger/ankle) will play in Week 14 vs. the Bills."
+  },
+  {
+   "id": "2132348844994122088",
+   "url": "https://x.com/Ihartitz/status/2132348844994122088",
+   "handle": "Ihartitz",
+   "reason": "low_score(analysis_hype)",
+   "score": 15.1,
+   "likes": 57,
+   "text": "That\u2019s some good clean family fun right there https://t.co/16lkHvPrJ5"
+  },
+  {
+   "id": "2132326548506026439",
+   "url": "https://x.com/BenjaminSolak/status/2132326548506026439",
+   "handle": "BenjaminSolak",
+   "reason": "low_score(analysis_hype)",
+   "score": 15.1,
+   "likes": 56,
+   "text": "https://t.co/da2Tz4PFJA that route looks familiar!"
+  },
+  {
+   "id": "2132271771873394851",
+   "url": "https://x.com/mikerodak/status/2132271771873394851",
+   "handle": "mikerodak",
+   "reason": "low_score(analysis_hype)",
+   "score": 8.7,
+   "likes": 69,
+   "text": "Brett, who reported Wednesday that Bray Hubbard will play in the Gasparilla Bowl, projects here that Hubbard will enter the 2027 NFL draft."
+  },
+  {
+   "id": "2132261972163039441",
+   "url": "https://x.com/RobDemovsky/status/2132261972163039441",
+   "handle": "RobDemovsky",
+   "reason": "low_score(analysis_hype)",
+   "score": 7.6,
+   "likes": 168,
+   "text": "Sean Rhyan is active but Aaron Banks is not."
+  },
+  {
+   "id": "2132262269182435476",
+   "url": "https://x.com/RobDemovsky/status/2132262269182435476",
+   "handle": "RobDemovsky",
+   "reason": "low_score(analysis_hype)",
+   "score": 5.4,
+   "likes": 309,
+   "text": "Packers inactives: CB Benjamin St-Juste, WR Skyy Moore, RB MarShawn Lloyd, OL Jager Burton, OL Aaron Banks, OL Donovan Jennings, DT Anthony Campbell."
+  },
+  {
+   "id": "2132261868869980635",
+   "url": "https://x.com/BuffaloBillsPR/status/2132261868869980635",
+   "handle": "BuffaloBillsPR",
+   "reason": "low_score(analysis_hype)",
+   "score": 4.0,
+   "likes": 243,
+   "text": "Gameday roster &amp; inactives \u2b07\ufe0f https://t.co/MryXk2m5v8"
+  },
+  {
+   "id": "2132297773915783476",
+   "url": "https://x.com/BenjaminSolak/status/2132297773915783476",
+   "handle": "BenjaminSolak",
+   "reason": "low_score(cold_water)",
+   "score": 23.1,
+   "likes": 704,
+   "text": "NFC North injuries are piling up. Van Ginkel done for Vikings. Cart out for Tucker Kraft. Lions lost Penei Sewell last week and Blake Miller and Sione Vaki left the game today.\n\nBears injured in Dolphins game: LB Devin Bush, EDGE Austin Booker, S Cam Lewis, TE Stephen Carlson."
+  },
+  {
+   "id": "2132340494269337981",
+   "url": "https://x.com/BenjaminSolak/status/2132340494269337981",
+   "handle": "BenjaminSolak",
+   "reason": "reply",
+   "score": null,
+   "likes": 16,
+   "text": "Keys go 0-2 and are 52-38 on the season"
+  },
+  {
+   "id": "2132321574653231391",
+   "url": "https://x.com/BenjaminSolak/status/2132321574653231391",
+   "handle": "BenjaminSolak",
+   "reason": "reply",
+   "score": null,
+   "likes": 108,
+   "text": "Yeah there\u2019s one"
+  },
+  {
+   "id": "2132313512366002681",
+   "url": "https://x.com/BenjaminSolak/status/2132313512366002681",
+   "handle": "BenjaminSolak",
+   "reason": "reply",
+   "score": null,
+   "likes": 37,
+   "text": "AND MY DEAR SON CLARK PHILLIPS"
+  },
+  {
+   "id": "2132350022109032718",
+   "url": "https://x.com/Ihartitz/status/2132350022109032718",
+   "handle": "Ihartitz",
+   "reason": "retweet",
+   "score": null,
+   "likes": 5707,
+   "text": "RT @CHGO_Bears: Luther Burden on INSANE touchdown vs Miami\ud83d\udd25 https://t.co/uoR0NjKwNR"
+  },
+  {
+   "id": "2132343154124972379",
+   "url": "https://x.com/Ihartitz/status/2132343154124972379",
+   "handle": "Ihartitz",
+   "reason": "retweet",
+   "score": null,
+   "likes": 5617,
+   "text": "RT @GarrettWilson_V: \ud83d\ude02\ud83d\ude02\ud83d\udc80\ud83d\udc80\ud83e\udd77\ud83e\udd77"
+  },
+  {
+   "id": "2132311090000261224",
+   "url": "https://x.com/BenjaminSolak/status/2132311090000261224",
+   "handle": "BenjaminSolak",
+   "reason": "retweet",
+   "score": null,
+   "likes": 813,
+   "text": "RT @FB_FilmAnalysis: This small tweak fixed Justin Herbert \n\n(no it wasn\u2019t just the Raiders defense though that\u2019s part of it) https://t.co/\u2026"
+  },
+  {
+   "id": "2132310509336895982",
+   "url": "https://x.com/HaydenWinks/status/2132310509336895982",
+   "handle": "HaydenWinks",
+   "reason": "retweet",
+   "score": null,
+   "likes": 361,
+   "text": "RT @MattHarmon_BYB: Brave."
+  },
+  {
+   "id": "2132305748331995633",
+   "url": "https://x.com/FantasyPtsData/status/2132305748331995633",
+   "handle": "FantasyPtsData",
+   "reason": "retweet",
+   "score": null,
+   "likes": 113,
+   "text": "RT @RyanJ_Heath: Time to drop all the stats you need to know after Week 14, via @FantasyPtsData!\n\n1. Across 14 career games above a 90% sna\u2026"
+  },
+  {
+   "id": "2132316263472934919",
+   "url": "https://x.com/RapSheet/status/2132316263472934919",
+   "handle": "RapSheet",
+   "reason": "retweet",
+   "score": null,
+   "likes": 283,
+   "text": "RT @BuffaloBillsPR: Injury Update: CB Dee Alford (arm) is OUT."
+  },
+  {
+   "id": "2132298000068477229",
+   "url": "https://x.com/RapSheet/status/2132298000068477229",
+   "handle": "RapSheet",
+   "reason": "retweet",
+   "score": null,
+   "likes": 2292,
+   "text": "RT @ESPNNFL: Packers TE Tucker Kraft was carted off with an apparent leg injury vs. the Bills.\n\n(\ud83d\udcfa NBC) https://t.co/M2geLrNClx"
+  }
+ ]
+}

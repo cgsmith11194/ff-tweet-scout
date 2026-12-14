@@ -1,430 +1,80 @@
 [
  {
   "type": "tweet",
-  "id": "2131398669412741287",
-  "url": "https://x.com/kyle_borg/status/2131398669412741287",
-  "twitterUrl": "https://twitter.com/kyle_borg/status/2131398669412741287",
-  "text": "Can't wait for when the Jaylen Warren documentary drops and we hear about what happened here...\n\nWeeks 1-8: 6.9 Yards per Touch (#1 in NFL)\n\nWeek 9: BYE\n\nWeeks 10-13: 3.1 (DEAD LAST among qualifying RBs)",
-  "fullText": "Can't wait for when the Jaylen Warren documentary drops and we hear about what happened here...\n\nWeeks 1-8: 6.9 Yards per Touch (#1 in NFL)\n\nWeek 9: BYE\n\nWeeks 10-13: 3.1 (DEAD LAST among qualifying RBs)",
+  "id": "2132217614089027653",
+  "url": "https://x.com/GuruFantasyWrld/status/2132217614089027653",
+  "twitterUrl": "https://twitter.com/GuruFantasyWrld/status/2132217614089027653",
+  "text": "People were really calling Joe Milton a starter because he lit up the Cowboys \ud83d\ude02",
+  "fullText": "People were really calling Joe Milton a starter because he lit up the Cowboys \ud83d\ude02",
   "source": "",
-  "retweetCount": 4,
-  "replyCount": 14,
-  "likeCount": 221,
-  "quoteCount": 0,
-  "viewCount": 41082,
-  "createdAt": "Fri Dec 11 14:40:16 +0000 2026",
-  "lang": "en",
-  "bookmarkCount": 4,
-  "isReply": false,
-  "conversationId": "2131398669412741287",
-  "isPinned": false,
-  "author": {
-   "type": "user",
-   "userName": "kyle_borg",
-   "url": "https://x.com/kyle_borg",
-   "twitterUrl": "https://twitter.com/kyle_borg",
-   "id": "251284430",
-   "name": "Kyle Borgognoni",
-   "isVerified": false,
-   "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/1530787717755179009/b2ek0BcX_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/251284430/1716293715",
-   "description": "Take Jesus at His Word\n\n @TheFFBallers Unnecessary Statistics, Writer, DFS & Dynasty Pods Host\n\nI\u2019ve watched Mighty Ducks a time or two",
-   "location": "Atlanta, GA",
-   "followers": 35681,
-   "following": 1190,
-   "protected": false,
-   "status": "",
-   "canDm": true,
-   "canMediaTag": false,
-   "createdAt": "Sat Feb 12 20:36:49 +0000 2011",
-   "entities": {
-    "description": {}
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 18091,
-   "hasCustomTimelines": true,
-   "isTranslator": false,
-   "mediaCount": 2080,
-   "statusesCount": 11453,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/1641503399802978304/BnW4EBR6_bigger.jpg"
-     },
-     "description": "Fantasy Footballers",
-     "url": {
-      "url": "https://twitter.com/TheFFBallers",
-      "urlType": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel"
-    }
-   },
-   "possiblySensitive": false,
-   "pinnedTweetIds": [
-    "1812821349364072823"
-   ]
-  },
-  "extendedEntities": {},
-  "card": {},
-  "place": {},
-  "entities": {
-   "hashtags": [],
-   "symbols": [],
-   "urls": [],
-   "user_mentions": []
-  },
-  "isRetweet": false,
-  "isQuote": false,
-  "media": [],
-  "videos": [],
-  "isConversationControlled": false
- },
- {
-  "type": "tweet",
-  "id": "2130761381356122498",
-  "url": "https://x.com/kyle_borg/status/2130761381356122498",
-  "twitterUrl": "https://twitter.com/kyle_borg/status/2130761381356122498",
-  "text": "So... Michael Wilson is still tied for NFL lead in targets inside the 10-yard line???\n\nThat dude has not played since Week 9. https://t.co/fPaCR3erm1",
-  "fullText": "So... Michael Wilson is still tied for NFL lead in targets inside the 10-yard line???\n\nThat dude has not played since Week 9. https://t.co/fPaCR3erm1",
-  "source": "",
-  "retweetCount": 5,
+  "retweetCount": 3,
   "replyCount": 2,
-  "likeCount": 118,
-  "quoteCount": 0,
-  "viewCount": 8968,
-  "createdAt": "Wed Dec 09 20:27:55 +0000 2026",
-  "lang": "en",
-  "bookmarkCount": 3,
-  "isReply": false,
-  "conversationId": "2130761381356122498",
-  "possiblySensitive": false,
-  "isPinned": false,
-  "author": {
-   "type": "user",
-   "userName": "kyle_borg",
-   "url": "https://x.com/kyle_borg",
-   "twitterUrl": "https://twitter.com/kyle_borg",
-   "id": "251284430",
-   "name": "Kyle Borgognoni",
-   "isVerified": false,
-   "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/1530787717755179009/b2ek0BcX_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/251284430/1716293715",
-   "description": "Take Jesus at His Word\n\n @TheFFBallers Unnecessary Statistics, Writer, DFS & Dynasty Pods Host\n\nI\u2019ve watched Mighty Ducks a time or two",
-   "location": "Atlanta, GA",
-   "followers": 35681,
-   "following": 1190,
-   "protected": false,
-   "status": "",
-   "canDm": true,
-   "canMediaTag": false,
-   "createdAt": "Sat Feb 12 20:36:49 +0000 2011",
-   "entities": {
-    "description": {}
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 18091,
-   "hasCustomTimelines": true,
-   "isTranslator": false,
-   "mediaCount": 2080,
-   "statusesCount": 11453,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/1641503399802978304/BnW4EBR6_bigger.jpg"
-     },
-     "description": "Fantasy Footballers",
-     "url": {
-      "url": "https://twitter.com/TheFFBallers",
-      "urlType": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel"
-    }
-   },
-   "possiblySensitive": false,
-   "pinnedTweetIds": [
-    "1812821349364072823"
-   ]
-  },
-  "extendedEntities": {
-   "media": [
-    {
-     "allow_download_status": {
-      "allow_download": true
-     },
-     "display_url": "pic.x.com/fPaCR3erm1",
-     "expanded_url": "https://x.com/kyle_borg/status/2130761381356122498/photo/1",
-     "ext_media_availability": {
-      "status": "Available"
-     },
-     "features": {
-      "large": {
-       "faces": []
-      },
-      "medium": {
-       "faces": []
-      },
-      "orig": {
-       "faces": []
-      },
-      "small": {
-       "faces": []
-      }
-     },
-     "id_str": "2130761227424907264",
-     "indices": [
-      126,
-      149
-     ],
-     "media_key": "3_2130761227424907264",
-     "media_results": {
-      "result": {
-       "media_key": "3_2130761227424907264"
-      }
-     },
-     "media_url_https": "https://pbs.twimg.com/media/HZH8DA3WQAA7UqA.png",
-     "original_info": {
-      "focus_rects": [
-       {
-        "h": 345,
-        "w": 616,
-        "x": 47,
-        "y": 0
-       },
-       {
-        "h": 345,
-        "w": 345,
-        "x": 183,
-        "y": 0
-       },
-       {
-        "h": 345,
-        "w": 303,
-        "x": 204,
-        "y": 0
-       },
-       {
-        "h": 345,
-        "w": 173,
-        "x": 269,
-        "y": 0
-       },
-       {
-        "h": 345,
-        "w": 749,
-        "x": 0,
-        "y": 0
-       }
-      ],
-      "height": 345,
-      "width": 749
-     },
-     "sizes": {
-      "large": {
-       "h": 345,
-       "resize": "fit",
-       "w": 749
-      },
-      "medium": {
-       "h": 345,
-       "resize": "fit",
-       "w": 749
-      },
-      "small": {
-       "h": 313,
-       "resize": "fit",
-       "w": 680
-      },
-      "thumb": {
-       "h": 150,
-       "resize": "crop",
-       "w": 150
-      }
-     },
-     "type": "photo",
-     "url": "https://t.co/fPaCR3erm1"
-    }
-   ]
-  },
-  "card": {},
-  "place": {},
-  "entities": {
-   "media": [
-    {
-     "allow_download_status": {
-      "allow_download": true
-     },
-     "display_url": "pic.x.com/fPaCR3erm1",
-     "expanded_url": "https://x.com/kyle_borg/status/2130761381356122498/photo/1",
-     "ext_media_availability": {
-      "status": "Available"
-     },
-     "features": {
-      "large": {
-       "faces": []
-      },
-      "medium": {
-       "faces": []
-      },
-      "orig": {
-       "faces": []
-      },
-      "small": {
-       "faces": []
-      }
-     },
-     "id_str": "2130761227424907264",
-     "indices": [
-      126,
-      149
-     ],
-     "media_key": "3_2130761227424907264",
-     "media_results": {
-      "result": {
-       "media_key": "3_2130761227424907264"
-      }
-     },
-     "media_url_https": "https://pbs.twimg.com/media/HZH8DA3WQAA7UqA.png",
-     "original_info": {
-      "focus_rects": [
-       {
-        "h": 345,
-        "w": 616,
-        "x": 47,
-        "y": 0
-       },
-       {
-        "h": 345,
-        "w": 345,
-        "x": 183,
-        "y": 0
-       },
-       {
-        "h": 345,
-        "w": 303,
-        "x": 204,
-        "y": 0
-       },
-       {
-        "h": 345,
-        "w": 173,
-        "x": 269,
-        "y": 0
-       },
-       {
-        "h": 345,
-        "w": 749,
-        "x": 0,
-        "y": 0
-       }
-      ],
-      "height": 345,
-      "width": 749
-     },
-     "sizes": {
-      "large": {
-       "h": 345,
-       "resize": "fit",
-       "w": 749
-      },
-      "medium": {
-       "h": 345,
-       "resize": "fit",
-       "w": 749
-      },
-      "small": {
-       "h": 313,
-       "resize": "fit",
-       "w": 680
-      },
-      "thumb": {
-       "h": 150,
-       "resize": "crop",
-       "w": 150
-      }
-     },
-     "type": "photo",
-     "url": "https://t.co/fPaCR3erm1"
-    }
-   ]
-  },
-  "isRetweet": false,
-  "isQuote": false,
-  "media": [
-   "https://pbs.twimg.com/media/HZH8DA3WQAA7UqA.png"
-  ],
-  "videos": [],
-  "isConversationControlled": false
- },
- {
-  "type": "tweet",
-  "id": "2130720157366358408",
-  "url": "https://x.com/kyle_borg/status/2130720157366358408",
-  "twitterUrl": "https://twitter.com/kyle_borg/status/2130720157366358408",
-  "text": "WRs w/ 15+% of routes* \u27a1\ufe0f 1st down over the last month:\n\n20.0%- Pat Bryant\n17.6%- Jaxon Smith-Njigba\n16.7%- DeVonta Smith, Konata Mumpfield \ud83d\udc40\n16.4%- CeeDee Lamb, Mike Evans\n15.9%- Keenan Allen\n15.7%- Ladd McConkey\n15.2%- Justin Jefferson\n\n*min 60 routes run",
-  "fullText": "WRs w/ 15+% of routes* \u27a1\ufe0f 1st down over the last month:\n\n20.0%- Pat Bryant\n17.6%- Jaxon Smith-Njigba\n16.7%- DeVonta Smith, Konata Mumpfield \ud83d\udc40\n16.4%- CeeDee Lamb, Mike Evans\n15.9%- Keenan Allen\n15.7%- Ladd McConkey\n15.2%- Justin Jefferson\n\n*min 60 routes run",
-  "source": "",
-  "retweetCount": 0,
-  "replyCount": 3,
-  "likeCount": 9,
-  "quoteCount": 0,
-  "viewCount": 3428,
-  "createdAt": "Wed Dec 09 17:44:07 +0000 2026",
+  "likeCount": 193,
+  "quoteCount": 2,
+  "viewCount": 12471,
+  "createdAt": "Sun Dec 13 20:54:28 +0000 2026",
   "lang": "en",
   "bookmarkCount": 0,
   "isReply": false,
-  "conversationId": "2130720157366358408",
+  "conversationId": "2132217614089027653",
   "isPinned": false,
   "author": {
    "type": "user",
-   "userName": "kyle_borg",
-   "url": "https://x.com/kyle_borg",
-   "twitterUrl": "https://twitter.com/kyle_borg",
-   "id": "251284430",
-   "name": "Kyle Borgognoni",
+   "userName": "GuruFantasyWrld",
+   "url": "https://x.com/GuruFantasyWrld",
+   "twitterUrl": "https://twitter.com/GuruFantasyWrld",
+   "id": "55166168",
+   "name": "David J. Gautieri",
    "isVerified": false,
    "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/1530787717755179009/b2ek0BcX_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/251284430/1716293715",
-   "description": "Take Jesus at His Word\n\n @TheFFBallers Unnecessary Statistics, Writer, DFS & Dynasty Pods Host\n\nI\u2019ve watched Mighty Ducks a time or two",
-   "location": "Atlanta, GA",
-   "followers": 35681,
-   "following": 1190,
+   "profilePicture": "https://pbs.twimg.com/profile_images/1539605709989580800/a8BJqown_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/55166168/1655905596",
+   "description": "A Top TE Means More Than You Think, Write It On My Tombstone | Luther Burden Stan | Dynasty \u2764\ufe0f | Ageist | Creator of @GuruFFWrld",
+   "location": "GuruFantasyWorld.com",
+   "followers": 50752,
+   "following": 1440,
    "protected": false,
    "status": "",
-   "canDm": true,
-   "canMediaTag": false,
-   "createdAt": "Sat Feb 12 20:36:49 +0000 2011",
+   "canDm": false,
+   "canMediaTag": true,
+   "createdAt": "Thu Jul 09 06:46:03 +0000 2009",
    "entities": {
-    "description": {}
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 18091,
-   "hasCustomTimelines": true,
-   "isTranslator": false,
-   "mediaCount": 2080,
-   "statusesCount": 11453,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/1641503399802978304/BnW4EBR6_bigger.jpg"
-     },
-     "description": "Fantasy Footballers",
-     "url": {
-      "url": "https://twitter.com/TheFFBallers",
-      "urlType": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel"
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "Patreon.com/GuruFantasyWor\u2026",
+       "expanded_url": "http://Patreon.com/GuruFantasyWorld",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/W4BebDE0ID"
+      }
+     ]
     }
    },
+   "favouritesCount": 84105,
+   "isTranslator": false,
+   "mediaCount": 4331,
+   "statusesCount": 45442,
+   "translatorTypeEnum": "none",
+   "affiliatesHighlightedLabel": {},
    "possiblySensitive": false,
    "pinnedTweetIds": [
-    "1812821349364072823"
-   ]
+    "1751305543136772591"
+   ],
+   "professional": {
+    "category": [
+     {
+      "icon_name": "IconBriefcaseStroke",
+      "id": 1042,
+      "name": "Content Creator"
+     }
+    ],
+    "professional_type": "Business",
+    "rest_id": "1689040535741247763"
+   }
   },
   "extendedEntities": {},
   "card": {},
@@ -438,218 +88,171 @@
  },
  {
   "type": "tweet",
-  "id": "2129956084043686169",
-  "url": "https://x.com/kyle_borg/status/2129956084043686169",
-  "twitterUrl": "https://twitter.com/kyle_borg/status/2129956084043686169",
-  "text": "RT @49ers: Got it done on the road\ud83e\udd1d\n\n@Lexus post game interview with Keenan Allen\n\nKeenan Allen | #ProBowlVote https://t.co/SOwwiE4eH7",
-  "fullText": "RT @49ers: Got it done on the road\ud83e\udd1d\n\n@Lexus post game interview with Keenan Allen\n\nKeenan Allen | #ProBowlVote https://t.co/SOwwiE4eH7",
-  "source": "Twitter Web App",
-  "retweetCount": 144,
-  "replyCount": 17,
-  "likeCount": 2113,
-  "quoteCount": 2,
-  "viewCount": 66029,
-  "createdAt": "Mon Dec 07 15:07:57 +0000 2026",
+  "id": "2131380661957411041",
+  "url": "https://x.com/GuruFantasyWrld/status/2131380661957411041",
+  "twitterUrl": "https://twitter.com/GuruFantasyWrld/status/2131380661957411041",
+  "text": "Donating to one of D\u2019Andre Swift\u2019s preferred charities since he\u2019s the only mutherfucker who came through for me here.\n\nMerry Christmas \ud83c\udf81\ud83c\udf84 https://t.co/4KAlifYbiC",
+  "fullText": "Donating to one of D\u2019Andre Swift\u2019s preferred charities since he\u2019s the only mutherfucker who came through for me here.\n\nMerry Christmas \ud83c\udf81\ud83c\udf84 https://t.co/4KAlifYbiC",
+  "source": "",
+  "retweetCount": 0,
+  "replyCount": 4,
+  "likeCount": 135,
+  "quoteCount": 0,
+  "viewCount": 16696,
+  "createdAt": "Fri Dec 11 13:28:43 +0000 2026",
   "lang": "en",
-  "bookmarkCount": 74,
+  "quoteId": "2092091377962111436",
+  "bookmarkCount": 1,
   "isReply": false,
-  "conversationId": "2129956084043686169",
+  "conversationId": "2131380661957411041",
   "possiblySensitive": false,
   "isPinned": false,
   "author": {
    "type": "user",
-   "userName": "kyle_borg",
-   "url": "https://x.com/kyle_borg",
-   "twitterUrl": "https://twitter.com/kyle_borg",
-   "id": "251284430",
-   "name": "Kyle Borgognoni",
+   "userName": "GuruFantasyWrld",
+   "url": "https://x.com/GuruFantasyWrld",
+   "twitterUrl": "https://twitter.com/GuruFantasyWrld",
+   "id": "55166168",
+   "name": "David J. Gautieri",
    "isVerified": false,
    "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/1530787717755179009/b2ek0BcX_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/251284430/1716293715",
-   "description": "Take Jesus at His Word\n\n @TheFFBallers Unnecessary Statistics, Writer, DFS & Dynasty Pods Host\n\nI\u2019ve watched Mighty Ducks a time or two",
-   "location": "Atlanta, GA",
-   "followers": 35681,
-   "following": 1190,
+   "profilePicture": "https://pbs.twimg.com/profile_images/1539605709989580800/a8BJqown_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/55166168/1655905596",
+   "description": "A Top TE Means More Than You Think, Write It On My Tombstone | Luther Burden Stan | Dynasty \u2764\ufe0f | Ageist | Creator of @GuruFFWrld",
+   "location": "GuruFantasyWorld.com",
+   "followers": 50752,
+   "following": 1440,
    "protected": false,
    "status": "",
-   "canDm": true,
-   "canMediaTag": false,
-   "createdAt": "Sat Feb 12 20:36:49 +0000 2011",
+   "canDm": false,
+   "canMediaTag": true,
+   "createdAt": "Thu Jul 09 06:46:03 +0000 2009",
    "entities": {
-    "description": {}
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 18091,
-   "hasCustomTimelines": true,
-   "isTranslator": false,
-   "mediaCount": 2080,
-   "statusesCount": 11453,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/1641503399802978304/BnW4EBR6_bigger.jpg"
-     },
-     "description": "Fantasy Footballers",
-     "url": {
-      "url": "https://twitter.com/TheFFBallers",
-      "urlType": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel"
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "Patreon.com/GuruFantasyWor\u2026",
+       "expanded_url": "http://Patreon.com/GuruFantasyWorld",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/W4BebDE0ID"
+      }
+     ]
     }
    },
+   "favouritesCount": 84105,
+   "isTranslator": false,
+   "mediaCount": 4331,
+   "statusesCount": 45442,
+   "translatorTypeEnum": "none",
+   "affiliatesHighlightedLabel": {},
    "possiblySensitive": false,
    "pinnedTweetIds": [
-    "1812821349364072823"
-   ]
+    "1751305543136772591"
+   ],
+   "professional": {
+    "category": [
+     {
+      "icon_name": "IconBriefcaseStroke",
+      "id": 1042,
+      "name": "Content Creator"
+     }
+    ],
+    "professional_type": "Business",
+    "rest_id": "1689040535741247763"
+   }
   },
   "extendedEntities": {
    "media": [
     {
-     "additional_media_info": {
-      "monetizable": false,
-      "source_user": {
-       "user_results": {
-        "result": {
-         "__typename": "User",
-         "affiliates_highlighted_label": {
-          "label": {
-           "badge": {
-            "url": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_bigger.jpg"
-           },
-           "description": "NFL",
-           "url": {
-            "url": "https://twitter.com/NFL",
-            "urlType": "DeepLink"
-           },
-           "userLabelDisplayType": "Badge",
-           "userLabelType": "BusinessLabel"
-          }
-         },
-         "has_graduated_access": true,
-         "id": "VXNlcjo0MzQwMzc3OA==",
-         "is_blue_verified": true,
-         "legacy": {
-          "blocked_by": false,
-          "blocking": false,
-          "can_dm": true,
-          "can_media_tag": true,
-          "created_at": "Fri May 29 20:34:37 +0000 2009",
-          "default_profile": false,
-          "default_profile_image": false,
-          "description": "Official Twitter account of the 5x Super Bowl Champion San Francisco 49ers. \ud83c\uddf2\ud83c\uddfd @49ersESP \ud83c\udde6\ud83c\uddea @49ersARA \ud83c\udfdf @LevisStadium \ud83e\udd1d @49ersFoundation",
-          "entities": {
-           "description": {},
-           "url": {
-            "urls": [
-             {
-              "display_url": "49ers.com",
-              "expanded_url": "http://49ers.com",
-              "indices": [
-               0,
-               23
-              ],
-              "url": "https://t.co/fmRv5Jcmtr"
-             }
-            ]
-           }
-          },
-          "fast_followers_count": 0,
-          "favourites_count": 15379,
-          "follow_request_sent": false,
-          "followed_by": false,
-          "followers_count": 2348580,
-          "following": false,
-          "friends_count": 504,
-          "has_custom_timelines": true,
-          "is_translator": false,
-          "listed_count": 11025,
-          "location": "",
-          "media_count": 34535,
-          "muting": false,
-          "name": "San Francisco 49ers",
-          "needs_phone_verification": false,
-          "normal_followers_count": 2348580,
-          "notifications": false,
-          "pinned_tweet_ids_str": [
-           "2132270457013604406"
-          ],
-          "possibly_sensitive": false,
-          "profile_banner_url": "https://pbs.twimg.com/profile_banners/43403778/1796835962",
-          "profile_image_url_https": "https://pbs.twimg.com/profile_images/2130710571754680321/LFoVSDAU_normal.png",
-          "profile_interstitial_type": "",
-          "protected": false,
-          "screen_name": "49ers",
-          "statuses_count": 67451,
-          "time_zone": "",
-          "translator_type": "none",
-          "url": "https://t.co/fmRv5Jcmtr",
-          "utc_offset": 0,
-          "verified": false,
-          "verified_type": "Business",
-          "want_retweets": false,
-          "withheld_description": "",
-          "withheld_scope": ""
-         },
-         "professional": {
-          "category": [
-           {
-            "icon_name": "IconBriefcaseStroke",
-            "id": 1002,
-            "name": "Professional Sports Team"
-           }
-          ],
-          "professional_type": "Business",
-          "rest_id": "1471918546401648640"
-         },
-         "profile_image_shape": "Square",
-         "rest_id": "43403778",
-         "super_follow_eligible": false,
-         "super_followed_by": false,
-         "super_following": false,
-         "tipjar_settings": {}
-        }
-       }
-      }
+     "allow_download_status": {
+      "allow_download": true
      },
-     "display_url": "pic.x.com/SOwwiE4eH7",
-     "expanded_url": "https://x.com/49ers/status/2129735139076833429/video/1",
+     "display_url": "pic.x.com/4KAlifYbiC",
+     "expanded_url": "https://x.com/GuruFantasyWrld/status/2131380661957411041/photo/1",
      "ext_media_availability": {
       "status": "Available"
      },
-     "id_str": "2129723025922899969",
-     "indices": [
-      111,
-      134
-     ],
-     "media_key": "13_2129723025922899969",
-     "media_results": {
-      "result": {
-       "media_key": "13_2129723025922899969"
+     "features": {
+      "large": {
+       "faces": []
+      },
+      "medium": {
+       "faces": []
+      },
+      "orig": {
+       "faces": []
+      },
+      "small": {
+       "faces": []
       }
      },
-     "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2129723025922899969/img/0Nsvz7ZP0s5BYZYL.jpg",
+     "id_str": "2131380657259446272",
+     "indices": [
+      138,
+      161
+     ],
+     "media_key": "3_2131380657259446272",
+     "media_results": {
+      "result": {
+       "media_key": "3_2131380657259446272"
+      }
+     },
+     "media_url_https": "https://pbs.twimg.com/media/HZQvak0WgAA_Ty-.jpg",
      "original_info": {
-      "focus_rects": [],
-      "height": 1920,
-      "width": 1080
+      "focus_rects": [
+       {
+        "h": 655,
+        "w": 1170,
+        "x": 0,
+        "y": 0
+       },
+       {
+        "h": 1170,
+        "w": 1170,
+        "x": 0,
+        "y": 0
+       },
+       {
+        "h": 1249,
+        "w": 1096,
+        "x": 0,
+        "y": 0
+       },
+       {
+        "h": 1249,
+        "w": 625,
+        "x": 0,
+        "y": 0
+       },
+       {
+        "h": 1249,
+        "w": 1170,
+        "x": 0,
+        "y": 0
+       }
+      ],
+      "height": 1249,
+      "width": 1170
      },
      "sizes": {
       "large": {
-       "h": 1920,
+       "h": 1249,
        "resize": "fit",
-       "w": 1080
+       "w": 1170
       },
       "medium": {
        "h": 1200,
        "resize": "fit",
-       "w": 675
+       "w": 1124
       },
       "small": {
        "h": 680,
        "resize": "fit",
-       "w": 383
+       "w": 637
       },
       "thumb": {
        "h": 150,
@@ -657,203 +260,101 @@
        "w": 150
       }
      },
-     "source_status_id_str": "2129735139076833429",
-     "source_user_id_str": "43403778",
-     "type": "video",
-     "url": "https://t.co/SOwwiE4eH7",
-     "video_info": {
-      "aspect_ratio": [
-       9,
-       16
-      ],
-      "duration_millis": 91509,
-      "variants": [
-       {
-        "content_type": "application/x-mpegURL",
-        "url": "https://video.twimg.com/amplify_video/2129723025922899969/pl/UaVEH4kvL7qm7AN2.m3u8?tag=29&v=7f0"
-       },
-       {
-        "bitrate": 632000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/amplify_video/2129723025922899969/vid/avc1/320x568/tyQ2E_IdXjEhUd6-.mp4?tag=29"
-       },
-       {
-        "bitrate": 950000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/amplify_video/2129723025922899969/vid/avc1/480x852/QPnT5lTouoX-KGpe.mp4?tag=29"
-       },
-       {
-        "bitrate": 2176000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/amplify_video/2129723025922899969/vid/avc1/720x1280/yU5cn-AdWBwHTV35.mp4?tag=29"
-       },
-       {
-        "bitrate": 10368000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/amplify_video/2129723025922899969/vid/avc1/1080x1920/sxFrfVqDLsMYa2mB.mp4?tag=29"
-       }
-      ]
-     }
+     "type": "photo",
+     "url": "https://t.co/4KAlifYbiC"
     }
    ]
   },
   "card": {},
   "place": {},
   "entities": {
-   "hashtags": [
-    {
-     "indices": [
-      98,
-      110
-     ],
-     "text": "ProBowlVote"
-    }
-   ],
    "media": [
     {
-     "additional_media_info": {
-      "monetizable": false,
-      "source_user": {
-       "user_results": {
-        "result": {
-         "__typename": "User",
-         "affiliates_highlighted_label": {
-          "label": {
-           "badge": {
-            "url": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_bigger.jpg"
-           },
-           "description": "NFL",
-           "url": {
-            "url": "https://twitter.com/NFL",
-            "urlType": "DeepLink"
-           },
-           "userLabelDisplayType": "Badge",
-           "userLabelType": "BusinessLabel"
-          }
-         },
-         "has_graduated_access": true,
-         "id": "VXNlcjo0MzQwMzc3OA==",
-         "is_blue_verified": true,
-         "legacy": {
-          "blocked_by": false,
-          "blocking": false,
-          "can_dm": true,
-          "can_media_tag": true,
-          "created_at": "Fri May 29 20:34:37 +0000 2009",
-          "default_profile": false,
-          "default_profile_image": false,
-          "description": "Official Twitter account of the 5x Super Bowl Champion San Francisco 49ers. \ud83c\uddf2\ud83c\uddfd @49ersESP \ud83c\udde6\ud83c\uddea @49ersARA \ud83c\udfdf @LevisStadium \ud83e\udd1d @49ersFoundation",
-          "entities": {
-           "description": {},
-           "url": {
-            "urls": [
-             {
-              "display_url": "49ers.com",
-              "expanded_url": "http://49ers.com",
-              "indices": [
-               0,
-               23
-              ],
-              "url": "https://t.co/fmRv5Jcmtr"
-             }
-            ]
-           }
-          },
-          "fast_followers_count": 0,
-          "favourites_count": 15379,
-          "follow_request_sent": false,
-          "followed_by": false,
-          "followers_count": 2348580,
-          "following": false,
-          "friends_count": 504,
-          "has_custom_timelines": true,
-          "is_translator": false,
-          "listed_count": 11025,
-          "location": "",
-          "media_count": 34535,
-          "muting": false,
-          "name": "San Francisco 49ers",
-          "needs_phone_verification": false,
-          "normal_followers_count": 2348580,
-          "notifications": false,
-          "pinned_tweet_ids_str": [
-           "2132270457013604406"
-          ],
-          "possibly_sensitive": false,
-          "profile_banner_url": "https://pbs.twimg.com/profile_banners/43403778/1796835962",
-          "profile_image_url_https": "https://pbs.twimg.com/profile_images/2130710571754680321/LFoVSDAU_normal.png",
-          "profile_interstitial_type": "",
-          "protected": false,
-          "screen_name": "49ers",
-          "statuses_count": 67451,
-          "time_zone": "",
-          "translator_type": "none",
-          "url": "https://t.co/fmRv5Jcmtr",
-          "utc_offset": 0,
-          "verified": false,
-          "verified_type": "Business",
-          "want_retweets": false,
-          "withheld_description": "",
-          "withheld_scope": ""
-         },
-         "professional": {
-          "category": [
-           {
-            "icon_name": "IconBriefcaseStroke",
-            "id": 1002,
-            "name": "Professional Sports Team"
-           }
-          ],
-          "professional_type": "Business",
-          "rest_id": "1471918546401648640"
-         },
-         "profile_image_shape": "Square",
-         "rest_id": "43403778",
-         "super_follow_eligible": false,
-         "super_followed_by": false,
-         "super_following": false,
-         "tipjar_settings": {}
-        }
-       }
-      }
+     "allow_download_status": {
+      "allow_download": true
      },
-     "display_url": "pic.x.com/SOwwiE4eH7",
-     "expanded_url": "https://x.com/49ers/status/2129735139076833429/video/1",
+     "display_url": "pic.x.com/4KAlifYbiC",
+     "expanded_url": "https://x.com/GuruFantasyWrld/status/2131380661957411041/photo/1",
      "ext_media_availability": {
       "status": "Available"
      },
-     "id_str": "2129723025922899969",
-     "indices": [
-      111,
-      134
-     ],
-     "media_key": "13_2129723025922899969",
-     "media_results": {
-      "result": {
-       "media_key": "13_2129723025922899969"
+     "features": {
+      "large": {
+       "faces": []
+      },
+      "medium": {
+       "faces": []
+      },
+      "orig": {
+       "faces": []
+      },
+      "small": {
+       "faces": []
       }
      },
-     "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2129723025922899969/img/0Nsvz7ZP0s5BYZYL.jpg",
+     "id_str": "2131380657259446272",
+     "indices": [
+      138,
+      161
+     ],
+     "media_key": "3_2131380657259446272",
+     "media_results": {
+      "result": {
+       "media_key": "3_2131380657259446272"
+      }
+     },
+     "media_url_https": "https://pbs.twimg.com/media/HZQvak0WgAA_Ty-.jpg",
      "original_info": {
-      "focus_rects": [],
-      "height": 1920,
-      "width": 1080
+      "focus_rects": [
+       {
+        "h": 655,
+        "w": 1170,
+        "x": 0,
+        "y": 0
+       },
+       {
+        "h": 1170,
+        "w": 1170,
+        "x": 0,
+        "y": 0
+       },
+       {
+        "h": 1249,
+        "w": 1096,
+        "x": 0,
+        "y": 0
+       },
+       {
+        "h": 1249,
+        "w": 625,
+        "x": 0,
+        "y": 0
+       },
+       {
+        "h": 1249,
+        "w": 1170,
+        "x": 0,
+        "y": 0
+       }
+      ],
+      "height": 1249,
+      "width": 1170
      },
      "sizes": {
       "large": {
-       "h": 1920,
+       "h": 1249,
        "resize": "fit",
-       "w": 1080
+       "w": 1170
       },
       "medium": {
        "h": 1200,
        "resize": "fit",
-       "w": 675
+       "w": 1124
       },
       "small": {
        "h": 680,
        "resize": "fit",
-       "w": 383
+       "w": 637
       },
       "thumb": {
        "h": 150,
@@ -861,1294 +362,83 @@
        "w": 150
       }
      },
-     "source_status_id_str": "2129735139076833429",
-     "source_user_id_str": "43403778",
-     "type": "video",
-     "url": "https://t.co/SOwwiE4eH7",
-     "video_info": {
-      "aspect_ratio": [
-       9,
-       16
-      ],
-      "duration_millis": 91509,
-      "variants": [
-       {
-        "content_type": "application/x-mpegURL",
-        "url": "https://video.twimg.com/amplify_video/2129723025922899969/pl/UaVEH4kvL7qm7AN2.m3u8?tag=29&v=7f0"
-       },
-       {
-        "bitrate": 632000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/amplify_video/2129723025922899969/vid/avc1/320x568/tyQ2E_IdXjEhUd6-.mp4?tag=29"
-       },
-       {
-        "bitrate": 950000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/amplify_video/2129723025922899969/vid/avc1/480x852/QPnT5lTouoX-KGpe.mp4?tag=29"
-       },
-       {
-        "bitrate": 2176000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/amplify_video/2129723025922899969/vid/avc1/720x1280/yU5cn-AdWBwHTV35.mp4?tag=29"
-       },
-       {
-        "bitrate": 10368000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/amplify_video/2129723025922899969/vid/avc1/1080x1920/sxFrfVqDLsMYa2mB.mp4?tag=29"
-       }
-      ]
-     }
-    }
-   ],
-   "user_mentions": [
-    {
-     "id_str": "43403778",
-     "indices": [
-      3,
-      9
-     ],
-     "name": "San Francisco 49ers",
-     "screen_name": "49ers"
-    },
-    {
-     "id_str": "48497136",
-     "indices": [
-      37,
-      43
-     ],
-     "name": "Lexus",
-     "screen_name": "Lexus"
+     "type": "photo",
+     "url": "https://t.co/4KAlifYbiC"
     }
    ]
   },
-  "isRetweet": true,
-  "retweet": {
+  "isRetweet": false,
+  "isQuote": true,
+  "quote": {
    "type": "tweet",
-   "id": "2129735139076833429",
-   "text": "Got it done on the road\ud83e\udd1d\n\n@Lexus post game interview with Keenan Allen\n\nKeenan Allen | #ProBowlVote https://t.co/SOwwiE4eH7",
+   "id": "2092091377962111436",
+   "text": "THIS SEASON:\n\nJaxson Dart will finish Top-10.\n\nD\u2019Andre Swift will finish Top-15.\n\nEmeka Egbuka will finish Top-12.\n\nDalton Kincaid will finish Top-10.\n\nOr I\u2019ll donate $250 to charity.\n\n\ud83d\udcb0\ud83d\udcb0\ud83d\udcb0",
    "source": "",
-   "retweetCount": 144,
-   "replyCount": 17,
-   "likeCount": 2113,
-   "quoteCount": 2,
-   "viewCount": 66029,
-   "createdAt": "Mon Dec 07 00:30:00 +0000 2026",
+   "retweetCount": 2,
+   "replyCount": 11,
+   "likeCount": 413,
+   "quoteCount": 1,
+   "viewCount": 135296,
+   "createdAt": "Tue Aug 25 03:27:08 +0000 2026",
    "lang": "en",
-   "bookmarkCount": 74,
-   "possiblySensitive": false,
+   "bookmarkCount": 69,
    "isPinned": false,
    "author": {
     "type": "user",
-    "userName": "49ers",
-    "url": "https://x.com/49ers",
-    "twitterUrl": "https://twitter.com/49ers",
-    "id": "43403778",
-    "name": "San Francisco 49ers",
+    "userName": "GuruFantasyWrld",
+    "url": "https://x.com/GuruFantasyWrld",
+    "twitterUrl": "https://twitter.com/GuruFantasyWrld",
+    "id": "55166168",
+    "name": "David J. Gautieri",
     "isVerified": false,
-    "verifiedType": "Business",
     "isBlueVerified": true,
-    "profilePicture": "https://pbs.twimg.com/profile_images/2130710571754680321/LFoVSDAU_normal.png",
-    "coverPicture": "https://pbs.twimg.com/profile_banners/43403778/1796835962",
-    "description": "Official Twitter account of the 5x Super Bowl Champion San Francisco 49ers. \ud83c\uddf2\ud83c\uddfd @49ersESP \ud83c\udde6\ud83c\uddea @49ersARA \ud83c\udfdf @LevisStadium \ud83e\udd1d @49ersFoundation",
-    "location": "",
-    "followers": 2348580,
-    "following": 504,
+    "profilePicture": "https://pbs.twimg.com/profile_images/1539605709989580800/a8BJqown_normal.jpg",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/55166168/1655905596",
+    "description": "A Top TE Means More Than You Think, Write It On My Tombstone | Luther Burden Stan | Dynasty \u2764\ufe0f | Ageist | Creator of @GuruFFWrld",
+    "location": "GuruFantasyWorld.com",
+    "followers": 50752,
+    "following": 1440,
     "protected": false,
     "status": "",
-    "canDm": true,
+    "canDm": false,
     "canMediaTag": true,
-    "createdAt": "Fri May 29 20:34:37 +0000 2009",
+    "createdAt": "Thu Jul 09 06:46:03 +0000 2009",
     "entities": {
      "description": {},
      "url": {
       "urls": [
        {
-        "display_url": "49ers.com",
-        "expanded_url": "http://49ers.com",
+        "display_url": "Patreon.com/GuruFantasyWor\u2026",
+        "expanded_url": "http://Patreon.com/GuruFantasyWorld",
         "indices": [
          0,
          23
         ],
-        "url": "https://t.co/fmRv5Jcmtr"
+        "url": "https://t.co/W4BebDE0ID"
        }
       ]
      }
     },
-    "fastFollowersCount": 0,
-    "favouritesCount": 15379,
-    "hasCustomTimelines": true,
+    "favouritesCount": 84105,
     "isTranslator": false,
-    "mediaCount": 34535,
-    "statusesCount": 67451,
-    "affiliatesHighlightedLabel": {
-     "label": {
-      "badge": {
-       "url": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_bigger.jpg"
-      },
-      "description": "NFL",
-      "url": {
-       "url": "https://twitter.com/NFL",
-       "urlType": "DeepLink"
-      },
-      "userLabelDisplayType": "Badge",
-      "userLabelType": "BusinessLabel"
-     }
-    },
+    "mediaCount": 4331,
+    "statusesCount": 45442,
+    "translatorTypeEnum": "none",
+    "affiliatesHighlightedLabel": {},
     "possiblySensitive": false,
     "pinnedTweetIds": [
-     "2132270457013604406"
+     "1751305543136772591"
     ],
     "professional": {
      "category": [
       {
        "icon_name": "IconBriefcaseStroke",
-       "id": 1002,
-       "name": "Professional Sports Team"
+       "id": 1042,
+       "name": "Content Creator"
       }
      ],
      "professional_type": "Business",
-     "rest_id": "1471918546401648640"
-    }
-   },
-   "extendedEntities": {
-    "media": [
-     {
-      "additional_media_info": {
-       "monetizable": false
-      },
-      "display_url": "pic.x.com/SOwwiE4eH7",
-      "expanded_url": "https://x.com/49ers/status/2129735139076833429/video/1",
-      "ext_media_availability": {
-       "status": "Available"
-      },
-      "id_str": "2129723025922899969",
-      "indices": [
-       100,
-       123
-      ],
-      "media_key": "13_2129723025922899969",
-      "media_results": {
-       "result": {
-        "media_key": "13_2129723025922899969"
-       }
-      },
-      "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2129723025922899969/img/0Nsvz7ZP0s5BYZYL.jpg",
-      "original_info": {
-       "focus_rects": [],
-       "height": 1920,
-       "width": 1080
-      },
-      "sizes": {
-       "large": {
-        "h": 1920,
-        "resize": "fit",
-        "w": 1080
-       },
-       "medium": {
-        "h": 1200,
-        "resize": "fit",
-        "w": 675
-       },
-       "small": {
-        "h": 680,
-        "resize": "fit",
-        "w": 383
-       },
-       "thumb": {
-        "h": 150,
-        "resize": "crop",
-        "w": 150
-       }
-      },
-      "type": "video",
-      "url": "https://t.co/SOwwiE4eH7",
-      "video_info": {
-       "aspect_ratio": [
-        9,
-        16
-       ],
-       "duration_millis": 91509,
-       "variants": [
-        {
-         "content_type": "application/x-mpegURL",
-         "url": "https://video.twimg.com/amplify_video/2129723025922899969/pl/UaVEH4kvL7qm7AN2.m3u8?tag=29&v=7f0"
-        },
-        {
-         "bitrate": 632000,
-         "content_type": "video/mp4",
-         "url": "https://video.twimg.com/amplify_video/2129723025922899969/vid/avc1/320x568/tyQ2E_IdXjEhUd6-.mp4?tag=29"
-        },
-        {
-         "bitrate": 950000,
-         "content_type": "video/mp4",
-         "url": "https://video.twimg.com/amplify_video/2129723025922899969/vid/avc1/480x852/QPnT5lTouoX-KGpe.mp4?tag=29"
-        },
-        {
-         "bitrate": 2176000,
-         "content_type": "video/mp4",
-         "url": "https://video.twimg.com/amplify_video/2129723025922899969/vid/avc1/720x1280/yU5cn-AdWBwHTV35.mp4?tag=29"
-        },
-        {
-         "bitrate": 10368000,
-         "content_type": "video/mp4",
-         "url": "https://video.twimg.com/amplify_video/2129723025922899969/vid/avc1/1080x1920/sxFrfVqDLsMYa2mB.mp4?tag=29"
-        }
-       ]
-      }
-     }
-    ]
-   },
-   "card": {},
-   "place": {},
-   "entities": {
-    "hashtags": [
-     {
-      "indices": [
-       87,
-       99
-      ],
-      "text": "ProBowlVote"
-     }
-    ],
-    "media": [
-     {
-      "additional_media_info": {
-       "monetizable": false
-      },
-      "display_url": "pic.x.com/SOwwiE4eH7",
-      "expanded_url": "https://x.com/49ers/status/2129735139076833429/video/1",
-      "ext_media_availability": {
-       "status": "Available"
-      },
-      "id_str": "2129723025922899969",
-      "indices": [
-       100,
-       123
-      ],
-      "media_key": "13_2129723025922899969",
-      "media_results": {
-       "result": {
-        "media_key": "13_2129723025922899969"
-       }
-      },
-      "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2129723025922899969/img/0Nsvz7ZP0s5BYZYL.jpg",
-      "original_info": {
-       "focus_rects": [],
-       "height": 1920,
-       "width": 1080
-      },
-      "sizes": {
-       "large": {
-        "h": 1920,
-        "resize": "fit",
-        "w": 1080
-       },
-       "medium": {
-        "h": 1200,
-        "resize": "fit",
-        "w": 675
-       },
-       "small": {
-        "h": 680,
-        "resize": "fit",
-        "w": 383
-       },
-       "thumb": {
-        "h": 150,
-        "resize": "crop",
-        "w": 150
-       }
-      },
-      "type": "video",
-      "url": "https://t.co/SOwwiE4eH7",
-      "video_info": {
-       "aspect_ratio": [
-        9,
-        16
-       ],
-       "duration_millis": 91509,
-       "variants": [
-        {
-         "content_type": "application/x-mpegURL",
-         "url": "https://video.twimg.com/amplify_video/2129723025922899969/pl/UaVEH4kvL7qm7AN2.m3u8?tag=29&v=7f0"
-        },
-        {
-         "bitrate": 632000,
-         "content_type": "video/mp4",
-         "url": "https://video.twimg.com/amplify_video/2129723025922899969/vid/avc1/320x568/tyQ2E_IdXjEhUd6-.mp4?tag=29"
-        },
-        {
-         "bitrate": 950000,
-         "content_type": "video/mp4",
-         "url": "https://video.twimg.com/amplify_video/2129723025922899969/vid/avc1/480x852/QPnT5lTouoX-KGpe.mp4?tag=29"
-        },
-        {
-         "bitrate": 2176000,
-         "content_type": "video/mp4",
-         "url": "https://video.twimg.com/amplify_video/2129723025922899969/vid/avc1/720x1280/yU5cn-AdWBwHTV35.mp4?tag=29"
-        },
-        {
-         "bitrate": 10368000,
-         "content_type": "video/mp4",
-         "url": "https://video.twimg.com/amplify_video/2129723025922899969/vid/avc1/1080x1920/sxFrfVqDLsMYa2mB.mp4?tag=29"
-        }
-       ]
-      }
-     }
-    ],
-    "user_mentions": [
-     {
-      "id_str": "48497136",
-      "indices": [
-       26,
-       32
-      ],
-      "name": "Lexus",
-      "screen_name": "Lexus"
-     }
-    ]
-   }
-  },
-  "isQuote": false,
-  "media": [
-   "https://pbs.twimg.com/amplify_video_thumb/2129723025922899969/img/0Nsvz7ZP0s5BYZYL.jpg"
-  ],
-  "videos": [
-   {
-    "durationMillis": 91509,
-    "aspectRatio": [
-     9,
-     16
-    ],
-    "variants": [
-     {
-      "contentType": "application/x-mpegURL",
-      "url": "https://video.twimg.com/amplify_video/2129723025922899969/pl/UaVEH4kvL7qm7AN2.m3u8?tag=29&v=7f0"
-     },
-     {
-      "bitrate": 632000,
-      "contentType": "video/mp4",
-      "url": "https://video.twimg.com/amplify_video/2129723025922899969/vid/avc1/320x568/tyQ2E_IdXjEhUd6-.mp4?tag=29"
-     },
-     {
-      "bitrate": 950000,
-      "contentType": "video/mp4",
-      "url": "https://video.twimg.com/amplify_video/2129723025922899969/vid/avc1/480x852/QPnT5lTouoX-KGpe.mp4?tag=29"
-     },
-     {
-      "bitrate": 2176000,
-      "contentType": "video/mp4",
-      "url": "https://video.twimg.com/amplify_video/2129723025922899969/vid/avc1/720x1280/yU5cn-AdWBwHTV35.mp4?tag=29"
-     },
-     {
-      "bitrate": 10368000,
-      "contentType": "video/mp4",
-      "url": "https://video.twimg.com/amplify_video/2129723025922899969/vid/avc1/1080x1920/sxFrfVqDLsMYa2mB.mp4?tag=29"
-     }
-    ]
-   }
-  ],
-  "isConversationControlled": false
- },
- {
-  "type": "tweet",
-  "id": "2129925431046418924",
-  "url": "https://x.com/kyle_borg/status/2129925431046418924",
-  "twitterUrl": "https://twitter.com/kyle_borg/status/2129925431046418924",
-  "text": "where im at on a Monday AM... https://t.co/OjgeQdujdZ",
-  "fullText": "where im at on a Monday AM... https://t.co/OjgeQdujdZ",
-  "source": "",
-  "retweetCount": 1,
-  "replyCount": 2,
-  "likeCount": 56,
-  "quoteCount": 1,
-  "viewCount": 11267,
-  "createdAt": "Mon Dec 07 13:06:09 +0000 2026",
-  "lang": "en",
-  "bookmarkCount": 0,
-  "isReply": false,
-  "conversationId": "2129925431046418924",
-  "possiblySensitive": false,
-  "isPinned": false,
-  "author": {
-   "type": "user",
-   "userName": "kyle_borg",
-   "url": "https://x.com/kyle_borg",
-   "twitterUrl": "https://twitter.com/kyle_borg",
-   "id": "251284430",
-   "name": "Kyle Borgognoni",
-   "isVerified": false,
-   "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/1530787717755179009/b2ek0BcX_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/251284430/1716293715",
-   "description": "Take Jesus at His Word\n\n @TheFFBallers Unnecessary Statistics, Writer, DFS & Dynasty Pods Host\n\nI\u2019ve watched Mighty Ducks a time or two",
-   "location": "Atlanta, GA",
-   "followers": 35681,
-   "following": 1190,
-   "protected": false,
-   "status": "",
-   "canDm": true,
-   "canMediaTag": false,
-   "createdAt": "Sat Feb 12 20:36:49 +0000 2011",
-   "entities": {
-    "description": {}
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 18091,
-   "hasCustomTimelines": true,
-   "isTranslator": false,
-   "mediaCount": 2080,
-   "statusesCount": 11453,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/1641503399802978304/BnW4EBR6_bigger.jpg"
-     },
-     "description": "Fantasy Footballers",
-     "url": {
-      "url": "https://twitter.com/TheFFBallers",
-      "urlType": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel"
-    }
-   },
-   "possiblySensitive": false,
-   "pinnedTweetIds": [
-    "1812821349364072823"
-   ]
-  },
-  "extendedEntities": {
-   "media": [
-    {
-     "allow_download_status": {
-      "allow_download": true
-     },
-     "display_url": "pic.x.com/OjgeQdujdZ",
-     "expanded_url": "https://x.com/kyle_borg/status/2129925431046418924/photo/1",
-     "ext_media_availability": {
-      "status": "Available"
-     },
-     "features": {
-      "large": {
-       "faces": [
-        {
-         "h": 100,
-         "w": 100,
-         "x": 1547,
-         "y": 543
-        },
-        {
-         "h": 94,
-         "w": 94,
-         "x": 1218,
-         "y": 716
-        },
-        {
-         "h": 101,
-         "w": 101,
-         "x": 1216,
-         "y": 407
-        },
-        {
-         "h": 200,
-         "w": 200,
-         "x": 427,
-         "y": 541
-        },
-        {
-         "h": 236,
-         "w": 236,
-         "x": 801,
-         "y": 543
-        },
-        {
-         "h": 292,
-         "w": 292,
-         "x": 780,
-         "y": 440
-        }
-       ]
-      },
-      "medium": {
-       "faces": [
-        {
-         "h": 64,
-         "w": 64,
-         "x": 996,
-         "y": 349
-        },
-        {
-         "h": 60,
-         "w": 60,
-         "x": 784,
-         "y": 461
-        },
-        {
-         "h": 65,
-         "w": 65,
-         "x": 783,
-         "y": 262
-        },
-        {
-         "h": 128,
-         "w": 128,
-         "x": 275,
-         "y": 348
-        },
-        {
-         "h": 152,
-         "w": 152,
-         "x": 516,
-         "y": 349
-        },
-        {
-         "h": 188,
-         "w": 188,
-         "x": 502,
-         "y": 283
-        }
-       ]
-      },
-      "orig": {
-       "faces": [
-        {
-         "h": 100,
-         "w": 100,
-         "x": 1547,
-         "y": 543
-        },
-        {
-         "h": 94,
-         "w": 94,
-         "x": 1218,
-         "y": 716
-        },
-        {
-         "h": 101,
-         "w": 101,
-         "x": 1216,
-         "y": 407
-        },
-        {
-         "h": 200,
-         "w": 200,
-         "x": 427,
-         "y": 541
-        },
-        {
-         "h": 236,
-         "w": 236,
-         "x": 801,
-         "y": 543
-        },
-        {
-         "h": 292,
-         "w": 292,
-         "x": 780,
-         "y": 440
-        }
-       ]
-      },
-      "small": {
-       "faces": [
-        {
-         "h": 36,
-         "w": 36,
-         "x": 564,
-         "y": 198
-        },
-        {
-         "h": 34,
-         "w": 34,
-         "x": 444,
-         "y": 261
-        },
-        {
-         "h": 36,
-         "w": 36,
-         "x": 444,
-         "y": 148
-        },
-        {
-         "h": 73,
-         "w": 73,
-         "x": 155,
-         "y": 197
-        },
-        {
-         "h": 86,
-         "w": 86,
-         "x": 292,
-         "y": 198
-        },
-        {
-         "h": 106,
-         "w": 106,
-         "x": 284,
-         "y": 160
-        }
-       ]
-      }
-     },
-     "id_str": "2129925376025509888",
-     "indices": [
-      30,
-      53
-     ],
-     "media_key": "3_2129925376025509888",
-     "media_results": {
-      "result": {
-       "media_key": "3_2129925376025509888"
-      }
-     },
-     "media_url_https": "https://pbs.twimg.com/media/HY8D2DwXQAAsu-8.jpg",
-     "original_info": {
-      "focus_rects": [
-       {
-        "h": 1043,
-        "w": 1862,
-        "x": 0,
-        "y": 0
-       },
-       {
-        "h": 1134,
-        "w": 1134,
-        "x": 689,
-        "y": 0
-       },
-       {
-        "h": 1134,
-        "w": 995,
-        "x": 759,
-        "y": 0
-       },
-       {
-        "h": 1134,
-        "w": 567,
-        "x": 973,
-        "y": 0
-       },
-       {
-        "h": 1134,
-        "w": 1862,
-        "x": 0,
-        "y": 0
-       }
-      ],
-      "height": 1134,
-      "width": 1862
-     },
-     "sizes": {
-      "large": {
-       "h": 1134,
-       "resize": "fit",
-       "w": 1862
-      },
-      "medium": {
-       "h": 731,
-       "resize": "fit",
-       "w": 1200
-      },
-      "small": {
-       "h": 414,
-       "resize": "fit",
-       "w": 680
-      },
-      "thumb": {
-       "h": 150,
-       "resize": "crop",
-       "w": 150
-      }
-     },
-     "type": "photo",
-     "url": "https://t.co/OjgeQdujdZ"
-    }
-   ]
-  },
-  "card": {},
-  "place": {},
-  "entities": {
-   "media": [
-    {
-     "allow_download_status": {
-      "allow_download": true
-     },
-     "display_url": "pic.x.com/OjgeQdujdZ",
-     "expanded_url": "https://x.com/kyle_borg/status/2129925431046418924/photo/1",
-     "ext_media_availability": {
-      "status": "Available"
-     },
-     "features": {
-      "large": {
-       "faces": [
-        {
-         "h": 100,
-         "w": 100,
-         "x": 1547,
-         "y": 543
-        },
-        {
-         "h": 94,
-         "w": 94,
-         "x": 1218,
-         "y": 716
-        },
-        {
-         "h": 101,
-         "w": 101,
-         "x": 1216,
-         "y": 407
-        },
-        {
-         "h": 200,
-         "w": 200,
-         "x": 427,
-         "y": 541
-        },
-        {
-         "h": 236,
-         "w": 236,
-         "x": 801,
-         "y": 543
-        },
-        {
-         "h": 292,
-         "w": 292,
-         "x": 780,
-         "y": 440
-        }
-       ]
-      },
-      "medium": {
-       "faces": [
-        {
-         "h": 64,
-         "w": 64,
-         "x": 996,
-         "y": 349
-        },
-        {
-         "h": 60,
-         "w": 60,
-         "x": 784,
-         "y": 461
-        },
-        {
-         "h": 65,
-         "w": 65,
-         "x": 783,
-         "y": 262
-        },
-        {
-         "h": 128,
-         "w": 128,
-         "x": 275,
-         "y": 348
-        },
-        {
-         "h": 152,
-         "w": 152,
-         "x": 516,
-         "y": 349
-        },
-        {
-         "h": 188,
-         "w": 188,
-         "x": 502,
-         "y": 283
-        }
-       ]
-      },
-      "orig": {
-       "faces": [
-        {
-         "h": 100,
-         "w": 100,
-         "x": 1547,
-         "y": 543
-        },
-        {
-         "h": 94,
-         "w": 94,
-         "x": 1218,
-         "y": 716
-        },
-        {
-         "h": 101,
-         "w": 101,
-         "x": 1216,
-         "y": 407
-        },
-        {
-         "h": 200,
-         "w": 200,
-         "x": 427,
-         "y": 541
-        },
-        {
-         "h": 236,
-         "w": 236,
-         "x": 801,
-         "y": 543
-        },
-        {
-         "h": 292,
-         "w": 292,
-         "x": 780,
-         "y": 440
-        }
-       ]
-      },
-      "small": {
-       "faces": [
-        {
-         "h": 36,
-         "w": 36,
-         "x": 564,
-         "y": 198
-        },
-        {
-         "h": 34,
-         "w": 34,
-         "x": 444,
-         "y": 261
-        },
-        {
-         "h": 36,
-         "w": 36,
-         "x": 444,
-         "y": 148
-        },
-        {
-         "h": 73,
-         "w": 73,
-         "x": 155,
-         "y": 197
-        },
-        {
-         "h": 86,
-         "w": 86,
-         "x": 292,
-         "y": 198
-        },
-        {
-         "h": 106,
-         "w": 106,
-         "x": 284,
-         "y": 160
-        }
-       ]
-      }
-     },
-     "id_str": "2129925376025509888",
-     "indices": [
-      30,
-      53
-     ],
-     "media_key": "3_2129925376025509888",
-     "media_results": {
-      "result": {
-       "media_key": "3_2129925376025509888"
-      }
-     },
-     "media_url_https": "https://pbs.twimg.com/media/HY8D2DwXQAAsu-8.jpg",
-     "original_info": {
-      "focus_rects": [
-       {
-        "h": 1043,
-        "w": 1862,
-        "x": 0,
-        "y": 0
-       },
-       {
-        "h": 1134,
-        "w": 1134,
-        "x": 689,
-        "y": 0
-       },
-       {
-        "h": 1134,
-        "w": 995,
-        "x": 759,
-        "y": 0
-       },
-       {
-        "h": 1134,
-        "w": 567,
-        "x": 973,
-        "y": 0
-       },
-       {
-        "h": 1134,
-        "w": 1862,
-        "x": 0,
-        "y": 0
-       }
-      ],
-      "height": 1134,
-      "width": 1862
-     },
-     "sizes": {
-      "large": {
-       "h": 1134,
-       "resize": "fit",
-       "w": 1862
-      },
-      "medium": {
-       "h": 731,
-       "resize": "fit",
-       "w": 1200
-      },
-      "small": {
-       "h": 414,
-       "resize": "fit",
-       "w": 680
-      },
-      "thumb": {
-       "h": 150,
-       "resize": "crop",
-       "w": 150
-      }
-     },
-     "type": "photo",
-     "url": "https://t.co/OjgeQdujdZ"
-    }
-   ]
-  },
-  "isRetweet": false,
-  "isQuote": false,
-  "media": [
-   "https://pbs.twimg.com/media/HY8D2DwXQAAsu-8.jpg"
-  ],
-  "videos": [],
-  "isConversationControlled": false
- },
- {
-  "type": "tweet",
-  "id": "2128984196546969987",
-  "url": "https://x.com/kyle_borg/status/2128984196546969987",
-  "twitterUrl": "https://twitter.com/kyle_borg/status/2128984196546969987",
-  "text": "met an old friend for coffee today.\nhadn\u2019t seen him in year or so.\nhe is not a sports guy.\nfirst thing out of his mouth:\n\n\u201ckyle, i decided 2027 is the year i finally get into baseball!\u201d\n\nexplained to him his resolution was dead before it started \ud83d\udc80 \u26be\ufe0f",
-  "fullText": "met an old friend for coffee today.\nhadn\u2019t seen him in year or so.\nhe is not a sports guy.\nfirst thing out of his mouth:\n\n\u201ckyle, i decided 2027 is the year i finally get into baseball!\u201d\n\nexplained to him his resolution was dead before it started \ud83d\udc80 \u26be\ufe0f",
-  "source": "",
-  "retweetCount": 1,
-  "replyCount": 8,
-  "likeCount": 250,
-  "quoteCount": 0,
-  "viewCount": 12620,
-  "createdAt": "Fri Dec 04 22:46:01 +0000 2026",
-  "lang": "en",
-  "bookmarkCount": 0,
-  "isReply": false,
-  "conversationId": "2128984196546969987",
-  "isPinned": false,
-  "author": {
-   "type": "user",
-   "userName": "kyle_borg",
-   "url": "https://x.com/kyle_borg",
-   "twitterUrl": "https://twitter.com/kyle_borg",
-   "id": "251284430",
-   "name": "Kyle Borgognoni",
-   "isVerified": false,
-   "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/1530787717755179009/b2ek0BcX_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/251284430/1716293715",
-   "description": "Take Jesus at His Word\n\n @TheFFBallers Unnecessary Statistics, Writer, DFS & Dynasty Pods Host\n\nI\u2019ve watched Mighty Ducks a time or two",
-   "location": "Atlanta, GA",
-   "followers": 35681,
-   "following": 1190,
-   "protected": false,
-   "status": "",
-   "canDm": true,
-   "canMediaTag": false,
-   "createdAt": "Sat Feb 12 20:36:49 +0000 2011",
-   "entities": {
-    "description": {}
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 18091,
-   "hasCustomTimelines": true,
-   "isTranslator": false,
-   "mediaCount": 2080,
-   "statusesCount": 11453,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/1641503399802978304/BnW4EBR6_bigger.jpg"
-     },
-     "description": "Fantasy Footballers",
-     "url": {
-      "url": "https://twitter.com/TheFFBallers",
-      "urlType": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel"
-    }
-   },
-   "possiblySensitive": false,
-   "pinnedTweetIds": [
-    "1812821349364072823"
-   ]
-  },
-  "extendedEntities": {},
-  "card": {},
-  "place": {},
-  "entities": {},
-  "isRetweet": false,
-  "isQuote": false,
-  "media": [],
-  "videos": [],
-  "isConversationControlled": false
- },
- {
-  "type": "tweet",
-  "id": "2128494085384323098",
-  "url": "https://x.com/kyle_borg/status/2128494085384323098",
-  "twitterUrl": "https://twitter.com/kyle_borg/status/2128494085384323098",
-  "text": "MIA is currently implied for 10 points @ DEN.\n\nThat would be the *lowest for any NFL team in a game over the last 4,823 days.\n\n*IF you exclude the Kendall Hinton COVID game of 2020.",
-  "fullText": "MIA is currently implied for 10 points @ DEN.\n\nThat would be the *lowest for any NFL team in a game over the last 4,823 days.\n\n*IF you exclude the Kendall Hinton COVID game of 2020.",
-  "source": "",
-  "retweetCount": 1,
-  "replyCount": 5,
-  "likeCount": 355,
-  "quoteCount": 1,
-  "viewCount": 18223,
-  "createdAt": "Thu Dec 03 14:18:30 +0000 2026",
-  "lang": "en",
-  "bookmarkCount": 6,
-  "isReply": false,
-  "conversationId": "2128494085384323098",
-  "isPinned": false,
-  "author": {
-   "type": "user",
-   "userName": "kyle_borg",
-   "url": "https://x.com/kyle_borg",
-   "twitterUrl": "https://twitter.com/kyle_borg",
-   "id": "251284430",
-   "name": "Kyle Borgognoni",
-   "isVerified": false,
-   "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/1530787717755179009/b2ek0BcX_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/251284430/1716293715",
-   "description": "Take Jesus at His Word\n\n @TheFFBallers Unnecessary Statistics, Writer, DFS & Dynasty Pods Host\n\nI\u2019ve watched Mighty Ducks a time or two",
-   "location": "Atlanta, GA",
-   "followers": 35681,
-   "following": 1190,
-   "protected": false,
-   "status": "",
-   "canDm": true,
-   "canMediaTag": false,
-   "createdAt": "Sat Feb 12 20:36:49 +0000 2011",
-   "entities": {
-    "description": {}
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 18091,
-   "hasCustomTimelines": true,
-   "isTranslator": false,
-   "mediaCount": 2080,
-   "statusesCount": 11453,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/1641503399802978304/BnW4EBR6_bigger.jpg"
-     },
-     "description": "Fantasy Footballers",
-     "url": {
-      "url": "https://twitter.com/TheFFBallers",
-      "urlType": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel"
-    }
-   },
-   "possiblySensitive": false,
-   "pinnedTweetIds": [
-    "1812821349364072823"
-   ]
-  },
-  "extendedEntities": {},
-  "card": {},
-  "place": {},
-  "entities": {},
-  "isRetweet": false,
-  "isQuote": false,
-  "media": [],
-  "videos": [],
-  "isConversationControlled": false
- },
- {
-  "type": "tweet",
-  "id": "2128140390607827341",
-  "url": "https://x.com/kyle_borg/status/2128140390607827341",
-  "twitterUrl": "https://twitter.com/kyle_borg/status/2128140390607827341",
-  "text": "RT @AndyHolloway: I'll take it!  \ud83d\ude4c FootClan!",
-  "fullText": "RT @AndyHolloway: I'll take it!  \ud83d\ude4c FootClan!",
-  "source": "Twitter Web App",
-  "retweetCount": 11,
-  "replyCount": 25,
-  "likeCount": 909,
-  "quoteCount": 1,
-  "viewCount": 60913,
-  "createdAt": "Wed Dec 02 14:53:02 +0000 2026",
-  "lang": "en",
-  "quoteId": "2128112195460272445",
-  "bookmarkCount": 1,
-  "isReply": false,
-  "conversationId": "2128140390607827341",
-  "isPinned": false,
-  "author": {
-   "type": "user",
-   "userName": "kyle_borg",
-   "url": "https://x.com/kyle_borg",
-   "twitterUrl": "https://twitter.com/kyle_borg",
-   "id": "251284430",
-   "name": "Kyle Borgognoni",
-   "isVerified": false,
-   "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/1530787717755179009/b2ek0BcX_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/251284430/1716293715",
-   "description": "Take Jesus at His Word\n\n @TheFFBallers Unnecessary Statistics, Writer, DFS & Dynasty Pods Host\n\nI\u2019ve watched Mighty Ducks a time or two",
-   "location": "Atlanta, GA",
-   "followers": 35681,
-   "following": 1190,
-   "protected": false,
-   "status": "",
-   "canDm": true,
-   "canMediaTag": false,
-   "createdAt": "Sat Feb 12 20:36:49 +0000 2011",
-   "entities": {
-    "description": {}
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 18091,
-   "hasCustomTimelines": true,
-   "isTranslator": false,
-   "mediaCount": 2080,
-   "statusesCount": 11453,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/1641503399802978304/BnW4EBR6_bigger.jpg"
-     },
-     "description": "Fantasy Footballers",
-     "url": {
-      "url": "https://twitter.com/TheFFBallers",
-      "urlType": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel"
-    }
-   },
-   "possiblySensitive": false,
-   "pinnedTweetIds": [
-    "1812821349364072823"
-   ]
-  },
-  "extendedEntities": {},
-  "card": {},
-  "place": {},
-  "entities": {
-   "user_mentions": [
-    {
-     "id_str": "14356067",
-     "indices": [
-      3,
-      16
-     ],
-     "name": "Andy Holloway",
-     "screen_name": "AndyHolloway"
-    }
-   ]
-  },
-  "isRetweet": true,
-  "retweet": {
-   "type": "tweet",
-   "id": "2128134592234443126",
-   "text": "I'll take it!  \ud83d\ude4c FootClan!",
-   "source": "",
-   "retweetCount": 11,
-   "replyCount": 25,
-   "likeCount": 909,
-   "quoteCount": 1,
-   "viewCount": 60913,
-   "createdAt": "Wed Dec 02 14:30:00 +0000 2026",
-   "lang": "en",
-   "bookmarkCount": 1,
-   "author": {
-    "type": "user",
-    "userName": "AndyHolloway",
-    "url": "https://x.com/AndyHolloway",
-    "twitterUrl": "https://twitter.com/AndyHolloway",
-    "id": "14356067",
-    "name": "Andy Holloway",
-    "isVerified": false,
-    "isBlueVerified": true,
-    "profilePicture": "https://pbs.twimg.com/profile_images/2065865574211792896/al8ztoOB_normal.jpg",
-    "coverPicture": "https://pbs.twimg.com/profile_banners/14356067/1788108610",
-    "description": "Host @TheFFBallers podcast, Author https://t.co/412meYO7Fg \u2014 Dad, Golf, NFL \ud83c\udfc8  Cards with my son @FFCardsOfficial \u2014 1 John 4:9-10",
-    "location": "",
-    "followers": 260293,
-    "following": 605,
-    "protected": false,
-    "status": "",
-    "canDm": false,
-    "canMediaTag": true,
-    "createdAt": "Thu Apr 10 22:44:27 +0000 2008",
-    "entities": {
-     "description": {
-      "urls": [
-       {
-        "display_url": "MyFootballFamily.com",
-        "expanded_url": "http://MyFootballFamily.com",
-        "indices": [
-         35,
-         58
-        ],
-        "url": "https://t.co/412meYO7Fg"
-       }
-      ]
-     },
-     "url": {
-      "urls": [
-       {
-        "display_url": "TheFantasyFootballers.com",
-        "expanded_url": "http://TheFantasyFootballers.com",
-        "indices": [
-         0,
-         23
-        ],
-        "url": "https://t.co/Bfacv0Ncib"
-       }
-      ]
-     }
-    },
-    "fastFollowersCount": 0,
-    "favouritesCount": 42506,
-    "hasCustomTimelines": true,
-    "isTranslator": false,
-    "mediaCount": 4860,
-    "statusesCount": 32641,
-    "affiliatesHighlightedLabel": {
-     "label": {
-      "badge": {
-       "url": "https://pbs.twimg.com/profile_images/1641503399802978304/BnW4EBR6_bigger.jpg"
-      },
-      "description": "Fantasy Footballers",
-      "url": {
-       "url": "https://twitter.com/TheFFBallers",
-       "urlType": "DeepLink"
-      },
-      "userLabelDisplayType": "Badge",
-      "userLabelType": "BusinessLabel"
-     }
-    },
-    "possiblySensitive": false,
-    "professional": {
-     "category": [],
-     "professional_type": "Creator",
-     "rest_id": "1501625034934161408"
+     "rest_id": "1689040535741247763"
     }
    },
    "extendedEntities": {},
@@ -2156,77 +446,253 @@
    "place": {},
    "entities": {}
   },
-  "isQuote": false,
+  "media": [
+   "https://pbs.twimg.com/media/HZQvak0WgAA_Ty-.jpg"
+  ],
+  "videos": [],
+  "isConversationControlled": false
+ },
+ {
+  "type": "tweet",
+  "id": "2131376549559488972",
+  "url": "https://x.com/GuruFantasyWrld/status/2131376549559488972",
+  "twitterUrl": "https://twitter.com/GuruFantasyWrld/status/2131376549559488972",
+  "text": "They thought I was joking",
+  "fullText": "They thought I was joking",
+  "source": "",
+  "retweetCount": 0,
+  "replyCount": 10,
+  "likeCount": 404,
+  "quoteCount": 0,
+  "viewCount": 120436,
+  "createdAt": "Fri Dec 11 13:12:23 +0000 2026",
+  "lang": "en",
+  "quoteId": "2095827846555947119",
+  "bookmarkCount": 6,
+  "isReply": false,
+  "conversationId": "2131376549559488972",
+  "isPinned": false,
+  "author": {
+   "type": "user",
+   "userName": "GuruFantasyWrld",
+   "url": "https://x.com/GuruFantasyWrld",
+   "twitterUrl": "https://twitter.com/GuruFantasyWrld",
+   "id": "55166168",
+   "name": "David J. Gautieri",
+   "isVerified": false,
+   "isBlueVerified": true,
+   "profilePicture": "https://pbs.twimg.com/profile_images/1539605709989580800/a8BJqown_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/55166168/1655905596",
+   "description": "A Top TE Means More Than You Think, Write It On My Tombstone | Luther Burden Stan | Dynasty \u2764\ufe0f | Ageist | Creator of @GuruFFWrld",
+   "location": "GuruFantasyWorld.com",
+   "followers": 50752,
+   "following": 1440,
+   "protected": false,
+   "status": "",
+   "canDm": false,
+   "canMediaTag": true,
+   "createdAt": "Thu Jul 09 06:46:03 +0000 2009",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "Patreon.com/GuruFantasyWor\u2026",
+       "expanded_url": "http://Patreon.com/GuruFantasyWorld",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/W4BebDE0ID"
+      }
+     ]
+    }
+   },
+   "favouritesCount": 84105,
+   "isTranslator": false,
+   "mediaCount": 4331,
+   "statusesCount": 45442,
+   "translatorTypeEnum": "none",
+   "affiliatesHighlightedLabel": {},
+   "possiblySensitive": false,
+   "pinnedTweetIds": [
+    "1751305543136772591"
+   ],
+   "professional": {
+    "category": [
+     {
+      "icon_name": "IconBriefcaseStroke",
+      "id": 1042,
+      "name": "Content Creator"
+     }
+    ],
+    "professional_type": "Business",
+    "rest_id": "1689040535741247763"
+   }
+  },
+  "extendedEntities": {},
+  "card": {},
+  "place": {},
+  "entities": {},
+  "isRetweet": false,
+  "isQuote": true,
+  "quote": {
+   "type": "tweet",
+   "id": "2095827846555947119",
+   "text": "I don\u2019t understand why backup RB\u2019s like:\n\n- Kyren Williams\n- Bhayshul Tuten\n- Jadarian Price\n- TreVeyon Henderson\n- Jonathon Brooks\n\nGo ahead of Broncos starter Jonah Coleman.",
+   "source": "",
+   "retweetCount": 3,
+   "replyCount": 65,
+   "likeCount": 871,
+   "quoteCount": 5,
+   "viewCount": 657709,
+   "createdAt": "Fri Sep 04 10:54:31 +0000 2026",
+   "lang": "en",
+   "bookmarkCount": 86,
+   "isPinned": false,
+   "author": {
+    "type": "user",
+    "userName": "GuruFantasyWrld",
+    "url": "https://x.com/GuruFantasyWrld",
+    "twitterUrl": "https://twitter.com/GuruFantasyWrld",
+    "id": "55166168",
+    "name": "David J. Gautieri",
+    "isVerified": false,
+    "isBlueVerified": true,
+    "profilePicture": "https://pbs.twimg.com/profile_images/1539605709989580800/a8BJqown_normal.jpg",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/55166168/1655905596",
+    "description": "A Top TE Means More Than You Think, Write It On My Tombstone | Luther Burden Stan | Dynasty \u2764\ufe0f | Ageist | Creator of @GuruFFWrld",
+    "location": "GuruFantasyWorld.com",
+    "followers": 50752,
+    "following": 1440,
+    "protected": false,
+    "status": "",
+    "canDm": false,
+    "canMediaTag": true,
+    "createdAt": "Thu Jul 09 06:46:03 +0000 2009",
+    "entities": {
+     "description": {},
+     "url": {
+      "urls": [
+       {
+        "display_url": "Patreon.com/GuruFantasyWor\u2026",
+        "expanded_url": "http://Patreon.com/GuruFantasyWorld",
+        "indices": [
+         0,
+         23
+        ],
+        "url": "https://t.co/W4BebDE0ID"
+       }
+      ]
+     }
+    },
+    "favouritesCount": 84105,
+    "isTranslator": false,
+    "mediaCount": 4331,
+    "statusesCount": 45442,
+    "translatorTypeEnum": "none",
+    "affiliatesHighlightedLabel": {},
+    "possiblySensitive": false,
+    "pinnedTweetIds": [
+     "1751305543136772591"
+    ],
+    "professional": {
+     "category": [
+      {
+       "icon_name": "IconBriefcaseStroke",
+       "id": 1042,
+       "name": "Content Creator"
+      }
+     ],
+     "professional_type": "Business",
+     "rest_id": "1689040535741247763"
+    }
+   },
+   "extendedEntities": {},
+   "card": {},
+   "place": {},
+   "entities": {}
+  },
   "media": [],
   "videos": [],
   "isConversationControlled": false
  },
  {
   "type": "tweet",
-  "id": "2127839802368168180",
-  "url": "https://x.com/kyle_borg/status/2127839802368168180",
-  "twitterUrl": "https://twitter.com/kyle_borg/status/2127839802368168180",
-  "text": "Curious:\n\nIn your main DYNASTY* league, the Jahmyr Gibbs manager is in __________ place.",
-  "fullText": "Curious:\n\nIn your main DYNASTY* league, the Jahmyr Gibbs manager is in __________ place.",
+  "id": "2130840485052702990",
+  "url": "https://x.com/GuruFantasyWrld/status/2130840485052702990",
+  "twitterUrl": "https://twitter.com/GuruFantasyWrld/status/2130840485052702990",
+  "text": "\u201cFantasy should be the same as the NFL\u201d says the dude playing in a PPR league",
+  "fullText": "\u201cFantasy should be the same as the NFL\u201d says the dude playing in a PPR league",
   "source": "",
-  "retweetCount": 1,
-  "replyCount": 504,
-  "likeCount": 380,
-  "quoteCount": 4,
-  "viewCount": 108802,
-  "createdAt": "Tue Dec 01 18:58:36 +0000 2026",
+  "retweetCount": 5,
+  "replyCount": 14,
+  "likeCount": 438,
+  "quoteCount": 5,
+  "viewCount": 30683,
+  "createdAt": "Thu Dec 10 01:42:15 +0000 2026",
   "lang": "en",
-  "bookmarkCount": 13,
+  "bookmarkCount": 17,
   "isReply": false,
-  "conversationId": "2127839802368168180",
+  "conversationId": "2130840485052702990",
   "isPinned": false,
   "author": {
    "type": "user",
-   "userName": "kyle_borg",
-   "url": "https://x.com/kyle_borg",
-   "twitterUrl": "https://twitter.com/kyle_borg",
-   "id": "251284430",
-   "name": "Kyle Borgognoni",
+   "userName": "GuruFantasyWrld",
+   "url": "https://x.com/GuruFantasyWrld",
+   "twitterUrl": "https://twitter.com/GuruFantasyWrld",
+   "id": "55166168",
+   "name": "David J. Gautieri",
    "isVerified": false,
    "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/1530787717755179009/b2ek0BcX_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/251284430/1716293715",
-   "description": "Take Jesus at His Word\n\n @TheFFBallers Unnecessary Statistics, Writer, DFS & Dynasty Pods Host\n\nI\u2019ve watched Mighty Ducks a time or two",
-   "location": "Atlanta, GA",
-   "followers": 35681,
-   "following": 1190,
+   "profilePicture": "https://pbs.twimg.com/profile_images/1539605709989580800/a8BJqown_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/55166168/1655905596",
+   "description": "A Top TE Means More Than You Think, Write It On My Tombstone | Luther Burden Stan | Dynasty \u2764\ufe0f | Ageist | Creator of @GuruFFWrld",
+   "location": "GuruFantasyWorld.com",
+   "followers": 50752,
+   "following": 1440,
    "protected": false,
    "status": "",
-   "canDm": true,
-   "canMediaTag": false,
-   "createdAt": "Sat Feb 12 20:36:49 +0000 2011",
+   "canDm": false,
+   "canMediaTag": true,
+   "createdAt": "Thu Jul 09 06:46:03 +0000 2009",
    "entities": {
-    "description": {}
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 18091,
-   "hasCustomTimelines": true,
-   "isTranslator": false,
-   "mediaCount": 2080,
-   "statusesCount": 11453,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/1641503399802978304/BnW4EBR6_bigger.jpg"
-     },
-     "description": "Fantasy Footballers",
-     "url": {
-      "url": "https://twitter.com/TheFFBallers",
-      "urlType": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel"
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "Patreon.com/GuruFantasyWor\u2026",
+       "expanded_url": "http://Patreon.com/GuruFantasyWorld",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/W4BebDE0ID"
+      }
+     ]
     }
    },
+   "favouritesCount": 84105,
+   "isTranslator": false,
+   "mediaCount": 4331,
+   "statusesCount": 45442,
+   "translatorTypeEnum": "none",
+   "affiliatesHighlightedLabel": {},
    "possiblySensitive": false,
    "pinnedTweetIds": [
-    "1812821349364072823"
-   ]
+    "1751305543136772591"
+   ],
+   "professional": {
+    "category": [
+     {
+      "icon_name": "IconBriefcaseStroke",
+      "id": 1042,
+      "name": "Content Creator"
+     }
+    ],
+    "professional_type": "Business",
+    "rest_id": "1689040535741247763"
+   }
   },
   "extendedEntities": {},
   "card": {},
@@ -2240,152 +706,941 @@
  },
  {
   "type": "tweet",
-  "id": "2127790256938258893",
-  "url": "https://x.com/kyle_borg/status/2127790256938258893",
-  "twitterUrl": "https://twitter.com/kyle_borg/status/2127790256938258893",
-  "text": "RT @BenVerlander: I heard from multiple Braves this year that it\u2019s the greatest locker room and culture they\u2019ve ever been a part of. \n\nAnd\u2026",
-  "fullText": "RT @BenVerlander: I heard from multiple Braves this year that it\u2019s the greatest locker room and culture they\u2019ve ever been a part of. \n\nAnd\u2026",
-  "source": "Twitter Web App",
-  "retweetCount": 74,
-  "replyCount": 46,
-  "likeCount": 2070,
-  "quoteCount": 16,
-  "viewCount": 129253,
-  "createdAt": "Tue Dec 01 15:41:44 +0000 2026",
+  "id": "2130837624457723972",
+  "url": "https://x.com/GuruFantasyWrld/status/2130837624457723972",
+  "twitterUrl": "https://twitter.com/GuruFantasyWrld/status/2130837624457723972",
+  "text": "There SHOULD be a league median in Dynasty Leagues.\n\nThere SHOULD NOT be a league trade deadline.",
+  "fullText": "There SHOULD be a league median in Dynasty Leagues.\n\nThere SHOULD NOT be a league trade deadline.",
+  "source": "",
+  "retweetCount": 15,
+  "replyCount": 36,
+  "likeCount": 484,
+  "quoteCount": 4,
+  "viewCount": 66505,
+  "createdAt": "Thu Dec 10 01:30:53 +0000 2026",
   "lang": "en",
-  "quoteId": "2127554529948229700",
-  "bookmarkCount": 50,
+  "bookmarkCount": 26,
   "isReply": false,
-  "conversationId": "2127790256938258893",
+  "conversationId": "2130837624457723972",
   "isPinned": false,
   "author": {
    "type": "user",
-   "userName": "kyle_borg",
-   "url": "https://x.com/kyle_borg",
-   "twitterUrl": "https://twitter.com/kyle_borg",
-   "id": "251284430",
-   "name": "Kyle Borgognoni",
+   "userName": "GuruFantasyWrld",
+   "url": "https://x.com/GuruFantasyWrld",
+   "twitterUrl": "https://twitter.com/GuruFantasyWrld",
+   "id": "55166168",
+   "name": "David J. Gautieri",
    "isVerified": false,
    "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/1530787717755179009/b2ek0BcX_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/251284430/1716293715",
-   "description": "Take Jesus at His Word\n\n @TheFFBallers Unnecessary Statistics, Writer, DFS & Dynasty Pods Host\n\nI\u2019ve watched Mighty Ducks a time or two",
-   "location": "Atlanta, GA",
-   "followers": 35681,
-   "following": 1190,
+   "profilePicture": "https://pbs.twimg.com/profile_images/1539605709989580800/a8BJqown_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/55166168/1655905596",
+   "description": "A Top TE Means More Than You Think, Write It On My Tombstone | Luther Burden Stan | Dynasty \u2764\ufe0f | Ageist | Creator of @GuruFFWrld",
+   "location": "GuruFantasyWorld.com",
+   "followers": 50752,
+   "following": 1440,
    "protected": false,
    "status": "",
-   "canDm": true,
-   "canMediaTag": false,
-   "createdAt": "Sat Feb 12 20:36:49 +0000 2011",
+   "canDm": false,
+   "canMediaTag": true,
+   "createdAt": "Thu Jul 09 06:46:03 +0000 2009",
    "entities": {
-    "description": {}
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 18091,
-   "hasCustomTimelines": true,
-   "isTranslator": false,
-   "mediaCount": 2080,
-   "statusesCount": 11453,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/1641503399802978304/BnW4EBR6_bigger.jpg"
-     },
-     "description": "Fantasy Footballers",
-     "url": {
-      "url": "https://twitter.com/TheFFBallers",
-      "urlType": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel"
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "Patreon.com/GuruFantasyWor\u2026",
+       "expanded_url": "http://Patreon.com/GuruFantasyWorld",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/W4BebDE0ID"
+      }
+     ]
     }
    },
+   "favouritesCount": 84105,
+   "isTranslator": false,
+   "mediaCount": 4331,
+   "statusesCount": 45442,
+   "translatorTypeEnum": "none",
+   "affiliatesHighlightedLabel": {},
    "possiblySensitive": false,
    "pinnedTweetIds": [
-    "1812821349364072823"
-   ]
+    "1751305543136772591"
+   ],
+   "professional": {
+    "category": [
+     {
+      "icon_name": "IconBriefcaseStroke",
+      "id": 1042,
+      "name": "Content Creator"
+     }
+    ],
+    "professional_type": "Business",
+    "rest_id": "1689040535741247763"
+   }
   },
   "extendedEntities": {},
   "card": {},
   "place": {},
-  "entities": {
-   "user_mentions": [
-    {
-     "id_str": "284350412",
-     "indices": [
-      3,
-      16
-     ],
-     "name": "Ben Verlander",
-     "screen_name": "BenVerlander"
+  "entities": {},
+  "isRetweet": false,
+  "isQuote": false,
+  "media": [],
+  "videos": [],
+  "isConversationControlled": false
+ },
+ {
+  "type": "tweet",
+  "id": "2130724222519701818",
+  "url": "https://x.com/GuruFantasyWrld/status/2130724222519701818",
+  "twitterUrl": "https://twitter.com/GuruFantasyWrld/status/2130724222519701818",
+  "text": "DYNASTY\n\nChoose your fighter.",
+  "fullText": "DYNASTY\n\nChoose your fighter.",
+  "source": "",
+  "retweetCount": 1,
+  "replyCount": 3,
+  "likeCount": 6,
+  "quoteCount": 0,
+  "viewCount": 6858,
+  "createdAt": "Wed Dec 09 18:00:16 +0000 2026",
+  "lang": "en",
+  "bookmarkCount": 1,
+  "isReply": false,
+  "conversationId": "2130724222519701818",
+  "isPinned": false,
+  "author": {
+   "type": "user",
+   "userName": "GuruFantasyWrld",
+   "url": "https://x.com/GuruFantasyWrld",
+   "twitterUrl": "https://twitter.com/GuruFantasyWrld",
+   "id": "55166168",
+   "name": "David J. Gautieri",
+   "isVerified": false,
+   "isBlueVerified": true,
+   "profilePicture": "https://pbs.twimg.com/profile_images/1539605709989580800/a8BJqown_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/55166168/1655905596",
+   "description": "A Top TE Means More Than You Think, Write It On My Tombstone | Luther Burden Stan | Dynasty \u2764\ufe0f | Ageist | Creator of @GuruFFWrld",
+   "location": "GuruFantasyWorld.com",
+   "followers": 50752,
+   "following": 1440,
+   "protected": false,
+   "status": "",
+   "canDm": false,
+   "canMediaTag": true,
+   "createdAt": "Thu Jul 09 06:46:03 +0000 2009",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "Patreon.com/GuruFantasyWor\u2026",
+       "expanded_url": "http://Patreon.com/GuruFantasyWorld",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/W4BebDE0ID"
+      }
+     ]
     }
-   ]
+   },
+   "favouritesCount": 84105,
+   "isTranslator": false,
+   "mediaCount": 4331,
+   "statusesCount": 45442,
+   "translatorTypeEnum": "none",
+   "affiliatesHighlightedLabel": {},
+   "possiblySensitive": false,
+   "pinnedTweetIds": [
+    "1751305543136772591"
+   ],
+   "professional": {
+    "category": [
+     {
+      "icon_name": "IconBriefcaseStroke",
+      "id": 1042,
+      "name": "Content Creator"
+     }
+    ],
+    "professional_type": "Business",
+    "rest_id": "1689040535741247763"
+   }
   },
-  "isRetweet": true,
-  "retweet": {
-   "type": "tweet",
-   "id": "2127567686339305896",
-   "text": "I heard from multiple Braves this year that it\u2019s the greatest locker room and culture they\u2019ve ever been a part of. \n\nAnd that they were having the most fun of their entire career.",
-   "source": "",
-   "retweetCount": 74,
-   "replyCount": 46,
-   "likeCount": 2070,
-   "quoteCount": 16,
-   "viewCount": 129253,
-   "createdAt": "Tue Dec 01 00:57:19 +0000 2026",
-   "lang": "en",
-   "bookmarkCount": 50,
-   "author": {
-    "type": "user",
-    "userName": "BenVerlander",
-    "url": "https://x.com/BenVerlander",
-    "twitterUrl": "https://twitter.com/BenVerlander",
-    "id": "284350412",
-    "name": "Ben Verlander",
-    "isVerified": false,
-    "isBlueVerified": true,
-    "profilePicture": "https://pbs.twimg.com/profile_images/1422838848229314569/i-qCeK7P_normal.jpg",
-    "coverPicture": "https://pbs.twimg.com/profile_banners/284350412/1634190199",
-    "description": "MLB Analyst. Host of @FlippinBatsPod \ud83c\udf99 / Former pro baseball player with DET / \u5927\u8c37\u7fd4\u5e73\u5927\u597d\u304d / Insta - @BenVerlander / Grow the game \ud83d\udcc8 / POD + Cameo link below\u2b07\ufe0f",
-    "location": "",
-    "followers": 212026,
-    "following": 1365,
-    "protected": false,
-    "status": "",
-    "canDm": true,
-    "canMediaTag": true,
-    "createdAt": "Tue Apr 19 03:49:08 +0000 2011",
-    "entities": {
-     "description": {},
-     "url": {
-      "urls": [
-       {
-        "display_url": "linktr.ee/BenVerlander",
-        "expanded_url": "https://linktr.ee/BenVerlander",
-        "indices": [
-         0,
-         23
-        ],
-        "url": "https://t.co/OkEg3sLhYO"
-       }
-      ]
+  "extendedEntities": {},
+  "card": {
+   "legacy": {
+    "binding_values": [
+     {
+      "key": "choice1_label",
+      "value": {
+       "string_value": "Eli Raridon",
+       "type": "STRING"
+      }
+     },
+     {
+      "key": "choice2_label",
+      "value": {
+       "string_value": "Kyle Pitts",
+       "type": "STRING"
+      }
+     },
+     {
+      "key": "end_datetime_utc",
+      "value": {
+       "string_value": "2026-12-16T18:00:15Z",
+       "type": "STRING"
+      }
+     },
+     {
+      "key": "counts_are_final",
+      "value": {
+       "boolean_value": false,
+       "type": "BOOLEAN"
+      }
+     },
+     {
+      "key": "choice2_count",
+      "value": {
+       "string_value": "293",
+       "type": "STRING"
+      }
+     },
+     {
+      "key": "choice1_count",
+      "value": {
+       "string_value": "931",
+       "type": "STRING"
+      }
+     },
+     {
+      "key": "last_updated_datetime_utc",
+      "value": {
+       "string_value": "2026-12-14T05:46:15Z",
+       "type": "STRING"
+      }
+     },
+     {
+      "key": "duration_minutes",
+      "value": {
+       "string_value": "10080",
+       "type": "STRING"
+      }
+     },
+     {
+      "key": "api",
+      "value": {
+       "string_value": "capi://passthrough/1",
+       "type": "STRING"
+      }
+     },
+     {
+      "key": "card_url",
+      "value": {
+       "scribe_key": "card_url",
+       "string_value": "https://twitter.com",
+       "type": "STRING"
+      }
+     }
+    ],
+    "card_platform": {
+     "platform": {
+      "audience": {
+       "name": "production"
+      },
+      "device": {
+       "name": "Swift",
+       "version": "12"
+      }
      }
     },
-    "fastFollowersCount": 0,
-    "favouritesCount": 25090,
-    "hasCustomTimelines": true,
+    "name": "poll2choice_text_only",
+    "url": "card://2130724221013606400",
+    "user_refs_results": []
+   },
+   "rest_id": "card://2130724221013606400"
+  },
+  "place": {},
+  "entities": {},
+  "isRetweet": false,
+  "isQuote": false,
+  "media": [],
+  "videos": [],
+  "isConversationControlled": false
+ },
+ {
+  "type": "tweet",
+  "id": "2130507208127316027",
+  "url": "https://x.com/GuruFantasyWrld/status/2130507208127316027",
+  "twitterUrl": "https://twitter.com/GuruFantasyWrld/status/2130507208127316027",
+  "text": "Only thing worse than someone not setting their lineup is a commissioner adding rules midseason on a whim",
+  "fullText": "Only thing worse than someone not setting their lineup is a commissioner adding rules midseason on a whim",
+  "source": "",
+  "retweetCount": 5,
+  "replyCount": 5,
+  "likeCount": 462,
+  "quoteCount": 0,
+  "viewCount": 33683,
+  "createdAt": "Wed Dec 09 03:37:55 +0000 2026",
+  "lang": "en",
+  "quoteId": "2129794410451742832",
+  "bookmarkCount": 10,
+  "isReply": false,
+  "conversationId": "2130507208127316027",
+  "isPinned": false,
+  "author": {
+   "type": "user",
+   "userName": "GuruFantasyWrld",
+   "url": "https://x.com/GuruFantasyWrld",
+   "twitterUrl": "https://twitter.com/GuruFantasyWrld",
+   "id": "55166168",
+   "name": "David J. Gautieri",
+   "isVerified": false,
+   "isBlueVerified": true,
+   "profilePicture": "https://pbs.twimg.com/profile_images/1539605709989580800/a8BJqown_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/55166168/1655905596",
+   "description": "A Top TE Means More Than You Think, Write It On My Tombstone | Luther Burden Stan | Dynasty \u2764\ufe0f | Ageist | Creator of @GuruFFWrld",
+   "location": "GuruFantasyWorld.com",
+   "followers": 50752,
+   "following": 1440,
+   "protected": false,
+   "status": "",
+   "canDm": false,
+   "canMediaTag": true,
+   "createdAt": "Thu Jul 09 06:46:03 +0000 2009",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "Patreon.com/GuruFantasyWor\u2026",
+       "expanded_url": "http://Patreon.com/GuruFantasyWorld",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/W4BebDE0ID"
+      }
+     ]
+    }
+   },
+   "favouritesCount": 84105,
+   "isTranslator": false,
+   "mediaCount": 4331,
+   "statusesCount": 45442,
+   "translatorTypeEnum": "none",
+   "affiliatesHighlightedLabel": {},
+   "possiblySensitive": false,
+   "pinnedTweetIds": [
+    "1751305543136772591"
+   ],
+   "professional": {
+    "category": [
+     {
+      "icon_name": "IconBriefcaseStroke",
+      "id": 1042,
+      "name": "Content Creator"
+     }
+    ],
+    "professional_type": "Business",
+    "rest_id": "1689040535741247763"
+   }
+  },
+  "extendedEntities": {},
+  "card": {},
+  "place": {},
+  "entities": {},
+  "isRetweet": false,
+  "isQuote": true,
+  "quote": {
+   "type": "tweet",
+   "id": "2129794410451742832",
+   "text": "\ud83d\udea8 NEED A RULING ON A CONTROVERSY IN MY DYNASTY FANTASY LEAGUE: \n\nThe last place team (2-10) only had one RB to start this week. They were all on bye or injured, so he started Cam Skattebo knowing he was out rather than picking up a new player.\n\nThe 2nd to last place team (3-9) said this was unfair and got the commissioner to add the best RB from waivers to the last place team\u2019s squad (Emmanuel Wilson). Now, the last place team has a 66% win percentage going into MNF. \n\nLast place is arguing that this isn\u2019t a rule we have ever discussed, and there has never been a precedent set for what to do in this situation. Therefore, Emmanuel Wilson should not be added to his roster. Also, 2 weeks ago, 3 teams forgot to start their lineup and there was no penalty. \n\nWhat should the ruling be?",
+   "source": "",
+   "retweetCount": 3,
+   "replyCount": 670,
+   "likeCount": 1518,
+   "quoteCount": 41,
+   "viewCount": 1765017,
+   "createdAt": "Mon Dec 07 04:25:31 +0000 2026",
+   "lang": "en",
+   "bookmarkCount": 184,
+   "author": {
+    "type": "user",
+    "userName": "wyermush",
+    "url": "https://x.com/wyermush",
+    "twitterUrl": "https://twitter.com/wyermush",
+    "id": "1210330441",
+    "name": "Wyer",
+    "isVerified": false,
+    "isBlueVerified": true,
+    "profilePicture": "https://pbs.twimg.com/profile_images/2050256887665299456/ZWL72L2I_normal.jpg",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/1210330441/1713842563",
+    "description": "Producer @BarstoolYak | Yankee Fan Today Tomorrow Forever | Aaron Judge Propagandist | Taco Bell Enjoyer | Sopranos Quoter | Ladd McConkey No Matter What",
+    "location": "NY | CHI",
+    "followers": 3745,
+    "following": 2462,
+    "protected": false,
+    "status": "",
+    "canDm": false,
+    "canMediaTag": true,
+    "createdAt": "Sat Feb 23 01:51:55 +0000 2013",
+    "entities": {
+     "description": {}
+    },
+    "favouritesCount": 118011,
     "isTranslator": false,
-    "mediaCount": 15168,
-    "statusesCount": 50662,
+    "mediaCount": 4088,
+    "statusesCount": 28972,
+    "translatorTypeEnum": "none",
     "affiliatesHighlightedLabel": {},
     "possiblySensitive": false
    },
    "extendedEntities": {},
    "card": {},
    "place": {},
-   "entities": {}
+   "entities": {
+    "hashtags": [],
+    "smarttags": [],
+    "symbols": [],
+    "urls": [],
+    "user_mentions": []
+   }
   },
+  "media": [],
+  "videos": [],
+  "isConversationControlled": false
+ },
+ {
+  "type": "tweet",
+  "id": "2130349372344868956",
+  "url": "https://x.com/GuruFantasyWrld/status/2130349372344868956",
+  "twitterUrl": "https://twitter.com/GuruFantasyWrld/status/2130349372344868956",
+  "text": "DYNASTY\n\nChoose your fighter.",
+  "fullText": "DYNASTY\n\nChoose your fighter.",
+  "source": "",
+  "retweetCount": 2,
+  "replyCount": 10,
+  "likeCount": 13,
+  "quoteCount": 0,
+  "viewCount": 12633,
+  "createdAt": "Tue Dec 08 17:10:45 +0000 2026",
+  "lang": "en",
+  "bookmarkCount": 2,
+  "isReply": false,
+  "conversationId": "2130349372344868956",
+  "isPinned": false,
+  "author": {
+   "type": "user",
+   "userName": "GuruFantasyWrld",
+   "url": "https://x.com/GuruFantasyWrld",
+   "twitterUrl": "https://twitter.com/GuruFantasyWrld",
+   "id": "55166168",
+   "name": "David J. Gautieri",
+   "isVerified": false,
+   "isBlueVerified": true,
+   "profilePicture": "https://pbs.twimg.com/profile_images/1539605709989580800/a8BJqown_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/55166168/1655905596",
+   "description": "A Top TE Means More Than You Think, Write It On My Tombstone | Luther Burden Stan | Dynasty \u2764\ufe0f | Ageist | Creator of @GuruFFWrld",
+   "location": "GuruFantasyWorld.com",
+   "followers": 50752,
+   "following": 1440,
+   "protected": false,
+   "status": "",
+   "canDm": false,
+   "canMediaTag": true,
+   "createdAt": "Thu Jul 09 06:46:03 +0000 2009",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "Patreon.com/GuruFantasyWor\u2026",
+       "expanded_url": "http://Patreon.com/GuruFantasyWorld",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/W4BebDE0ID"
+      }
+     ]
+    }
+   },
+   "favouritesCount": 84105,
+   "isTranslator": false,
+   "mediaCount": 4331,
+   "statusesCount": 45442,
+   "translatorTypeEnum": "none",
+   "affiliatesHighlightedLabel": {},
+   "possiblySensitive": false,
+   "pinnedTweetIds": [
+    "1751305543136772591"
+   ],
+   "professional": {
+    "category": [
+     {
+      "icon_name": "IconBriefcaseStroke",
+      "id": 1042,
+      "name": "Content Creator"
+     }
+    ],
+    "professional_type": "Business",
+    "rest_id": "1689040535741247763"
+   }
+  },
+  "extendedEntities": {},
+  "card": {
+   "legacy": {
+    "binding_values": [
+     {
+      "key": "choice1_label",
+      "value": {
+       "string_value": "Carnell Tate",
+       "type": "STRING"
+      }
+     },
+     {
+      "key": "choice2_label",
+      "value": {
+       "string_value": "Puka Nacua",
+       "type": "STRING"
+      }
+     },
+     {
+      "key": "end_datetime_utc",
+      "value": {
+       "string_value": "2026-12-15T17:10:44Z",
+       "type": "STRING"
+      }
+     },
+     {
+      "key": "counts_are_final",
+      "value": {
+       "boolean_value": false,
+       "type": "BOOLEAN"
+      }
+     },
+     {
+      "key": "choice2_count",
+      "value": {
+       "string_value": "1706",
+       "type": "STRING"
+      }
+     },
+     {
+      "key": "choice1_count",
+      "value": {
+       "string_value": "1030",
+       "type": "STRING"
+      }
+     },
+     {
+      "key": "last_updated_datetime_utc",
+      "value": {
+       "string_value": "2026-12-14T06:15:02Z",
+       "type": "STRING"
+      }
+     },
+     {
+      "key": "duration_minutes",
+      "value": {
+       "string_value": "10080",
+       "type": "STRING"
+      }
+     },
+     {
+      "key": "api",
+      "value": {
+       "string_value": "capi://passthrough/1",
+       "type": "STRING"
+      }
+     },
+     {
+      "key": "card_url",
+      "value": {
+       "scribe_key": "card_url",
+       "string_value": "https://twitter.com",
+       "type": "STRING"
+      }
+     }
+    ],
+    "card_platform": {
+     "platform": {
+      "audience": {
+       "name": "production"
+      },
+      "device": {
+       "name": "Swift",
+       "version": "12"
+      }
+     }
+    },
+    "name": "poll2choice_text_only",
+    "url": "card://2130349371686264832",
+    "user_refs_results": []
+   },
+   "rest_id": "card://2130349371686264832"
+  },
+  "place": {},
+  "entities": {},
+  "isRetweet": false,
+  "isQuote": false,
+  "media": [],
+  "videos": [],
+  "isConversationControlled": false
+ },
+ {
+  "type": "tweet",
+  "id": "2130349220318069138",
+  "url": "https://x.com/GuruFantasyWrld/status/2130349220318069138",
+  "twitterUrl": "https://twitter.com/GuruFantasyWrld/status/2130349220318069138",
+  "text": "DYNASTY\n\nChoose your fighter.",
+  "fullText": "DYNASTY\n\nChoose your fighter.",
+  "source": "",
+  "retweetCount": 1,
+  "replyCount": 1,
+  "likeCount": 3,
+  "quoteCount": 0,
+  "viewCount": 4965,
+  "createdAt": "Tue Dec 08 17:10:08 +0000 2026",
+  "lang": "en",
+  "bookmarkCount": 0,
+  "isReply": false,
+  "conversationId": "2130349220318069138",
+  "isPinned": false,
+  "author": {
+   "type": "user",
+   "userName": "GuruFantasyWrld",
+   "url": "https://x.com/GuruFantasyWrld",
+   "twitterUrl": "https://twitter.com/GuruFantasyWrld",
+   "id": "55166168",
+   "name": "David J. Gautieri",
+   "isVerified": false,
+   "isBlueVerified": true,
+   "profilePicture": "https://pbs.twimg.com/profile_images/1539605709989580800/a8BJqown_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/55166168/1655905596",
+   "description": "A Top TE Means More Than You Think, Write It On My Tombstone | Luther Burden Stan | Dynasty \u2764\ufe0f | Ageist | Creator of @GuruFFWrld",
+   "location": "GuruFantasyWorld.com",
+   "followers": 50752,
+   "following": 1440,
+   "protected": false,
+   "status": "",
+   "canDm": false,
+   "canMediaTag": true,
+   "createdAt": "Thu Jul 09 06:46:03 +0000 2009",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "Patreon.com/GuruFantasyWor\u2026",
+       "expanded_url": "http://Patreon.com/GuruFantasyWorld",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/W4BebDE0ID"
+      }
+     ]
+    }
+   },
+   "favouritesCount": 84105,
+   "isTranslator": false,
+   "mediaCount": 4331,
+   "statusesCount": 45442,
+   "translatorTypeEnum": "none",
+   "affiliatesHighlightedLabel": {},
+   "possiblySensitive": false,
+   "pinnedTweetIds": [
+    "1751305543136772591"
+   ],
+   "professional": {
+    "category": [
+     {
+      "icon_name": "IconBriefcaseStroke",
+      "id": 1042,
+      "name": "Content Creator"
+     }
+    ],
+    "professional_type": "Business",
+    "rest_id": "1689040535741247763"
+   }
+  },
+  "extendedEntities": {},
+  "card": {
+   "legacy": {
+    "binding_values": [
+     {
+      "key": "choice1_label",
+      "value": {
+       "string_value": "Carnell Tate",
+       "type": "STRING"
+      }
+     },
+     {
+      "key": "choice2_label",
+      "value": {
+       "string_value": "Justin Jefferson",
+       "type": "STRING"
+      }
+     },
+     {
+      "key": "end_datetime_utc",
+      "value": {
+       "string_value": "2026-12-15T17:10:08Z",
+       "type": "STRING"
+      }
+     },
+     {
+      "key": "counts_are_final",
+      "value": {
+       "boolean_value": false,
+       "type": "BOOLEAN"
+      }
+     },
+     {
+      "key": "choice2_count",
+      "value": {
+       "string_value": "604",
+       "type": "STRING"
+      }
+     },
+     {
+      "key": "choice1_count",
+      "value": {
+       "string_value": "406",
+       "type": "STRING"
+      }
+     },
+     {
+      "key": "last_updated_datetime_utc",
+      "value": {
+       "string_value": "2026-12-14T06:24:05Z",
+       "type": "STRING"
+      }
+     },
+     {
+      "key": "duration_minutes",
+      "value": {
+       "string_value": "10080",
+       "type": "STRING"
+      }
+     },
+     {
+      "key": "api",
+      "value": {
+       "string_value": "capi://passthrough/1",
+       "type": "STRING"
+      }
+     },
+     {
+      "key": "card_url",
+      "value": {
+       "scribe_key": "card_url",
+       "string_value": "https://twitter.com",
+       "type": "STRING"
+      }
+     }
+    ],
+    "card_platform": {
+     "platform": {
+      "audience": {
+       "name": "production"
+      },
+      "device": {
+       "name": "Swift",
+       "version": "12"
+      }
+     }
+    },
+    "name": "poll2choice_text_only",
+    "url": "card://2130349219416281088",
+    "user_refs_results": []
+   },
+   "rest_id": "card://2130349219416281088"
+  },
+  "place": {},
+  "entities": {},
+  "isRetweet": false,
+  "isQuote": false,
+  "media": [],
+  "videos": [],
+  "isConversationControlled": false
+ },
+ {
+  "type": "tweet",
+  "id": "2130332640230391975",
+  "url": "https://x.com/GuruFantasyWrld/status/2130332640230391975",
+  "twitterUrl": "https://twitter.com/GuruFantasyWrld/status/2130332640230391975",
+  "text": "DYNASTY (SF)\n\nChoose your fighter.",
+  "fullText": "DYNASTY (SF)\n\nChoose your fighter.",
+  "source": "",
+  "retweetCount": 0,
+  "replyCount": 4,
+  "likeCount": 4,
+  "quoteCount": 0,
+  "viewCount": 5878,
+  "createdAt": "Tue Dec 08 16:04:15 +0000 2026",
+  "lang": "en",
+  "bookmarkCount": 2,
+  "isReply": false,
+  "conversationId": "2130332640230391975",
+  "isPinned": false,
+  "author": {
+   "type": "user",
+   "userName": "GuruFantasyWrld",
+   "url": "https://x.com/GuruFantasyWrld",
+   "twitterUrl": "https://twitter.com/GuruFantasyWrld",
+   "id": "55166168",
+   "name": "David J. Gautieri",
+   "isVerified": false,
+   "isBlueVerified": true,
+   "profilePicture": "https://pbs.twimg.com/profile_images/1539605709989580800/a8BJqown_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/55166168/1655905596",
+   "description": "A Top TE Means More Than You Think, Write It On My Tombstone | Luther Burden Stan | Dynasty \u2764\ufe0f | Ageist | Creator of @GuruFFWrld",
+   "location": "GuruFantasyWorld.com",
+   "followers": 50752,
+   "following": 1440,
+   "protected": false,
+   "status": "",
+   "canDm": false,
+   "canMediaTag": true,
+   "createdAt": "Thu Jul 09 06:46:03 +0000 2009",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "Patreon.com/GuruFantasyWor\u2026",
+       "expanded_url": "http://Patreon.com/GuruFantasyWorld",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/W4BebDE0ID"
+      }
+     ]
+    }
+   },
+   "favouritesCount": 84105,
+   "isTranslator": false,
+   "mediaCount": 4331,
+   "statusesCount": 45442,
+   "translatorTypeEnum": "none",
+   "affiliatesHighlightedLabel": {},
+   "possiblySensitive": false,
+   "pinnedTweetIds": [
+    "1751305543136772591"
+   ],
+   "professional": {
+    "category": [
+     {
+      "icon_name": "IconBriefcaseStroke",
+      "id": 1042,
+      "name": "Content Creator"
+     }
+    ],
+    "professional_type": "Business",
+    "rest_id": "1689040535741247763"
+   }
+  },
+  "extendedEntities": {},
+  "card": {
+   "legacy": {
+    "binding_values": [
+     {
+      "key": "choice1_label",
+      "value": {
+       "string_value": "Cam Ward",
+       "type": "STRING"
+      }
+     },
+     {
+      "key": "choice2_label",
+      "value": {
+       "string_value": "Jalen Hurts",
+       "type": "STRING"
+      }
+     },
+     {
+      "key": "end_datetime_utc",
+      "value": {
+       "string_value": "2026-12-15T16:04:15Z",
+       "type": "STRING"
+      }
+     },
+     {
+      "key": "counts_are_final",
+      "value": {
+       "boolean_value": false,
+       "type": "BOOLEAN"
+      }
+     },
+     {
+      "key": "choice2_count",
+      "value": {
+       "string_value": "275",
+       "type": "STRING"
+      }
+     },
+     {
+      "key": "choice1_count",
+      "value": {
+       "string_value": "804",
+       "type": "STRING"
+      }
+     },
+     {
+      "key": "last_updated_datetime_utc",
+      "value": {
+       "string_value": "2026-12-14T06:09:06Z",
+       "type": "STRING"
+      }
+     },
+     {
+      "key": "duration_minutes",
+      "value": {
+       "string_value": "10080",
+       "type": "STRING"
+      }
+     },
+     {
+      "key": "api",
+      "value": {
+       "string_value": "capi://passthrough/1",
+       "type": "STRING"
+      }
+     },
+     {
+      "key": "card_url",
+      "value": {
+       "scribe_key": "card_url",
+       "string_value": "https://twitter.com",
+       "type": "STRING"
+      }
+     }
+    ],
+    "card_platform": {
+     "platform": {
+      "audience": {
+       "name": "production"
+      },
+      "device": {
+       "name": "Swift",
+       "version": "12"
+      }
+     }
+    },
+    "name": "poll2choice_text_only",
+    "url": "card://2130332638795771904",
+    "user_refs_results": []
+   },
+   "rest_id": "card://2130332638795771904"
+  },
+  "place": {},
+  "entities": {},
+  "isRetweet": false,
   "isQuote": false,
   "media": [],
   "videos": [],
