@@ -1,458 +1,73 @@
 [
  {
   "type": "tweet",
-  "id": "2134688796885356845",
-  "url": "https://x.com/UnderdogNFL/status/2134688796885356845",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2134688796885356845",
-  "text": "Darren Waller (knee) inactive for Week 15.",
-  "fullText": "Darren Waller (knee) inactive for Week 15.",
-  "source": "",
-  "retweetCount": 2,
-  "replyCount": 5,
-  "likeCount": 71,
-  "quoteCount": 1,
-  "viewCount": 44979,
-  "createdAt": "Sun Dec 20 16:34:04 +0000 2026",
-  "lang": "en",
-  "bookmarkCount": 1,
-  "isReply": false,
-  "conversationId": "2134688796885356845",
-  "isPinned": false,
-  "author": {
-   "type": "user",
-   "userName": "UnderdogNFL",
-   "url": "https://x.com/UnderdogNFL",
-   "twitterUrl": "https://twitter.com/UnderdogNFL",
-   "id": "1449054490062110725",
-   "name": "Underdog NFL",
-   "isVerified": false,
-   "verifiedType": "Business",
-   "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
-   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
-   "location": "",
-   "followers": 440943,
-   "following": 13,
-   "protected": false,
-   "status": "",
-   "canDm": false,
-   "canMediaTag": true,
-   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
-   "entities": {
-    "description": {},
-    "url": {
-     "urls": [
-      {
-       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
-       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
-       "indices": [
-        0,
-        23
-       ],
-       "url": "https://t.co/3wHuxASkII"
-      }
-     ]
-    }
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 10,
-   "hasCustomTimelines": false,
-   "isTranslator": false,
-   "mediaCount": 6873,
-   "statusesCount": 38908,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
-     },
-     "description": "Underdog",
-     "url": {
-      "url": "https://twitter.com/Underdog",
-      "urlType": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel"
-    }
-   },
-   "possiblySensitive": false,
-   "pinnedTweetIds": [
-    "2134646250121154810"
-   ],
-   "professional": {
-    "category": [],
-    "professional_type": "Business",
-    "rest_id": "2093064754826977383"
-   }
-  },
-  "extendedEntities": {},
-  "card": {},
-  "place": {},
-  "entities": {},
-  "isRetweet": false,
-  "isQuote": false,
-  "media": [],
-  "videos": [],
-  "isConversationControlled": false
- },
- {
-  "type": "tweet",
-  "id": "2134688474426950140",
-  "url": "https://x.com/UnderdogNFL/status/2134688474426950140",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2134688474426950140",
-  "text": "Samaje Perine (hip) active for Week 15.",
-  "fullText": "Samaje Perine (hip) active for Week 15.",
-  "source": "",
-  "retweetCount": 4,
-  "replyCount": 14,
-  "likeCount": 85,
-  "quoteCount": 0,
-  "viewCount": 48799,
-  "createdAt": "Sun Dec 20 16:32:47 +0000 2026",
-  "lang": "en",
-  "bookmarkCount": 1,
-  "isReply": false,
-  "conversationId": "2134688474426950140",
-  "isPinned": false,
-  "author": {
-   "type": "user",
-   "userName": "UnderdogNFL",
-   "url": "https://x.com/UnderdogNFL",
-   "twitterUrl": "https://twitter.com/UnderdogNFL",
-   "id": "1449054490062110725",
-   "name": "Underdog NFL",
-   "isVerified": false,
-   "verifiedType": "Business",
-   "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
-   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
-   "location": "",
-   "followers": 440943,
-   "following": 13,
-   "protected": false,
-   "status": "",
-   "canDm": false,
-   "canMediaTag": true,
-   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
-   "entities": {
-    "description": {},
-    "url": {
-     "urls": [
-      {
-       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
-       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
-       "indices": [
-        0,
-        23
-       ],
-       "url": "https://t.co/3wHuxASkII"
-      }
-     ]
-    }
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 10,
-   "hasCustomTimelines": false,
-   "isTranslator": false,
-   "mediaCount": 6873,
-   "statusesCount": 38908,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
-     },
-     "description": "Underdog",
-     "url": {
-      "url": "https://twitter.com/Underdog",
-      "urlType": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel"
-    }
-   },
-   "possiblySensitive": false,
-   "pinnedTweetIds": [
-    "2134646250121154810"
-   ],
-   "professional": {
-    "category": [],
-    "professional_type": "Business",
-    "rest_id": "2093064754826977383"
-   }
-  },
-  "extendedEntities": {},
-  "card": {},
-  "place": {},
-  "entities": {},
-  "isRetweet": false,
-  "isQuote": false,
-  "media": [],
-  "videos": [],
-  "isConversationControlled": false
- },
- {
-  "type": "tweet",
-  "id": "2134688392701177960",
-  "url": "https://x.com/UnderdogNFL/status/2134688392701177960",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2134688392701177960",
-  "text": "Ollie Gordon (ankle) inactive for Week 15.",
-  "fullText": "Ollie Gordon (ankle) inactive for Week 15.",
-  "source": "",
-  "retweetCount": 3,
-  "replyCount": 0,
-  "likeCount": 47,
-  "quoteCount": 0,
-  "viewCount": 42925,
-  "createdAt": "Sun Dec 20 16:32:28 +0000 2026",
-  "lang": "en",
-  "bookmarkCount": 1,
-  "isReply": false,
-  "conversationId": "2134688392701177960",
-  "isPinned": false,
-  "author": {
-   "type": "user",
-   "userName": "UnderdogNFL",
-   "url": "https://x.com/UnderdogNFL",
-   "twitterUrl": "https://twitter.com/UnderdogNFL",
-   "id": "1449054490062110725",
-   "name": "Underdog NFL",
-   "isVerified": false,
-   "verifiedType": "Business",
-   "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
-   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
-   "location": "",
-   "followers": 440943,
-   "following": 13,
-   "protected": false,
-   "status": "",
-   "canDm": false,
-   "canMediaTag": true,
-   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
-   "entities": {
-    "description": {},
-    "url": {
-     "urls": [
-      {
-       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
-       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
-       "indices": [
-        0,
-        23
-       ],
-       "url": "https://t.co/3wHuxASkII"
-      }
-     ]
-    }
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 10,
-   "hasCustomTimelines": false,
-   "isTranslator": false,
-   "mediaCount": 6873,
-   "statusesCount": 38908,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
-     },
-     "description": "Underdog",
-     "url": {
-      "url": "https://twitter.com/Underdog",
-      "urlType": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel"
-    }
-   },
-   "possiblySensitive": false,
-   "pinnedTweetIds": [
-    "2134646250121154810"
-   ],
-   "professional": {
-    "category": [],
-    "professional_type": "Business",
-    "rest_id": "2093064754826977383"
-   }
-  },
-  "extendedEntities": {},
-  "card": {},
-  "place": {},
-  "entities": {},
-  "isRetweet": false,
-  "isQuote": false,
-  "media": [],
-  "videos": [],
-  "isConversationControlled": false
- },
- {
-  "type": "tweet",
-  "id": "2134688378985865325",
-  "url": "https://x.com/UnderdogNFL/status/2134688378985865325",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2134688378985865325",
-  "text": "Malik Willis (groin) active for Week 15.",
-  "fullText": "Malik Willis (groin) active for Week 15.",
-  "source": "",
-  "retweetCount": 2,
-  "replyCount": 0,
-  "likeCount": 76,
-  "quoteCount": 2,
-  "viewCount": 46031,
-  "createdAt": "Sun Dec 20 16:32:24 +0000 2026",
-  "lang": "en",
-  "bookmarkCount": 2,
-  "isReply": false,
-  "conversationId": "2134688378985865325",
-  "isPinned": false,
-  "author": {
-   "type": "user",
-   "userName": "UnderdogNFL",
-   "url": "https://x.com/UnderdogNFL",
-   "twitterUrl": "https://twitter.com/UnderdogNFL",
-   "id": "1449054490062110725",
-   "name": "Underdog NFL",
-   "isVerified": false,
-   "verifiedType": "Business",
-   "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
-   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
-   "location": "",
-   "followers": 440943,
-   "following": 13,
-   "protected": false,
-   "status": "",
-   "canDm": false,
-   "canMediaTag": true,
-   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
-   "entities": {
-    "description": {},
-    "url": {
-     "urls": [
-      {
-       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
-       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
-       "indices": [
-        0,
-        23
-       ],
-       "url": "https://t.co/3wHuxASkII"
-      }
-     ]
-    }
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 10,
-   "hasCustomTimelines": false,
-   "isTranslator": false,
-   "mediaCount": 6873,
-   "statusesCount": 38908,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
-     },
-     "description": "Underdog",
-     "url": {
-      "url": "https://twitter.com/Underdog",
-      "urlType": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel"
-    }
-   },
-   "possiblySensitive": false,
-   "pinnedTweetIds": [
-    "2134646250121154810"
-   ],
-   "professional": {
-    "category": [],
-    "professional_type": "Business",
-    "rest_id": "2093064754826977383"
-   }
-  },
-  "extendedEntities": {},
-  "card": {},
-  "place": {},
-  "entities": {},
-  "isRetweet": false,
-  "isQuote": false,
-  "media": [],
-  "videos": [],
-  "isConversationControlled": false
- },
- {
-  "type": "tweet",
-  "id": "2134688345535959064",
-  "url": "https://x.com/UnderdogNFL/status/2134688345535959064",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2134688345535959064",
-  "text": "Antonio Williams (knee) active for Week 15.",
-  "fullText": "Antonio Williams (knee) active for Week 15.",
-  "source": "",
+  "id": "2134690786360909884",
+  "url": "https://x.com/ffdataroma/status/2134690786360909884",
+  "twitterUrl": "https://twitter.com/ffdataroma/status/2134690786360909884",
+  "text": "RT @ffdataroma: Week 15: Players that you should FADE\n\n\u2b07\ufe0f\ud83e\uddf5",
+  "fullText": "RT @ffdataroma: Week 15: Players that you should FADE\n\n\u2b07\ufe0f\ud83e\uddf5",
+  "source": "Twitter for iPhone",
   "retweetCount": 1,
-  "replyCount": 3,
-  "likeCount": 82,
-  "quoteCount": 1,
-  "viewCount": 42485,
-  "createdAt": "Sun Dec 20 16:32:16 +0000 2026",
+  "replyCount": 2,
+  "likeCount": 30,
+  "quoteCount": 0,
+  "viewCount": 19741,
+  "createdAt": "Sun Dec 20 16:41:58 +0000 2026",
   "lang": "en",
-  "bookmarkCount": 2,
+  "bookmarkCount": 8,
   "isReply": false,
-  "conversationId": "2134688345535959064",
+  "conversationId": "2134690786360909884",
   "isPinned": false,
   "author": {
    "type": "user",
-   "userName": "UnderdogNFL",
-   "url": "https://x.com/UnderdogNFL",
-   "twitterUrl": "https://twitter.com/UnderdogNFL",
-   "id": "1449054490062110725",
-   "name": "Underdog NFL",
+   "userName": "ffdataroma",
+   "url": "https://x.com/ffdataroma",
+   "twitterUrl": "https://twitter.com/ffdataroma",
+   "id": "1673448826340798465",
+   "name": "Dataroma",
    "isVerified": false,
-   "verifiedType": "Business",
    "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
-   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
+   "profilePicture": "https://pbs.twimg.com/profile_images/1902843108536020992/aYxAUHTw_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/1673448826340798465/1789675479",
+   "description": "Using data-driven analysis to help you win $$$ and fantasy football | Join my Substack to get all my written content via email + player rankings and more \u2b07\ufe0f",
    "location": "",
-   "followers": 440943,
-   "following": 13,
+   "followers": 22093,
+   "following": 429,
    "protected": false,
    "status": "",
-   "canDm": false,
+   "canDm": true,
    "canMediaTag": true,
-   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
+   "createdAt": "Mon Jun 26 21:51:16 +0000 2023",
    "entities": {
     "description": {},
     "url": {
      "urls": [
       {
-       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
-       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
+       "display_url": "beacons.ai/ffdataroma",
+       "expanded_url": "https://beacons.ai/ffdataroma",
        "indices": [
         0,
         23
        ],
-       "url": "https://t.co/3wHuxASkII"
+       "url": "https://t.co/4QmVXjPECs"
       }
      ]
     }
    },
    "fastFollowersCount": 0,
-   "favouritesCount": 10,
+   "favouritesCount": 6793,
    "hasCustomTimelines": false,
    "isTranslator": false,
-   "mediaCount": 6873,
-   "statusesCount": 38908,
+   "mediaCount": 854,
+   "statusesCount": 10951,
    "affiliatesHighlightedLabel": {
     "label": {
      "badge": {
-      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
+      "url": "https://pbs.twimg.com/profile_images/2008631587919872001/CY-7MMLV_bigger.jpg"
      },
-     "description": "Underdog",
+     "description": "Sleeper",
      "url": {
-      "url": "https://twitter.com/Underdog",
+      "url": "https://twitter.com/SleeperHQ",
       "urlType": "DeepLink"
      },
      "userLabelDisplayType": "Badge",
@@ -461,19 +76,116 @@
    },
    "possiblySensitive": false,
    "pinnedTweetIds": [
-    "2134646250121154810"
+    "2134072469099315397"
    ],
    "professional": {
     "category": [],
-    "professional_type": "Business",
-    "rest_id": "2093064754826977383"
+    "professional_type": "Creator",
+    "rest_id": "1689775700130095228"
    }
   },
   "extendedEntities": {},
   "card": {},
   "place": {},
-  "entities": {},
-  "isRetweet": false,
+  "entities": {
+   "user_mentions": [
+    {
+     "id_str": "1673448826340798465",
+     "indices": [
+      3,
+      14
+     ],
+     "name": "Dataroma",
+     "screen_name": "ffdataroma"
+    }
+   ]
+  },
+  "isRetweet": true,
+  "retweet": {
+   "type": "tweet",
+   "id": "2134365421901848848",
+   "text": "Week 15: Players that you should FADE\n\n\u2b07\ufe0f\ud83e\uddf5",
+   "source": "",
+   "retweetCount": 1,
+   "replyCount": 2,
+   "likeCount": 30,
+   "quoteCount": 0,
+   "viewCount": 19741,
+   "createdAt": "Sat Dec 19 19:09:05 +0000 2026",
+   "lang": "en",
+   "bookmarkCount": 8,
+   "isPinned": false,
+   "author": {
+    "type": "user",
+    "userName": "ffdataroma",
+    "url": "https://x.com/ffdataroma",
+    "twitterUrl": "https://twitter.com/ffdataroma",
+    "id": "1673448826340798465",
+    "name": "Dataroma",
+    "isVerified": false,
+    "isBlueVerified": true,
+    "profilePicture": "https://pbs.twimg.com/profile_images/1902843108536020992/aYxAUHTw_normal.jpg",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/1673448826340798465/1789675479",
+    "description": "Using data-driven analysis to help you win $$$ and fantasy football | Join my Substack to get all my written content via email + player rankings and more \u2b07\ufe0f",
+    "location": "",
+    "followers": 22093,
+    "following": 429,
+    "protected": false,
+    "status": "",
+    "canDm": true,
+    "canMediaTag": true,
+    "createdAt": "Mon Jun 26 21:51:16 +0000 2023",
+    "entities": {
+     "description": {},
+     "url": {
+      "urls": [
+       {
+        "display_url": "beacons.ai/ffdataroma",
+        "expanded_url": "https://beacons.ai/ffdataroma",
+        "indices": [
+         0,
+         23
+        ],
+        "url": "https://t.co/4QmVXjPECs"
+       }
+      ]
+     }
+    },
+    "fastFollowersCount": 0,
+    "favouritesCount": 6793,
+    "hasCustomTimelines": false,
+    "isTranslator": false,
+    "mediaCount": 854,
+    "statusesCount": 10951,
+    "affiliatesHighlightedLabel": {
+     "label": {
+      "badge": {
+       "url": "https://pbs.twimg.com/profile_images/2008631587919872001/CY-7MMLV_bigger.jpg"
+      },
+      "description": "Sleeper",
+      "url": {
+       "url": "https://twitter.com/SleeperHQ",
+       "urlType": "DeepLink"
+      },
+      "userLabelDisplayType": "Badge",
+      "userLabelType": "BusinessLabel"
+     }
+    },
+    "possiblySensitive": false,
+    "pinnedTweetIds": [
+     "2134072469099315397"
+    ],
+    "professional": {
+     "category": [],
+     "professional_type": "Creator",
+     "rest_id": "1689775700130095228"
+    }
+   },
+   "extendedEntities": {},
+   "card": {},
+   "place": {},
+   "entities": {}
+  },
   "isQuote": false,
   "media": [],
   "videos": [],
@@ -481,266 +193,73 @@
  },
  {
   "type": "tweet",
-  "id": "2134687851937726885",
-  "url": "https://x.com/UnderdogNFL/status/2134687851937726885",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2134687851937726885",
-  "text": "Denzel Boston (quad) active for Week 15.",
-  "fullText": "Denzel Boston (quad) active for Week 15.",
-  "source": "",
+  "id": "2134690776105816344",
+  "url": "https://x.com/ffdataroma/status/2134690776105816344",
+  "twitterUrl": "https://twitter.com/ffdataroma/status/2134690776105816344",
+  "text": "RT @ffdataroma: Week 15: Players that are set up to SMASH       \n\n\u2b07\ufe0f\ud83e\uddf5",
+  "fullText": "RT @ffdataroma: Week 15: Players that are set up to SMASH       \n\n\u2b07\ufe0f\ud83e\uddf5",
+  "source": "Twitter for iPhone",
   "retweetCount": 2,
-  "replyCount": 1,
-  "likeCount": 47,
-  "quoteCount": 1,
-  "viewCount": 45305,
-  "createdAt": "Sun Dec 20 16:30:19 +0000 2026",
-  "lang": "en",
-  "bookmarkCount": 2,
-  "isReply": false,
-  "conversationId": "2134687851937726885",
-  "isPinned": false,
-  "author": {
-   "type": "user",
-   "userName": "UnderdogNFL",
-   "url": "https://x.com/UnderdogNFL",
-   "twitterUrl": "https://twitter.com/UnderdogNFL",
-   "id": "1449054490062110725",
-   "name": "Underdog NFL",
-   "isVerified": false,
-   "verifiedType": "Business",
-   "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
-   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
-   "location": "",
-   "followers": 440943,
-   "following": 13,
-   "protected": false,
-   "status": "",
-   "canDm": false,
-   "canMediaTag": true,
-   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
-   "entities": {
-    "description": {},
-    "url": {
-     "urls": [
-      {
-       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
-       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
-       "indices": [
-        0,
-        23
-       ],
-       "url": "https://t.co/3wHuxASkII"
-      }
-     ]
-    }
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 10,
-   "hasCustomTimelines": false,
-   "isTranslator": false,
-   "mediaCount": 6873,
-   "statusesCount": 38908,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
-     },
-     "description": "Underdog",
-     "url": {
-      "url": "https://twitter.com/Underdog",
-      "urlType": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel"
-    }
-   },
-   "possiblySensitive": false,
-   "pinnedTweetIds": [
-    "2134646250121154810"
-   ],
-   "professional": {
-    "category": [],
-    "professional_type": "Business",
-    "rest_id": "2093064754826977383"
-   }
-  },
-  "extendedEntities": {},
-  "card": {},
-  "place": {},
-  "entities": {},
-  "isRetweet": false,
-  "isQuote": false,
-  "media": [],
-  "videos": [],
-  "isConversationControlled": false
- },
- {
-  "type": "tweet",
-  "id": "2134676654823805338",
-  "url": "https://x.com/UnderdogNFL/status/2134676654823805338",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2134676654823805338",
-  "text": "Rap: Bucky Irving (personal, ankle) \"has a chance\" to return Week 17 or 18.",
-  "fullText": "Rap: Bucky Irving (personal, ankle) \"has a chance\" to return Week 17 or 18.",
-  "source": "",
-  "retweetCount": 40,
-  "replyCount": 46,
-  "likeCount": 1651,
-  "quoteCount": 19,
-  "viewCount": 157932,
-  "createdAt": "Sun Dec 20 15:45:49 +0000 2026",
-  "lang": "en",
-  "bookmarkCount": 39,
-  "isReply": false,
-  "conversationId": "2134676654823805338",
-  "isPinned": false,
-  "author": {
-   "type": "user",
-   "userName": "UnderdogNFL",
-   "url": "https://x.com/UnderdogNFL",
-   "twitterUrl": "https://twitter.com/UnderdogNFL",
-   "id": "1449054490062110725",
-   "name": "Underdog NFL",
-   "isVerified": false,
-   "verifiedType": "Business",
-   "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
-   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
-   "location": "",
-   "followers": 440943,
-   "following": 13,
-   "protected": false,
-   "status": "",
-   "canDm": false,
-   "canMediaTag": true,
-   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
-   "entities": {
-    "description": {},
-    "url": {
-     "urls": [
-      {
-       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
-       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
-       "indices": [
-        0,
-        23
-       ],
-       "url": "https://t.co/3wHuxASkII"
-      }
-     ]
-    }
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 10,
-   "hasCustomTimelines": false,
-   "isTranslator": false,
-   "mediaCount": 6873,
-   "statusesCount": 38908,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
-     },
-     "description": "Underdog",
-     "url": {
-      "url": "https://twitter.com/Underdog",
-      "urlType": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel"
-    }
-   },
-   "possiblySensitive": false,
-   "pinnedTweetIds": [
-    "2134646250121154810"
-   ],
-   "professional": {
-    "category": [],
-    "professional_type": "Business",
-    "rest_id": "2093064754826977383"
-   }
-  },
-  "extendedEntities": {},
-  "card": {},
-  "place": {},
-  "entities": {},
-  "isRetweet": false,
-  "isQuote": false,
-  "media": [],
-  "videos": [],
-  "isConversationControlled": false
- },
- {
-  "type": "tweet",
-  "id": "2134673966803673345",
-  "url": "https://x.com/UnderdogNFL/status/2134673966803673345",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2134673966803673345",
-  "text": "Rap: Browns have been \"beyond impressed\" with Shedeur Sanders as starting QB.",
-  "fullText": "Rap: Browns have been \"beyond impressed\" with Shedeur Sanders as starting QB.",
-  "source": "",
-  "retweetCount": 103,
-  "replyCount": 47,
-  "likeCount": 2285,
-  "quoteCount": 30,
-  "viewCount": 121112,
-  "createdAt": "Sun Dec 20 15:35:08 +0000 2026",
+  "replyCount": 4,
+  "likeCount": 46,
+  "quoteCount": 0,
+  "viewCount": 27337,
+  "createdAt": "Sun Dec 20 16:41:56 +0000 2026",
   "lang": "en",
   "bookmarkCount": 44,
   "isReply": false,
-  "conversationId": "2134673966803673345",
+  "conversationId": "2134690776105816344",
   "isPinned": false,
   "author": {
    "type": "user",
-   "userName": "UnderdogNFL",
-   "url": "https://x.com/UnderdogNFL",
-   "twitterUrl": "https://twitter.com/UnderdogNFL",
-   "id": "1449054490062110725",
-   "name": "Underdog NFL",
+   "userName": "ffdataroma",
+   "url": "https://x.com/ffdataroma",
+   "twitterUrl": "https://twitter.com/ffdataroma",
+   "id": "1673448826340798465",
+   "name": "Dataroma",
    "isVerified": false,
-   "verifiedType": "Business",
    "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
-   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
+   "profilePicture": "https://pbs.twimg.com/profile_images/1902843108536020992/aYxAUHTw_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/1673448826340798465/1789675479",
+   "description": "Using data-driven analysis to help you win $$$ and fantasy football | Join my Substack to get all my written content via email + player rankings and more \u2b07\ufe0f",
    "location": "",
-   "followers": 440943,
-   "following": 13,
+   "followers": 22093,
+   "following": 429,
    "protected": false,
    "status": "",
-   "canDm": false,
+   "canDm": true,
    "canMediaTag": true,
-   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
+   "createdAt": "Mon Jun 26 21:51:16 +0000 2023",
    "entities": {
     "description": {},
     "url": {
      "urls": [
       {
-       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
-       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
+       "display_url": "beacons.ai/ffdataroma",
+       "expanded_url": "https://beacons.ai/ffdataroma",
        "indices": [
         0,
         23
        ],
-       "url": "https://t.co/3wHuxASkII"
+       "url": "https://t.co/4QmVXjPECs"
       }
      ]
     }
    },
    "fastFollowersCount": 0,
-   "favouritesCount": 10,
+   "favouritesCount": 6793,
    "hasCustomTimelines": false,
    "isTranslator": false,
-   "mediaCount": 6873,
-   "statusesCount": 38908,
+   "mediaCount": 854,
+   "statusesCount": 10951,
    "affiliatesHighlightedLabel": {
     "label": {
      "badge": {
-      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
+      "url": "https://pbs.twimg.com/profile_images/2008631587919872001/CY-7MMLV_bigger.jpg"
      },
-     "description": "Underdog",
+     "description": "Sleeper",
      "url": {
-      "url": "https://twitter.com/Underdog",
+      "url": "https://twitter.com/SleeperHQ",
       "urlType": "DeepLink"
      },
      "userLabelDisplayType": "Badge",
@@ -749,19 +268,116 @@
    },
    "possiblySensitive": false,
    "pinnedTweetIds": [
-    "2134646250121154810"
+    "2134072469099315397"
    ],
    "professional": {
     "category": [],
-    "professional_type": "Business",
-    "rest_id": "2093064754826977383"
+    "professional_type": "Creator",
+    "rest_id": "1689775700130095228"
    }
   },
   "extendedEntities": {},
   "card": {},
   "place": {},
-  "entities": {},
-  "isRetweet": false,
+  "entities": {
+   "user_mentions": [
+    {
+     "id_str": "1673448826340798465",
+     "indices": [
+      3,
+      14
+     ],
+     "name": "Dataroma",
+     "screen_name": "ffdataroma"
+    }
+   ]
+  },
+  "isRetweet": true,
+  "retweet": {
+   "type": "tweet",
+   "id": "2134072469099315397",
+   "text": "Week 15: Players that are set up to SMASH       \n\n\u2b07\ufe0f\ud83e\uddf5",
+   "source": "",
+   "retweetCount": 2,
+   "replyCount": 4,
+   "likeCount": 46,
+   "quoteCount": 0,
+   "viewCount": 27337,
+   "createdAt": "Fri Dec 18 23:45:00 +0000 2026",
+   "lang": "en",
+   "bookmarkCount": 44,
+   "isPinned": true,
+   "author": {
+    "type": "user",
+    "userName": "ffdataroma",
+    "url": "https://x.com/ffdataroma",
+    "twitterUrl": "https://twitter.com/ffdataroma",
+    "id": "1673448826340798465",
+    "name": "Dataroma",
+    "isVerified": false,
+    "isBlueVerified": true,
+    "profilePicture": "https://pbs.twimg.com/profile_images/1902843108536020992/aYxAUHTw_normal.jpg",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/1673448826340798465/1789675479",
+    "description": "Using data-driven analysis to help you win $$$ and fantasy football | Join my Substack to get all my written content via email + player rankings and more \u2b07\ufe0f",
+    "location": "",
+    "followers": 22093,
+    "following": 429,
+    "protected": false,
+    "status": "",
+    "canDm": true,
+    "canMediaTag": true,
+    "createdAt": "Mon Jun 26 21:51:16 +0000 2023",
+    "entities": {
+     "description": {},
+     "url": {
+      "urls": [
+       {
+        "display_url": "beacons.ai/ffdataroma",
+        "expanded_url": "https://beacons.ai/ffdataroma",
+        "indices": [
+         0,
+         23
+        ],
+        "url": "https://t.co/4QmVXjPECs"
+       }
+      ]
+     }
+    },
+    "fastFollowersCount": 0,
+    "favouritesCount": 6793,
+    "hasCustomTimelines": false,
+    "isTranslator": false,
+    "mediaCount": 854,
+    "statusesCount": 10951,
+    "affiliatesHighlightedLabel": {
+     "label": {
+      "badge": {
+       "url": "https://pbs.twimg.com/profile_images/2008631587919872001/CY-7MMLV_bigger.jpg"
+      },
+      "description": "Sleeper",
+      "url": {
+       "url": "https://twitter.com/SleeperHQ",
+       "urlType": "DeepLink"
+      },
+      "userLabelDisplayType": "Badge",
+      "userLabelType": "BusinessLabel"
+     }
+    },
+    "possiblySensitive": false,
+    "pinnedTweetIds": [
+     "2134072469099315397"
+    ],
+    "professional": {
+     "category": [],
+     "professional_type": "Creator",
+     "rest_id": "1689775700130095228"
+    }
+   },
+   "extendedEntities": {},
+   "card": {},
+   "place": {},
+   "entities": {}
+  },
   "isQuote": false,
   "media": [],
   "videos": [],
@@ -769,75 +385,74 @@
  },
  {
   "type": "tweet",
-  "id": "2134636367196127365",
-  "url": "https://x.com/UnderdogNFL/status/2134636367196127365",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2134636367196127365",
-  "text": "Schefter: No telling if or when Bucky Irving (ankle, personal) will return this season. https://t.co/h4MtnTN3uP",
-  "fullText": "Schefter: No telling if or when Bucky Irving (ankle, personal) will return this season. https://t.co/h4MtnTN3uP",
+  "id": "2133357303768216026",
+  "url": "https://x.com/ffdataroma/status/2133357303768216026",
+  "twitterUrl": "https://twitter.com/ffdataroma/status/2133357303768216026",
+  "text": "Explosive rush rate (10+ yard runs) vs. missed tackles forced per attempt through Week 14, per @FantasyPtsData\n\nWhich RBs are both making defenders miss and breaking off chunk runs consistently? https://t.co/0cAgpSe6Bb",
+  "fullText": "Explosive rush rate (10+ yard runs) vs. missed tackles forced per attempt through Week 14, per @FantasyPtsData\n\nWhich RBs are both making defenders miss and breaking off chunk runs consistently? https://t.co/0cAgpSe6Bb",
   "source": "",
-  "retweetCount": 26,
-  "replyCount": 21,
-  "likeCount": 562,
-  "quoteCount": 5,
-  "viewCount": 108196,
-  "createdAt": "Sun Dec 20 13:05:44 +0000 2026",
+  "retweetCount": 0,
+  "replyCount": 1,
+  "likeCount": 29,
+  "quoteCount": 1,
+  "viewCount": 7206,
+  "createdAt": "Thu Dec 17 00:23:11 +0000 2026",
   "lang": "en",
-  "bookmarkCount": 9,
+  "bookmarkCount": 11,
   "isReply": false,
-  "conversationId": "2134636367196127365",
+  "conversationId": "2133357303768216026",
   "possiblySensitive": false,
   "isPinned": false,
   "author": {
    "type": "user",
-   "userName": "UnderdogNFL",
-   "url": "https://x.com/UnderdogNFL",
-   "twitterUrl": "https://twitter.com/UnderdogNFL",
-   "id": "1449054490062110725",
-   "name": "Underdog NFL",
+   "userName": "ffdataroma",
+   "url": "https://x.com/ffdataroma",
+   "twitterUrl": "https://twitter.com/ffdataroma",
+   "id": "1673448826340798465",
+   "name": "Dataroma",
    "isVerified": false,
-   "verifiedType": "Business",
    "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
-   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
+   "profilePicture": "https://pbs.twimg.com/profile_images/1902843108536020992/aYxAUHTw_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/1673448826340798465/1789675479",
+   "description": "Using data-driven analysis to help you win $$$ and fantasy football | Join my Substack to get all my written content via email + player rankings and more \u2b07\ufe0f",
    "location": "",
-   "followers": 440943,
-   "following": 13,
+   "followers": 22093,
+   "following": 429,
    "protected": false,
    "status": "",
-   "canDm": false,
+   "canDm": true,
    "canMediaTag": true,
-   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
+   "createdAt": "Mon Jun 26 21:51:16 +0000 2023",
    "entities": {
     "description": {},
     "url": {
      "urls": [
       {
-       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
-       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
+       "display_url": "beacons.ai/ffdataroma",
+       "expanded_url": "https://beacons.ai/ffdataroma",
        "indices": [
         0,
         23
        ],
-       "url": "https://t.co/3wHuxASkII"
+       "url": "https://t.co/4QmVXjPECs"
       }
      ]
     }
    },
    "fastFollowersCount": 0,
-   "favouritesCount": 10,
+   "favouritesCount": 6793,
    "hasCustomTimelines": false,
    "isTranslator": false,
-   "mediaCount": 6873,
-   "statusesCount": 38908,
+   "mediaCount": 854,
+   "statusesCount": 10951,
    "affiliatesHighlightedLabel": {
     "label": {
      "badge": {
-      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
+      "url": "https://pbs.twimg.com/profile_images/2008631587919872001/CY-7MMLV_bigger.jpg"
      },
-     "description": "Underdog",
+     "description": "Sleeper",
      "url": {
-      "url": "https://twitter.com/Underdog",
+      "url": "https://twitter.com/SleeperHQ",
       "urlType": "DeepLink"
      },
      "userLabelDisplayType": "Badge",
@@ -846,22 +461,19 @@
    },
    "possiblySensitive": false,
    "pinnedTweetIds": [
-    "2134646250121154810"
+    "2134072469099315397"
    ],
    "professional": {
     "category": [],
-    "professional_type": "Business",
-    "rest_id": "2093064754826977383"
+    "professional_type": "Creator",
+    "rest_id": "1689775700130095228"
    }
   },
   "extendedEntities": {
    "media": [
     {
-     "allow_download_status": {
-      "allow_download": true
-     },
-     "display_url": "pic.x.com/h4MtnTN3uP",
-     "expanded_url": "https://x.com/UnderdogNFL/status/2134636367196127365/photo/1",
+     "display_url": "pic.x.com/0cAgpSe6Bb",
+     "expanded_url": "https://x.com/ffdataroma/status/2133357303768216026/photo/1",
      "ext_media_availability": {
       "status": "Available"
      },
@@ -879,69 +491,69 @@
        "faces": []
       }
      },
-     "id_str": "2134635983001763841",
+     "id_str": "2132901130124296192",
      "indices": [
-      88,
-      111
+      195,
+      218
      ],
-     "media_key": "3_2134635983001763841",
+     "media_key": "3_2132901130124296192",
      "media_results": {
       "result": {
-       "media_key": "3_2134635983001763841"
+       "media_key": "3_2132901130124296192"
       }
      },
-     "media_url_https": "https://pbs.twimg.com/media/HZ_AHeOWQAESzsj.jpg",
+     "media_url_https": "https://pbs.twimg.com/media/HZmWRvoWgAAKOEm.jpg",
      "original_info": {
       "focus_rects": [
        {
-        "h": 605,
-        "w": 1080,
+        "h": 1086,
+        "w": 1940,
         "x": 0,
-        "y": 745
+        "y": 22
        },
        {
-        "h": 1080,
-        "w": 1080,
+        "h": 1108,
+        "w": 1108,
         "x": 0,
-        "y": 270
-       },
-       {
-        "h": 1231,
-        "w": 1080,
-        "x": 0,
-        "y": 119
-       },
-       {
-        "h": 1350,
-        "w": 675,
-        "x": 236,
         "y": 0
        },
        {
-        "h": 1350,
-        "w": 1080,
+        "h": 1108,
+        "w": 972,
+        "x": 0,
+        "y": 0
+       },
+       {
+        "h": 1108,
+        "w": 554,
+        "x": 62,
+        "y": 0
+       },
+       {
+        "h": 1108,
+        "w": 1940,
         "x": 0,
         "y": 0
        }
       ],
-      "height": 1350,
-      "width": 1080
+      "height": 1108,
+      "width": 1940
      },
      "sizes": {
       "large": {
-       "h": 1350,
+       "h": 1108,
        "resize": "fit",
-       "w": 1080
+       "w": 1940
       },
       "medium": {
-       "h": 1200,
+       "h": 685,
        "resize": "fit",
-       "w": 960
+       "w": 1200
       },
       "small": {
-       "h": 680,
+       "h": 388,
        "resize": "fit",
-       "w": 544
+       "w": 680
       },
       "thumb": {
        "h": 150,
@@ -950,7 +562,528 @@
       }
      },
      "type": "photo",
-     "url": "https://t.co/h4MtnTN3uP"
+     "url": "https://t.co/0cAgpSe6Bb"
+    }
+   ]
+  },
+  "card": {},
+  "place": {},
+  "entities": {
+   "media": [
+    {
+     "display_url": "pic.x.com/0cAgpSe6Bb",
+     "expanded_url": "https://x.com/ffdataroma/status/2133357303768216026/photo/1",
+     "ext_media_availability": {
+      "status": "Available"
+     },
+     "features": {
+      "large": {
+       "faces": []
+      },
+      "medium": {
+       "faces": []
+      },
+      "orig": {
+       "faces": []
+      },
+      "small": {
+       "faces": []
+      }
+     },
+     "id_str": "2132901130124296192",
+     "indices": [
+      195,
+      218
+     ],
+     "media_key": "3_2132901130124296192",
+     "media_results": {
+      "result": {
+       "media_key": "3_2132901130124296192"
+      }
+     },
+     "media_url_https": "https://pbs.twimg.com/media/HZmWRvoWgAAKOEm.jpg",
+     "original_info": {
+      "focus_rects": [
+       {
+        "h": 1086,
+        "w": 1940,
+        "x": 0,
+        "y": 22
+       },
+       {
+        "h": 1108,
+        "w": 1108,
+        "x": 0,
+        "y": 0
+       },
+       {
+        "h": 1108,
+        "w": 972,
+        "x": 0,
+        "y": 0
+       },
+       {
+        "h": 1108,
+        "w": 554,
+        "x": 62,
+        "y": 0
+       },
+       {
+        "h": 1108,
+        "w": 1940,
+        "x": 0,
+        "y": 0
+       }
+      ],
+      "height": 1108,
+      "width": 1940
+     },
+     "sizes": {
+      "large": {
+       "h": 1108,
+       "resize": "fit",
+       "w": 1940
+      },
+      "medium": {
+       "h": 685,
+       "resize": "fit",
+       "w": 1200
+      },
+      "small": {
+       "h": 388,
+       "resize": "fit",
+       "w": 680
+      },
+      "thumb": {
+       "h": 150,
+       "resize": "crop",
+       "w": 150
+      }
+     },
+     "type": "photo",
+     "url": "https://t.co/0cAgpSe6Bb"
+    }
+   ],
+   "user_mentions": [
+    {
+     "id_str": "1512168033011306496",
+     "indices": [
+      95,
+      110
+     ],
+     "name": "Fantasy Points Data",
+     "screen_name": "FantasyPtsData"
+    }
+   ]
+  },
+  "isRetweet": false,
+  "isQuote": false,
+  "media": [
+   "https://pbs.twimg.com/media/HZmWRvoWgAAKOEm.jpg"
+  ],
+  "videos": [],
+  "isConversationControlled": false
+ },
+ {
+  "type": "tweet",
+  "id": "2133357260684279945",
+  "url": "https://x.com/ffdataroma/status/2133357260684279945",
+  "twitterUrl": "https://twitter.com/ffdataroma/status/2133357260684279945",
+  "text": "Rush yards over expected per attempt leaders through 14 weeks (min. 100 att), per @FantasyPtsData:\n\n1. Blake Corum (+1.61)\n2. Jahmyr Gibbs (+1.13)\n3. Chuba Hubbard (+0.93)\n4. Kenneth Walker III (+0.86)\n5. James Cook (+0.79)\n6. Bijan Robinson (+0.59)\n7. Bucky Irving (+0.55)\n8. Kyle Monangai (+0.53)\n9. Christian McCaffrey (+0.52)\n10. Jaylen Warren (+0.47)",
+  "fullText": "Rush yards over expected per attempt leaders through 14 weeks (min. 100 att), per @FantasyPtsData:\n\n1. Blake Corum (+1.61)\n2. Jahmyr Gibbs (+1.13)\n3. Chuba Hubbard (+0.93)\n4. Kenneth Walker III (+0.86)\n5. James Cook (+0.79)\n6. Bijan Robinson (+0.59)\n7. Bucky Irving (+0.55)\n8.",
+  "source": "",
+  "retweetCount": 0,
+  "replyCount": 0,
+  "likeCount": 20,
+  "quoteCount": 1,
+  "viewCount": 15861,
+  "createdAt": "Thu Dec 17 00:23:01 +0000 2026",
+  "lang": "en",
+  "bookmarkCount": 4,
+  "isReply": false,
+  "conversationId": "2133357260684279945",
+  "isPinned": false,
+  "author": {
+   "type": "user",
+   "userName": "ffdataroma",
+   "url": "https://x.com/ffdataroma",
+   "twitterUrl": "https://twitter.com/ffdataroma",
+   "id": "1673448826340798465",
+   "name": "Dataroma",
+   "isVerified": false,
+   "isBlueVerified": true,
+   "profilePicture": "https://pbs.twimg.com/profile_images/1902843108536020992/aYxAUHTw_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/1673448826340798465/1789675479",
+   "description": "Using data-driven analysis to help you win $$$ and fantasy football | Join my Substack to get all my written content via email + player rankings and more \u2b07\ufe0f",
+   "location": "",
+   "followers": 22093,
+   "following": 429,
+   "protected": false,
+   "status": "",
+   "canDm": true,
+   "canMediaTag": true,
+   "createdAt": "Mon Jun 26 21:51:16 +0000 2023",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "beacons.ai/ffdataroma",
+       "expanded_url": "https://beacons.ai/ffdataroma",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/4QmVXjPECs"
+      }
+     ]
+    }
+   },
+   "fastFollowersCount": 0,
+   "favouritesCount": 6793,
+   "hasCustomTimelines": false,
+   "isTranslator": false,
+   "mediaCount": 854,
+   "statusesCount": 10951,
+   "affiliatesHighlightedLabel": {
+    "label": {
+     "badge": {
+      "url": "https://pbs.twimg.com/profile_images/2008631587919872001/CY-7MMLV_bigger.jpg"
+     },
+     "description": "Sleeper",
+     "url": {
+      "url": "https://twitter.com/SleeperHQ",
+      "urlType": "DeepLink"
+     },
+     "userLabelDisplayType": "Badge",
+     "userLabelType": "BusinessLabel"
+    }
+   },
+   "possiblySensitive": false,
+   "pinnedTweetIds": [
+    "2134072469099315397"
+   ],
+   "professional": {
+    "category": [],
+    "professional_type": "Creator",
+    "rest_id": "1689775700130095228"
+   }
+  },
+  "extendedEntities": {},
+  "card": {},
+  "place": {},
+  "entities": {
+   "hashtags": [],
+   "symbols": [],
+   "urls": [],
+   "user_mentions": [
+    {
+     "id_str": "1512168033011306496",
+     "indices": [
+      82,
+      97
+     ],
+     "name": "Fantasy Points Data",
+     "screen_name": "FantasyPtsData"
+    }
+   ]
+  },
+  "isRetweet": false,
+  "isQuote": false,
+  "media": [],
+  "videos": [],
+  "isConversationControlled": false
+ },
+ {
+  "type": "tweet",
+  "id": "2133357213179666862",
+  "url": "https://x.com/ffdataroma/status/2133357213179666862",
+  "twitterUrl": "https://twitter.com/ffdataroma/status/2133357213179666862",
+  "text": "Top RBs in 15+ yard run rate through 14 weeks, per @FantasyPtsData:\n\n1. Jahmyr Gibbs (8.1%)\n2. Braelon Allen (8.1%)\n3. Chuba Hubbard (6.7%)\n4. Blake Corum (6.7%)\n5. Bijan Robinson (6.4%)\n6. Saquon Barkley (6.1%)\n7. Kaelon Black (6.0%)\n8. James Cook (5.9%)",
+  "fullText": "Top RBs in 15+ yard run rate through 14 weeks, per @FantasyPtsData:\n\n1. Jahmyr Gibbs (8.1%)\n2. Braelon Allen (8.1%)\n3. Chuba Hubbard (6.7%)\n4. Blake Corum (6.7%)\n5. Bijan Robinson (6.4%)\n6. Saquon Barkley (6.1%)\n7. Kaelon Black (6.0%)\n8. James Cook (5.9%)",
+  "source": "",
+  "retweetCount": 1,
+  "replyCount": 1,
+  "likeCount": 36,
+  "quoteCount": 0,
+  "viewCount": 5580,
+  "createdAt": "Thu Dec 17 00:22:50 +0000 2026",
+  "lang": "en",
+  "bookmarkCount": 3,
+  "isReply": false,
+  "conversationId": "2133357213179666862",
+  "isPinned": false,
+  "author": {
+   "type": "user",
+   "userName": "ffdataroma",
+   "url": "https://x.com/ffdataroma",
+   "twitterUrl": "https://twitter.com/ffdataroma",
+   "id": "1673448826340798465",
+   "name": "Dataroma",
+   "isVerified": false,
+   "isBlueVerified": true,
+   "profilePicture": "https://pbs.twimg.com/profile_images/1902843108536020992/aYxAUHTw_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/1673448826340798465/1789675479",
+   "description": "Using data-driven analysis to help you win $$$ and fantasy football | Join my Substack to get all my written content via email + player rankings and more \u2b07\ufe0f",
+   "location": "",
+   "followers": 22093,
+   "following": 429,
+   "protected": false,
+   "status": "",
+   "canDm": true,
+   "canMediaTag": true,
+   "createdAt": "Mon Jun 26 21:51:16 +0000 2023",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "beacons.ai/ffdataroma",
+       "expanded_url": "https://beacons.ai/ffdataroma",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/4QmVXjPECs"
+      }
+     ]
+    }
+   },
+   "fastFollowersCount": 0,
+   "favouritesCount": 6793,
+   "hasCustomTimelines": false,
+   "isTranslator": false,
+   "mediaCount": 854,
+   "statusesCount": 10951,
+   "affiliatesHighlightedLabel": {
+    "label": {
+     "badge": {
+      "url": "https://pbs.twimg.com/profile_images/2008631587919872001/CY-7MMLV_bigger.jpg"
+     },
+     "description": "Sleeper",
+     "url": {
+      "url": "https://twitter.com/SleeperHQ",
+      "urlType": "DeepLink"
+     },
+     "userLabelDisplayType": "Badge",
+     "userLabelType": "BusinessLabel"
+    }
+   },
+   "possiblySensitive": false,
+   "pinnedTweetIds": [
+    "2134072469099315397"
+   ],
+   "professional": {
+    "category": [],
+    "professional_type": "Creator",
+    "rest_id": "1689775700130095228"
+   }
+  },
+  "extendedEntities": {},
+  "card": {},
+  "place": {},
+  "entities": {
+   "user_mentions": [
+    {
+     "id_str": "1512168033011306496",
+     "indices": [
+      51,
+      66
+     ],
+     "name": "Fantasy Points Data",
+     "screen_name": "FantasyPtsData"
+    }
+   ]
+  },
+  "isRetweet": false,
+  "isQuote": false,
+  "media": [],
+  "videos": [],
+  "isConversationControlled": false
+ },
+ {
+  "type": "tweet",
+  "id": "2133318882077090019",
+  "url": "https://x.com/ffdataroma/status/2133318882077090019",
+  "twitterUrl": "https://twitter.com/ffdataroma/status/2133318882077090019",
+  "text": "Targets per route run vs. separation score for WRs and TEs through Week 14, per @FantasyPtsData\n\nWhich pass-catchers are not only getting open, but also earning targets when they do? https://t.co/LXeuQHDGb1",
+  "fullText": "Targets per route run vs. separation score for WRs and TEs through Week 14, per @FantasyPtsData\n\nWhich pass-catchers are not only getting open, but also earning targets when they do? https://t.co/LXeuQHDGb1",
+  "source": "",
+  "retweetCount": 4,
+  "replyCount": 0,
+  "likeCount": 32,
+  "quoteCount": 0,
+  "viewCount": 9064,
+  "createdAt": "Wed Dec 16 21:50:31 +0000 2026",
+  "lang": "en",
+  "bookmarkCount": 14,
+  "isReply": false,
+  "conversationId": "2133318882077090019",
+  "possiblySensitive": false,
+  "isPinned": false,
+  "author": {
+   "type": "user",
+   "userName": "ffdataroma",
+   "url": "https://x.com/ffdataroma",
+   "twitterUrl": "https://twitter.com/ffdataroma",
+   "id": "1673448826340798465",
+   "name": "Dataroma",
+   "isVerified": false,
+   "isBlueVerified": true,
+   "profilePicture": "https://pbs.twimg.com/profile_images/1902843108536020992/aYxAUHTw_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/1673448826340798465/1789675479",
+   "description": "Using data-driven analysis to help you win $$$ and fantasy football | Join my Substack to get all my written content via email + player rankings and more \u2b07\ufe0f",
+   "location": "",
+   "followers": 22093,
+   "following": 429,
+   "protected": false,
+   "status": "",
+   "canDm": true,
+   "canMediaTag": true,
+   "createdAt": "Mon Jun 26 21:51:16 +0000 2023",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "beacons.ai/ffdataroma",
+       "expanded_url": "https://beacons.ai/ffdataroma",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/4QmVXjPECs"
+      }
+     ]
+    }
+   },
+   "fastFollowersCount": 0,
+   "favouritesCount": 6793,
+   "hasCustomTimelines": false,
+   "isTranslator": false,
+   "mediaCount": 854,
+   "statusesCount": 10951,
+   "affiliatesHighlightedLabel": {
+    "label": {
+     "badge": {
+      "url": "https://pbs.twimg.com/profile_images/2008631587919872001/CY-7MMLV_bigger.jpg"
+     },
+     "description": "Sleeper",
+     "url": {
+      "url": "https://twitter.com/SleeperHQ",
+      "urlType": "DeepLink"
+     },
+     "userLabelDisplayType": "Badge",
+     "userLabelType": "BusinessLabel"
+    }
+   },
+   "possiblySensitive": false,
+   "pinnedTweetIds": [
+    "2134072469099315397"
+   ],
+   "professional": {
+    "category": [],
+    "professional_type": "Creator",
+    "rest_id": "1689775700130095228"
+   }
+  },
+  "extendedEntities": {
+   "media": [
+    {
+     "allow_download_status": {
+      "allow_download": true
+     },
+     "display_url": "pic.x.com/LXeuQHDGb1",
+     "expanded_url": "https://x.com/ffdataroma/status/2133318882077090019/photo/1",
+     "ext_media_availability": {
+      "status": "Available"
+     },
+     "features": {
+      "large": {
+       "faces": []
+      },
+      "medium": {
+       "faces": []
+      },
+      "orig": {
+       "faces": []
+      },
+      "small": {
+       "faces": []
+      }
+     },
+     "id_str": "2133318878788755456",
+     "indices": [
+      183,
+      206
+     ],
+     "media_key": "3_2133318878788755456",
+     "media_results": {
+      "result": {
+       "media_key": "3_2133318878788755456"
+      }
+     },
+     "media_url_https": "https://pbs.twimg.com/media/HZsSN6rWoAAjKKX.jpg",
+     "original_info": {
+      "focus_rects": [
+       {
+        "h": 671,
+        "w": 1199,
+        "x": 0,
+        "y": 0
+       },
+       {
+        "h": 685,
+        "w": 685,
+        "x": 0,
+        "y": 0
+       },
+       {
+        "h": 685,
+        "w": 601,
+        "x": 0,
+        "y": 0
+       },
+       {
+        "h": 685,
+        "w": 343,
+        "x": 98,
+        "y": 0
+       },
+       {
+        "h": 685,
+        "w": 1199,
+        "x": 0,
+        "y": 0
+       }
+      ],
+      "height": 685,
+      "width": 1199
+     },
+     "sizes": {
+      "large": {
+       "h": 685,
+       "resize": "fit",
+       "w": 1199
+      },
+      "medium": {
+       "h": 685,
+       "resize": "fit",
+       "w": 1199
+      },
+      "small": {
+       "h": 388,
+       "resize": "fit",
+       "w": 680
+      },
+      "thumb": {
+       "h": 150,
+       "resize": "crop",
+       "w": 150
+      }
+     },
+     "type": "photo",
+     "url": "https://t.co/LXeuQHDGb1"
     }
    ]
   },
@@ -962,8 +1095,8 @@
      "allow_download_status": {
       "allow_download": true
      },
-     "display_url": "pic.x.com/h4MtnTN3uP",
-     "expanded_url": "https://x.com/UnderdogNFL/status/2134636367196127365/photo/1",
+     "display_url": "pic.x.com/LXeuQHDGb1",
+     "expanded_url": "https://x.com/ffdataroma/status/2133318882077090019/photo/1",
      "ext_media_availability": {
       "status": "Available"
      },
@@ -981,69 +1114,69 @@
        "faces": []
       }
      },
-     "id_str": "2134635983001763841",
+     "id_str": "2133318878788755456",
      "indices": [
-      88,
-      111
+      183,
+      206
      ],
-     "media_key": "3_2134635983001763841",
+     "media_key": "3_2133318878788755456",
      "media_results": {
       "result": {
-       "media_key": "3_2134635983001763841"
+       "media_key": "3_2133318878788755456"
       }
      },
-     "media_url_https": "https://pbs.twimg.com/media/HZ_AHeOWQAESzsj.jpg",
+     "media_url_https": "https://pbs.twimg.com/media/HZsSN6rWoAAjKKX.jpg",
      "original_info": {
       "focus_rects": [
        {
-        "h": 605,
-        "w": 1080,
+        "h": 671,
+        "w": 1199,
         "x": 0,
-        "y": 745
-       },
-       {
-        "h": 1080,
-        "w": 1080,
-        "x": 0,
-        "y": 270
-       },
-       {
-        "h": 1231,
-        "w": 1080,
-        "x": 0,
-        "y": 119
-       },
-       {
-        "h": 1350,
-        "w": 675,
-        "x": 236,
         "y": 0
        },
        {
-        "h": 1350,
-        "w": 1080,
+        "h": 685,
+        "w": 685,
+        "x": 0,
+        "y": 0
+       },
+       {
+        "h": 685,
+        "w": 601,
+        "x": 0,
+        "y": 0
+       },
+       {
+        "h": 685,
+        "w": 343,
+        "x": 98,
+        "y": 0
+       },
+       {
+        "h": 685,
+        "w": 1199,
         "x": 0,
         "y": 0
        }
       ],
-      "height": 1350,
-      "width": 1080
+      "height": 685,
+      "width": 1199
      },
      "sizes": {
       "large": {
-       "h": 1350,
+       "h": 685,
        "resize": "fit",
-       "w": 1080
+       "w": 1199
       },
       "medium": {
-       "h": 1200,
+       "h": 685,
        "resize": "fit",
-       "w": 960
+       "w": 1199
       },
       "small": {
-       "h": 680,
+       "h": 388,
        "resize": "fit",
-       "w": 544
+       "w": 680
       },
       "thumb": {
        "h": 150,
@@ -1052,88 +1185,98 @@
       }
      },
      "type": "photo",
-     "url": "https://t.co/h4MtnTN3uP"
+     "url": "https://t.co/LXeuQHDGb1"
+    }
+   ],
+   "user_mentions": [
+    {
+     "id_str": "1512168033011306496",
+     "indices": [
+      80,
+      95
+     ],
+     "name": "Fantasy Points Data",
+     "screen_name": "FantasyPtsData"
     }
    ]
   },
   "isRetweet": false,
   "isQuote": false,
   "media": [
-   "https://pbs.twimg.com/media/HZ_AHeOWQAESzsj.jpg"
+   "https://pbs.twimg.com/media/HZsSN6rWoAAjKKX.jpg"
   ],
   "videos": [],
   "isConversationControlled": false
  },
  {
   "type": "tweet",
-  "id": "2134621582773649490",
-  "url": "https://x.com/UnderdogNFL/status/2134621582773649490",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2134621582773649490",
-  "text": "Fowler: Samaje Perine (hip) is \u201ctrending positively\u201d toward playing in Week 15.",
-  "fullText": "Fowler: Samaje Perine (hip) is \u201ctrending positively\u201d toward playing in Week 15.",
+  "id": "2134365421901848848",
+  "url": "https://x.com/ffdataroma/status/2134365421901848848",
+  "twitterUrl": "https://twitter.com/ffdataroma/status/2134365421901848848",
+  "text": "Week 15: Players that you should FADE\n\n\u2b07\ufe0f\ud83e\uddf5",
+  "fullText": "Week 15: Players that you should FADE\n\n\u2b07\ufe0f\ud83e\uddf5",
   "source": "",
-  "retweetCount": 6,
-  "replyCount": 16,
-  "likeCount": 169,
-  "quoteCount": 3,
-  "viewCount": 96834,
-  "createdAt": "Sun Dec 20 12:06:59 +0000 2026",
+  "retweetCount": 1,
+  "replyCount": 2,
+  "likeCount": 30,
+  "quoteCount": 0,
+  "viewCount": 19741,
+  "createdAt": "Sat Dec 19 19:09:05 +0000 2026",
   "lang": "en",
-  "bookmarkCount": 3,
+  "bookmarkCount": 8,
   "isReply": false,
-  "conversationId": "2134621582773649490",
+  "conversationId": "2134365421901848848",
   "isPinned": false,
   "author": {
    "type": "user",
-   "userName": "UnderdogNFL",
-   "url": "https://x.com/UnderdogNFL",
-   "twitterUrl": "https://twitter.com/UnderdogNFL",
-   "id": "1449054490062110725",
-   "name": "Underdog NFL",
+   "userName": "ffdataroma",
+   "url": "https://x.com/ffdataroma",
+   "twitterUrl": "https://twitter.com/ffdataroma",
+   "id": "1673448826340798465",
+   "name": "Dataroma",
    "isVerified": false,
-   "verifiedType": "Business",
    "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
-   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
+   "profilePicture": "https://pbs.twimg.com/profile_images/1902843108536020992/aYxAUHTw_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/1673448826340798465/1789675479",
+   "description": "Using data-driven analysis to help you win $$$ and fantasy football | Join my Substack to get all my written content via email + player rankings and more \u2b07\ufe0f",
    "location": "",
-   "followers": 440943,
-   "following": 13,
+   "followers": 22093,
+   "following": 429,
    "protected": false,
    "status": "",
-   "canDm": false,
+   "canDm": true,
    "canMediaTag": true,
-   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
+   "createdAt": "Mon Jun 26 21:51:16 +0000 2023",
    "entities": {
     "description": {},
     "url": {
      "urls": [
       {
-       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
-       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
+       "display_url": "beacons.ai/ffdataroma",
+       "expanded_url": "https://beacons.ai/ffdataroma",
        "indices": [
         0,
         23
        ],
-       "url": "https://t.co/3wHuxASkII"
+       "url": "https://t.co/4QmVXjPECs"
       }
      ]
     }
    },
    "fastFollowersCount": 0,
-   "favouritesCount": 10,
+   "favouritesCount": 6793,
    "hasCustomTimelines": false,
    "isTranslator": false,
-   "mediaCount": 6873,
-   "statusesCount": 38908,
+   "mediaCount": 854,
+   "statusesCount": 10951,
    "affiliatesHighlightedLabel": {
     "label": {
      "badge": {
-      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
+      "url": "https://pbs.twimg.com/profile_images/2008631587919872001/CY-7MMLV_bigger.jpg"
      },
-     "description": "Underdog",
+     "description": "Sleeper",
      "url": {
-      "url": "https://twitter.com/Underdog",
+      "url": "https://twitter.com/SleeperHQ",
       "urlType": "DeepLink"
      },
      "userLabelDisplayType": "Badge",
@@ -1142,12 +1285,342 @@
    },
    "possiblySensitive": false,
    "pinnedTweetIds": [
-    "2134646250121154810"
+    "2134072469099315397"
    ],
    "professional": {
     "category": [],
-    "professional_type": "Business",
-    "rest_id": "2093064754826977383"
+    "professional_type": "Creator",
+    "rest_id": "1689775700130095228"
+   }
+  },
+  "extendedEntities": {},
+  "card": {},
+  "place": {},
+  "entities": {},
+  "isRetweet": false,
+  "isQuote": false,
+  "media": [],
+  "videos": [],
+  "isConversationControlled": false
+ },
+ {
+  "type": "tweet",
+  "id": "2134365425412489276",
+  "url": "https://x.com/ffdataroma/status/2134365425412489276",
+  "twitterUrl": "https://twitter.com/ffdataroma/status/2134365425412489276",
+  "text": "George Pickens\n\nPickens has been having a bit more of an up-and-down year, particularly compared to 2025, as CeeDee has commanded clear WR1 volume once again. His YPG total is down nearly 12 yards in 2026 (84.1\u219272.5), and he gets a rather tough matchup here against the Rams.\n\nThe Rams have been relatively tough overall (13th in EPA/DB since Week 5), but they\u2019ve been particularly tough on the perimeter, allowing the 4th fewest YPG to receivers lined up out wide. Pickens runs over 90% of his routes from out wide, per @FantasyPtsData. \n\nOn a similar note, they\u2019ve limited production deep downfield and on non-MOF throws, where Pickens generally does a lot of his damage. The Rams are top 5 in deep YPG allowed on the year, and allow the 4th fewest YPG excluding the middle of the field. Pickens is top 15 in deep targets per route run, and sees a very low 10% of his targets over the MOF.\n\nCoverage-wise, it\u2019s a similar disadvantage for Pickens. The Rams run heavy rates of 2-high safeties (league-leading 68% rate since Wk5), and Cover 4 in particular (4th highest rate). Pickens struggles notably against 2-high safety looks (0.25\u21920.20 TPRR, 2.13\u21921.74 YPRR), and specifically so when those looks are Cover 4 (0.15 TPRR, 1.51 YPRR).\n\nWe\u2019ve seen a few times this year how the Dallas passing game can be slowed down against better defenses, most recently against the Seahawks. Given the potential struggles and the tough matchup for Pickens specifically, he feels like a strong fade.\n\nThe Play: Under 65.5 rec yards, DFS fade at top 6 WR price",
+  "fullText": "George Pickens\n\nPickens has been having a bit more of an up-and-down year, particularly compared to 2025, as CeeDee has commanded clear WR1 volume once again. His YPG total is down nearly 12 yards in 2026 (84.1\u219272.5), and he gets a rather tough matchup here against the Rams.",
+  "source": "",
+  "retweetCount": 0,
+  "replyCount": 2,
+  "likeCount": 8,
+  "quoteCount": 0,
+  "viewCount": 5266,
+  "createdAt": "Sat Dec 19 19:09:06 +0000 2026",
+  "lang": "en",
+  "bookmarkCount": 2,
+  "isReply": true,
+  "inReplyToId": "2134365423634092485",
+  "conversationId": "2134365421901848848",
+  "inReplyToUserId": "1673448826340798465",
+  "inReplyToUsername": "ffdataroma",
+  "isPinned": false,
+  "author": {
+   "type": "user",
+   "userName": "ffdataroma",
+   "url": "https://x.com/ffdataroma",
+   "twitterUrl": "https://twitter.com/ffdataroma",
+   "id": "1673448826340798465",
+   "name": "Dataroma",
+   "isVerified": false,
+   "isBlueVerified": true,
+   "profilePicture": "https://pbs.twimg.com/profile_images/1902843108536020992/aYxAUHTw_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/1673448826340798465/1789675479",
+   "description": "Using data-driven analysis to help you win $$$ and fantasy football | Join my Substack to get all my written content via email + player rankings and more \u2b07\ufe0f",
+   "location": "",
+   "followers": 22093,
+   "following": 429,
+   "protected": false,
+   "status": "",
+   "canDm": true,
+   "canMediaTag": true,
+   "createdAt": "Mon Jun 26 21:51:16 +0000 2023",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "beacons.ai/ffdataroma",
+       "expanded_url": "https://beacons.ai/ffdataroma",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/4QmVXjPECs"
+      }
+     ]
+    }
+   },
+   "fastFollowersCount": 0,
+   "favouritesCount": 6793,
+   "hasCustomTimelines": false,
+   "isTranslator": false,
+   "mediaCount": 854,
+   "statusesCount": 10951,
+   "affiliatesHighlightedLabel": {
+    "label": {
+     "badge": {
+      "url": "https://pbs.twimg.com/profile_images/2008631587919872001/CY-7MMLV_bigger.jpg"
+     },
+     "description": "Sleeper",
+     "url": {
+      "url": "https://twitter.com/SleeperHQ",
+      "urlType": "DeepLink"
+     },
+     "userLabelDisplayType": "Badge",
+     "userLabelType": "BusinessLabel"
+    }
+   },
+   "possiblySensitive": false,
+   "pinnedTweetIds": [
+    "2134072469099315397"
+   ],
+   "professional": {
+    "category": [],
+    "professional_type": "Creator",
+    "rest_id": "1689775700130095228"
+   }
+  },
+  "extendedEntities": {},
+  "card": {},
+  "place": {},
+  "entities": {
+   "hashtags": [],
+   "symbols": [],
+   "urls": [],
+   "user_mentions": [
+    {
+     "id_str": "1512168033011306496",
+     "indices": [
+      521,
+      536
+     ],
+     "name": "Fantasy Points Data",
+     "screen_name": "FantasyPtsData"
+    }
+   ]
+  },
+  "isRetweet": false,
+  "isQuote": false,
+  "media": [],
+  "videos": [],
+  "isConversationControlled": false
+ },
+ {
+  "type": "tweet",
+  "id": "2134365426817642813",
+  "url": "https://x.com/ffdataroma/status/2134365426817642813",
+  "twitterUrl": "https://twitter.com/ffdataroma/status/2134365426817642813",
+  "text": "If you want to read through the rest of the \"fades\" for Week 15 (guys who I expect to underperform expectations), click here:\nhttps://t.co/Djj2QqZ7xp\n\nIf you want these articles consistently sent to your email, subscribe to my Substack here: https://t.co/uynfPbFQIj",
+  "fullText": "If you want to read through the rest of the \"fades\" for Week 15 (guys who I expect to underperform expectations), click here:\nhttps://t.co/Djj2QqZ7xp\n\nIf you want these articles consistently sent to your email, subscribe to my Substack here: https://t.co/uynfPbFQIj",
+  "source": "",
+  "retweetCount": 0,
+  "replyCount": 0,
+  "likeCount": 0,
+  "quoteCount": 0,
+  "viewCount": 3741,
+  "createdAt": "Sat Dec 19 19:09:07 +0000 2026",
+  "lang": "en",
+  "bookmarkCount": 0,
+  "isReply": true,
+  "inReplyToId": "2134365425412489276",
+  "conversationId": "2134365421901848848",
+  "inReplyToUserId": "1673448826340798465",
+  "inReplyToUsername": "ffdataroma",
+  "possiblySensitive": false,
+  "isPinned": false,
+  "author": {
+   "type": "user",
+   "userName": "ffdataroma",
+   "url": "https://x.com/ffdataroma",
+   "twitterUrl": "https://twitter.com/ffdataroma",
+   "id": "1673448826340798465",
+   "name": "Dataroma",
+   "isVerified": false,
+   "isBlueVerified": true,
+   "profilePicture": "https://pbs.twimg.com/profile_images/1902843108536020992/aYxAUHTw_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/1673448826340798465/1789675479",
+   "description": "Using data-driven analysis to help you win $$$ and fantasy football | Join my Substack to get all my written content via email + player rankings and more \u2b07\ufe0f",
+   "location": "",
+   "followers": 22093,
+   "following": 429,
+   "protected": false,
+   "status": "",
+   "canDm": true,
+   "canMediaTag": true,
+   "createdAt": "Mon Jun 26 21:51:16 +0000 2023",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "beacons.ai/ffdataroma",
+       "expanded_url": "https://beacons.ai/ffdataroma",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/4QmVXjPECs"
+      }
+     ]
+    }
+   },
+   "fastFollowersCount": 0,
+   "favouritesCount": 6793,
+   "hasCustomTimelines": false,
+   "isTranslator": false,
+   "mediaCount": 854,
+   "statusesCount": 10951,
+   "affiliatesHighlightedLabel": {
+    "label": {
+     "badge": {
+      "url": "https://pbs.twimg.com/profile_images/2008631587919872001/CY-7MMLV_bigger.jpg"
+     },
+     "description": "Sleeper",
+     "url": {
+      "url": "https://twitter.com/SleeperHQ",
+      "urlType": "DeepLink"
+     },
+     "userLabelDisplayType": "Badge",
+     "userLabelType": "BusinessLabel"
+    }
+   },
+   "possiblySensitive": false,
+   "pinnedTweetIds": [
+    "2134072469099315397"
+   ],
+   "professional": {
+    "category": [],
+    "professional_type": "Creator",
+    "rest_id": "1689775700130095228"
+   }
+  },
+  "extendedEntities": {},
+  "card": {
+   "rest_id": "https://t.co/Djj2QqZ7xp"
+  },
+  "place": {},
+  "entities": {
+   "urls": [
+    {
+     "display_url": "ffdataroma.substack.com/p/week-15-play\u2026",
+     "expanded_url": "https://ffdataroma.substack.com/p/week-15-players-you-should-fade-c8f",
+     "indices": [
+      126,
+      149
+     ],
+     "url": "https://t.co/Djj2QqZ7xp"
+    },
+    {
+     "display_url": "ffdataroma.substack.com/subscribe",
+     "expanded_url": "https://ffdataroma.substack.com/subscribe",
+     "indices": [
+      242,
+      265
+     ],
+     "url": "https://t.co/uynfPbFQIj"
+    }
+   ]
+  },
+  "isRetweet": false,
+  "isQuote": false,
+  "media": [],
+  "videos": [],
+  "isConversationControlled": false
+ },
+ {
+  "type": "tweet",
+  "id": "2134072469099315397",
+  "url": "https://x.com/ffdataroma/status/2134072469099315397",
+  "twitterUrl": "https://twitter.com/ffdataroma/status/2134072469099315397",
+  "text": "Week 15: Players that are set up to SMASH       \n\n\u2b07\ufe0f\ud83e\uddf5",
+  "fullText": "Week 15: Players that are set up to SMASH       \n\n\u2b07\ufe0f\ud83e\uddf5",
+  "source": "",
+  "retweetCount": 2,
+  "replyCount": 4,
+  "likeCount": 46,
+  "quoteCount": 0,
+  "viewCount": 27337,
+  "createdAt": "Fri Dec 18 23:45:00 +0000 2026",
+  "lang": "en",
+  "bookmarkCount": 44,
+  "isReply": false,
+  "conversationId": "2134072469099315397",
+  "isPinned": true,
+  "author": {
+   "type": "user",
+   "userName": "ffdataroma",
+   "url": "https://x.com/ffdataroma",
+   "twitterUrl": "https://twitter.com/ffdataroma",
+   "id": "1673448826340798465",
+   "name": "Dataroma",
+   "isVerified": false,
+   "isBlueVerified": true,
+   "profilePicture": "https://pbs.twimg.com/profile_images/1902843108536020992/aYxAUHTw_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/1673448826340798465/1789675479",
+   "description": "Using data-driven analysis to help you win $$$ and fantasy football | Join my Substack to get all my written content via email + player rankings and more \u2b07\ufe0f",
+   "location": "",
+   "followers": 22093,
+   "following": 429,
+   "protected": false,
+   "status": "",
+   "canDm": true,
+   "canMediaTag": true,
+   "createdAt": "Mon Jun 26 21:51:16 +0000 2023",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "beacons.ai/ffdataroma",
+       "expanded_url": "https://beacons.ai/ffdataroma",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/4QmVXjPECs"
+      }
+     ]
+    }
+   },
+   "fastFollowersCount": 0,
+   "favouritesCount": 6793,
+   "hasCustomTimelines": false,
+   "isTranslator": false,
+   "mediaCount": 854,
+   "statusesCount": 10951,
+   "affiliatesHighlightedLabel": {
+    "label": {
+     "badge": {
+      "url": "https://pbs.twimg.com/profile_images/2008631587919872001/CY-7MMLV_bigger.jpg"
+     },
+     "description": "Sleeper",
+     "url": {
+      "url": "https://twitter.com/SleeperHQ",
+      "urlType": "DeepLink"
+     },
+     "userLabelDisplayType": "Badge",
+     "userLabelType": "BusinessLabel"
+    }
+   },
+   "possiblySensitive": false,
+   "pinnedTweetIds": [
+    "2134072469099315397"
+   ],
+   "professional": {
+    "category": [],
+    "professional_type": "Creator",
+    "rest_id": "1689775700130095228"
    }
   },
   "extendedEntities": {},

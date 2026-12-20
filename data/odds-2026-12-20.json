@@ -4,86 +4,86 @@
   {
    "game": "MIA @ GB",
    "date": "2026-12-20T18:00Z",
-   "spread": "GB -13.5",
-   "over_under": 45.5,
-   "provider": "Draft Kings"
+   "spread": null,
+   "over_under": null,
+   "provider": null
   },
   {
    "game": "IND @ TEN",
    "date": "2026-12-20T18:00Z",
-   "spread": "TEN -1.5",
-   "over_under": 46.5,
-   "provider": "Draft Kings"
+   "spread": null,
+   "over_under": null,
+   "provider": null
   },
   {
    "game": "CLE @ NYG",
    "date": "2026-12-20T18:00Z",
-   "spread": "NYG -2.5",
-   "over_under": 40.5,
-   "provider": "Draft Kings"
+   "spread": null,
+   "over_under": null,
+   "provider": null
   },
   {
    "game": "BAL @ PIT",
    "date": "2026-12-20T18:00Z",
-   "spread": "PIT -2.5",
-   "over_under": 39.5,
-   "provider": "Draft Kings"
+   "spread": null,
+   "over_under": null,
+   "provider": null
   },
   {
    "game": "NO @ TB",
    "date": "2026-12-20T18:00Z",
-   "spread": "TB -6.5",
-   "over_under": 43.5,
-   "provider": "Draft Kings"
+   "spread": null,
+   "over_under": null,
+   "provider": null
   },
   {
    "game": "ATL @ WSH",
    "date": "2026-12-20T18:00Z",
-   "spread": "WSH -5.5",
-   "over_under": 43.5,
-   "provider": "Draft Kings"
+   "spread": null,
+   "over_under": null,
+   "provider": null
   },
   {
    "game": "CIN @ CAR",
    "date": "2026-12-20T18:00Z",
-   "spread": "CIN -3.5",
-   "over_under": 56.5,
-   "provider": "Draft Kings"
+   "spread": null,
+   "over_under": null,
+   "provider": null
   },
   {
    "game": "JAX @ HOU",
    "date": "2026-12-20T18:00Z",
-   "spread": "HOU -3.5",
-   "over_under": 40.5,
-   "provider": "Draft Kings"
+   "spread": null,
+   "over_under": null,
+   "provider": null
   },
   {
    "game": "NYJ @ ARI",
    "date": "2026-12-20T21:05Z",
    "spread": "NYJ -4.5",
-   "over_under": 42.5,
-   "provider": "Draft Kings"
+   "over_under": 43.5,
+   "provider": "DraftKings"
   },
   {
    "game": "DEN @ LV",
    "date": "2026-12-20T21:25Z",
    "spread": "DEN -6.5",
    "over_under": 44.5,
-   "provider": "Draft Kings"
+   "provider": "DraftKings"
   },
   {
    "game": "DAL @ LAR",
    "date": "2026-12-20T21:25Z",
    "spread": "LAR -3.5",
    "over_under": 51.5,
-   "provider": "Draft Kings"
+   "provider": "DraftKings"
   },
   {
    "game": "DET @ MIN",
    "date": "2026-12-21T01:20Z",
    "spread": "MIN -3.5",
    "over_under": 45.5,
-   "provider": "Draft Kings"
+   "provider": "DraftKings"
   },
   {
    "game": "SF @ LAC",
@@ -111,7 +111,7 @@
    "date": "2026-12-22T01:15Z",
    "spread": "KC -10.5",
    "over_under": 36.5,
-   "provider": "Draft Kings"
+   "provider": "DraftKings"
   }
  ]
 }
