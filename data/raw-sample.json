@@ -1,23 +1,23 @@
 [
  {
   "type": "tweet",
-  "id": "2133353550881202244",
-  "url": "https://x.com/UnderdogNFL/status/2133353550881202244",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2133353550881202244",
-  "text": "Bucky Irving most recent IG story https://t.co/HCuvRLoHZL",
-  "fullText": "Bucky Irving most recent IG story https://t.co/HCuvRLoHZL",
+  "id": "2134688796885356845",
+  "url": "https://x.com/UnderdogNFL/status/2134688796885356845",
+  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2134688796885356845",
+  "text": "Darren Waller (knee) inactive for Week 15.",
+  "fullText": "Darren Waller (knee) inactive for Week 15.",
   "source": "",
-  "retweetCount": 58,
-  "replyCount": 131,
-  "likeCount": 2032,
-  "quoteCount": 28,
-  "viewCount": 285587,
-  "createdAt": "Thu Dec 17 00:08:16 +0000 2026",
+  "retweetCount": 2,
+  "replyCount": 5,
+  "likeCount": 71,
+  "quoteCount": 1,
+  "viewCount": 44979,
+  "createdAt": "Sun Dec 20 16:34:04 +0000 2026",
   "lang": "en",
-  "bookmarkCount": 100,
+  "bookmarkCount": 1,
   "isReply": false,
-  "conversationId": "2133353550881202244",
-  "possiblySensitive": false,
+  "conversationId": "2134688796885356845",
+  "isPinned": false,
   "author": {
    "type": "user",
    "userName": "UnderdogNFL",
@@ -32,7 +32,7 @@
    "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
    "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
    "location": "",
-   "followers": 440322,
+   "followers": 440943,
    "following": 13,
    "protected": false,
    "status": "",
@@ -59,8 +59,8 @@
    "favouritesCount": 10,
    "hasCustomTimelines": false,
    "isTranslator": false,
-   "mediaCount": 6839,
-   "statusesCount": 38757,
+   "mediaCount": 6873,
+   "statusesCount": 38908,
    "affiliatesHighlightedLabel": {
     "label": {
      "badge": {
@@ -76,6 +76,778 @@
     }
    },
    "possiblySensitive": false,
+   "pinnedTweetIds": [
+    "2134646250121154810"
+   ],
+   "professional": {
+    "category": [],
+    "professional_type": "Business",
+    "rest_id": "2093064754826977383"
+   }
+  },
+  "extendedEntities": {},
+  "card": {},
+  "place": {},
+  "entities": {},
+  "isRetweet": false,
+  "isQuote": false,
+  "media": [],
+  "videos": [],
+  "isConversationControlled": false
+ },
+ {
+  "type": "tweet",
+  "id": "2134688474426950140",
+  "url": "https://x.com/UnderdogNFL/status/2134688474426950140",
+  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2134688474426950140",
+  "text": "Samaje Perine (hip) active for Week 15.",
+  "fullText": "Samaje Perine (hip) active for Week 15.",
+  "source": "",
+  "retweetCount": 4,
+  "replyCount": 14,
+  "likeCount": 85,
+  "quoteCount": 0,
+  "viewCount": 48799,
+  "createdAt": "Sun Dec 20 16:32:47 +0000 2026",
+  "lang": "en",
+  "bookmarkCount": 1,
+  "isReply": false,
+  "conversationId": "2134688474426950140",
+  "isPinned": false,
+  "author": {
+   "type": "user",
+   "userName": "UnderdogNFL",
+   "url": "https://x.com/UnderdogNFL",
+   "twitterUrl": "https://twitter.com/UnderdogNFL",
+   "id": "1449054490062110725",
+   "name": "Underdog NFL",
+   "isVerified": false,
+   "verifiedType": "Business",
+   "isBlueVerified": true,
+   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
+   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
+   "location": "",
+   "followers": 440943,
+   "following": 13,
+   "protected": false,
+   "status": "",
+   "canDm": false,
+   "canMediaTag": true,
+   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
+       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/3wHuxASkII"
+      }
+     ]
+    }
+   },
+   "fastFollowersCount": 0,
+   "favouritesCount": 10,
+   "hasCustomTimelines": false,
+   "isTranslator": false,
+   "mediaCount": 6873,
+   "statusesCount": 38908,
+   "affiliatesHighlightedLabel": {
+    "label": {
+     "badge": {
+      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
+     },
+     "description": "Underdog",
+     "url": {
+      "url": "https://twitter.com/Underdog",
+      "urlType": "DeepLink"
+     },
+     "userLabelDisplayType": "Badge",
+     "userLabelType": "BusinessLabel"
+    }
+   },
+   "possiblySensitive": false,
+   "pinnedTweetIds": [
+    "2134646250121154810"
+   ],
+   "professional": {
+    "category": [],
+    "professional_type": "Business",
+    "rest_id": "2093064754826977383"
+   }
+  },
+  "extendedEntities": {},
+  "card": {},
+  "place": {},
+  "entities": {},
+  "isRetweet": false,
+  "isQuote": false,
+  "media": [],
+  "videos": [],
+  "isConversationControlled": false
+ },
+ {
+  "type": "tweet",
+  "id": "2134688392701177960",
+  "url": "https://x.com/UnderdogNFL/status/2134688392701177960",
+  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2134688392701177960",
+  "text": "Ollie Gordon (ankle) inactive for Week 15.",
+  "fullText": "Ollie Gordon (ankle) inactive for Week 15.",
+  "source": "",
+  "retweetCount": 3,
+  "replyCount": 0,
+  "likeCount": 47,
+  "quoteCount": 0,
+  "viewCount": 42925,
+  "createdAt": "Sun Dec 20 16:32:28 +0000 2026",
+  "lang": "en",
+  "bookmarkCount": 1,
+  "isReply": false,
+  "conversationId": "2134688392701177960",
+  "isPinned": false,
+  "author": {
+   "type": "user",
+   "userName": "UnderdogNFL",
+   "url": "https://x.com/UnderdogNFL",
+   "twitterUrl": "https://twitter.com/UnderdogNFL",
+   "id": "1449054490062110725",
+   "name": "Underdog NFL",
+   "isVerified": false,
+   "verifiedType": "Business",
+   "isBlueVerified": true,
+   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
+   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
+   "location": "",
+   "followers": 440943,
+   "following": 13,
+   "protected": false,
+   "status": "",
+   "canDm": false,
+   "canMediaTag": true,
+   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
+       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/3wHuxASkII"
+      }
+     ]
+    }
+   },
+   "fastFollowersCount": 0,
+   "favouritesCount": 10,
+   "hasCustomTimelines": false,
+   "isTranslator": false,
+   "mediaCount": 6873,
+   "statusesCount": 38908,
+   "affiliatesHighlightedLabel": {
+    "label": {
+     "badge": {
+      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
+     },
+     "description": "Underdog",
+     "url": {
+      "url": "https://twitter.com/Underdog",
+      "urlType": "DeepLink"
+     },
+     "userLabelDisplayType": "Badge",
+     "userLabelType": "BusinessLabel"
+    }
+   },
+   "possiblySensitive": false,
+   "pinnedTweetIds": [
+    "2134646250121154810"
+   ],
+   "professional": {
+    "category": [],
+    "professional_type": "Business",
+    "rest_id": "2093064754826977383"
+   }
+  },
+  "extendedEntities": {},
+  "card": {},
+  "place": {},
+  "entities": {},
+  "isRetweet": false,
+  "isQuote": false,
+  "media": [],
+  "videos": [],
+  "isConversationControlled": false
+ },
+ {
+  "type": "tweet",
+  "id": "2134688378985865325",
+  "url": "https://x.com/UnderdogNFL/status/2134688378985865325",
+  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2134688378985865325",
+  "text": "Malik Willis (groin) active for Week 15.",
+  "fullText": "Malik Willis (groin) active for Week 15.",
+  "source": "",
+  "retweetCount": 2,
+  "replyCount": 0,
+  "likeCount": 76,
+  "quoteCount": 2,
+  "viewCount": 46031,
+  "createdAt": "Sun Dec 20 16:32:24 +0000 2026",
+  "lang": "en",
+  "bookmarkCount": 2,
+  "isReply": false,
+  "conversationId": "2134688378985865325",
+  "isPinned": false,
+  "author": {
+   "type": "user",
+   "userName": "UnderdogNFL",
+   "url": "https://x.com/UnderdogNFL",
+   "twitterUrl": "https://twitter.com/UnderdogNFL",
+   "id": "1449054490062110725",
+   "name": "Underdog NFL",
+   "isVerified": false,
+   "verifiedType": "Business",
+   "isBlueVerified": true,
+   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
+   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
+   "location": "",
+   "followers": 440943,
+   "following": 13,
+   "protected": false,
+   "status": "",
+   "canDm": false,
+   "canMediaTag": true,
+   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
+       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/3wHuxASkII"
+      }
+     ]
+    }
+   },
+   "fastFollowersCount": 0,
+   "favouritesCount": 10,
+   "hasCustomTimelines": false,
+   "isTranslator": false,
+   "mediaCount": 6873,
+   "statusesCount": 38908,
+   "affiliatesHighlightedLabel": {
+    "label": {
+     "badge": {
+      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
+     },
+     "description": "Underdog",
+     "url": {
+      "url": "https://twitter.com/Underdog",
+      "urlType": "DeepLink"
+     },
+     "userLabelDisplayType": "Badge",
+     "userLabelType": "BusinessLabel"
+    }
+   },
+   "possiblySensitive": false,
+   "pinnedTweetIds": [
+    "2134646250121154810"
+   ],
+   "professional": {
+    "category": [],
+    "professional_type": "Business",
+    "rest_id": "2093064754826977383"
+   }
+  },
+  "extendedEntities": {},
+  "card": {},
+  "place": {},
+  "entities": {},
+  "isRetweet": false,
+  "isQuote": false,
+  "media": [],
+  "videos": [],
+  "isConversationControlled": false
+ },
+ {
+  "type": "tweet",
+  "id": "2134688345535959064",
+  "url": "https://x.com/UnderdogNFL/status/2134688345535959064",
+  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2134688345535959064",
+  "text": "Antonio Williams (knee) active for Week 15.",
+  "fullText": "Antonio Williams (knee) active for Week 15.",
+  "source": "",
+  "retweetCount": 1,
+  "replyCount": 3,
+  "likeCount": 82,
+  "quoteCount": 1,
+  "viewCount": 42485,
+  "createdAt": "Sun Dec 20 16:32:16 +0000 2026",
+  "lang": "en",
+  "bookmarkCount": 2,
+  "isReply": false,
+  "conversationId": "2134688345535959064",
+  "isPinned": false,
+  "author": {
+   "type": "user",
+   "userName": "UnderdogNFL",
+   "url": "https://x.com/UnderdogNFL",
+   "twitterUrl": "https://twitter.com/UnderdogNFL",
+   "id": "1449054490062110725",
+   "name": "Underdog NFL",
+   "isVerified": false,
+   "verifiedType": "Business",
+   "isBlueVerified": true,
+   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
+   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
+   "location": "",
+   "followers": 440943,
+   "following": 13,
+   "protected": false,
+   "status": "",
+   "canDm": false,
+   "canMediaTag": true,
+   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
+       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/3wHuxASkII"
+      }
+     ]
+    }
+   },
+   "fastFollowersCount": 0,
+   "favouritesCount": 10,
+   "hasCustomTimelines": false,
+   "isTranslator": false,
+   "mediaCount": 6873,
+   "statusesCount": 38908,
+   "affiliatesHighlightedLabel": {
+    "label": {
+     "badge": {
+      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
+     },
+     "description": "Underdog",
+     "url": {
+      "url": "https://twitter.com/Underdog",
+      "urlType": "DeepLink"
+     },
+     "userLabelDisplayType": "Badge",
+     "userLabelType": "BusinessLabel"
+    }
+   },
+   "possiblySensitive": false,
+   "pinnedTweetIds": [
+    "2134646250121154810"
+   ],
+   "professional": {
+    "category": [],
+    "professional_type": "Business",
+    "rest_id": "2093064754826977383"
+   }
+  },
+  "extendedEntities": {},
+  "card": {},
+  "place": {},
+  "entities": {},
+  "isRetweet": false,
+  "isQuote": false,
+  "media": [],
+  "videos": [],
+  "isConversationControlled": false
+ },
+ {
+  "type": "tweet",
+  "id": "2134687851937726885",
+  "url": "https://x.com/UnderdogNFL/status/2134687851937726885",
+  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2134687851937726885",
+  "text": "Denzel Boston (quad) active for Week 15.",
+  "fullText": "Denzel Boston (quad) active for Week 15.",
+  "source": "",
+  "retweetCount": 2,
+  "replyCount": 1,
+  "likeCount": 47,
+  "quoteCount": 1,
+  "viewCount": 45305,
+  "createdAt": "Sun Dec 20 16:30:19 +0000 2026",
+  "lang": "en",
+  "bookmarkCount": 2,
+  "isReply": false,
+  "conversationId": "2134687851937726885",
+  "isPinned": false,
+  "author": {
+   "type": "user",
+   "userName": "UnderdogNFL",
+   "url": "https://x.com/UnderdogNFL",
+   "twitterUrl": "https://twitter.com/UnderdogNFL",
+   "id": "1449054490062110725",
+   "name": "Underdog NFL",
+   "isVerified": false,
+   "verifiedType": "Business",
+   "isBlueVerified": true,
+   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
+   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
+   "location": "",
+   "followers": 440943,
+   "following": 13,
+   "protected": false,
+   "status": "",
+   "canDm": false,
+   "canMediaTag": true,
+   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
+       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/3wHuxASkII"
+      }
+     ]
+    }
+   },
+   "fastFollowersCount": 0,
+   "favouritesCount": 10,
+   "hasCustomTimelines": false,
+   "isTranslator": false,
+   "mediaCount": 6873,
+   "statusesCount": 38908,
+   "affiliatesHighlightedLabel": {
+    "label": {
+     "badge": {
+      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
+     },
+     "description": "Underdog",
+     "url": {
+      "url": "https://twitter.com/Underdog",
+      "urlType": "DeepLink"
+     },
+     "userLabelDisplayType": "Badge",
+     "userLabelType": "BusinessLabel"
+    }
+   },
+   "possiblySensitive": false,
+   "pinnedTweetIds": [
+    "2134646250121154810"
+   ],
+   "professional": {
+    "category": [],
+    "professional_type": "Business",
+    "rest_id": "2093064754826977383"
+   }
+  },
+  "extendedEntities": {},
+  "card": {},
+  "place": {},
+  "entities": {},
+  "isRetweet": false,
+  "isQuote": false,
+  "media": [],
+  "videos": [],
+  "isConversationControlled": false
+ },
+ {
+  "type": "tweet",
+  "id": "2134676654823805338",
+  "url": "https://x.com/UnderdogNFL/status/2134676654823805338",
+  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2134676654823805338",
+  "text": "Rap: Bucky Irving (personal, ankle) \"has a chance\" to return Week 17 or 18.",
+  "fullText": "Rap: Bucky Irving (personal, ankle) \"has a chance\" to return Week 17 or 18.",
+  "source": "",
+  "retweetCount": 40,
+  "replyCount": 46,
+  "likeCount": 1651,
+  "quoteCount": 19,
+  "viewCount": 157932,
+  "createdAt": "Sun Dec 20 15:45:49 +0000 2026",
+  "lang": "en",
+  "bookmarkCount": 39,
+  "isReply": false,
+  "conversationId": "2134676654823805338",
+  "isPinned": false,
+  "author": {
+   "type": "user",
+   "userName": "UnderdogNFL",
+   "url": "https://x.com/UnderdogNFL",
+   "twitterUrl": "https://twitter.com/UnderdogNFL",
+   "id": "1449054490062110725",
+   "name": "Underdog NFL",
+   "isVerified": false,
+   "verifiedType": "Business",
+   "isBlueVerified": true,
+   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
+   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
+   "location": "",
+   "followers": 440943,
+   "following": 13,
+   "protected": false,
+   "status": "",
+   "canDm": false,
+   "canMediaTag": true,
+   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
+       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/3wHuxASkII"
+      }
+     ]
+    }
+   },
+   "fastFollowersCount": 0,
+   "favouritesCount": 10,
+   "hasCustomTimelines": false,
+   "isTranslator": false,
+   "mediaCount": 6873,
+   "statusesCount": 38908,
+   "affiliatesHighlightedLabel": {
+    "label": {
+     "badge": {
+      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
+     },
+     "description": "Underdog",
+     "url": {
+      "url": "https://twitter.com/Underdog",
+      "urlType": "DeepLink"
+     },
+     "userLabelDisplayType": "Badge",
+     "userLabelType": "BusinessLabel"
+    }
+   },
+   "possiblySensitive": false,
+   "pinnedTweetIds": [
+    "2134646250121154810"
+   ],
+   "professional": {
+    "category": [],
+    "professional_type": "Business",
+    "rest_id": "2093064754826977383"
+   }
+  },
+  "extendedEntities": {},
+  "card": {},
+  "place": {},
+  "entities": {},
+  "isRetweet": false,
+  "isQuote": false,
+  "media": [],
+  "videos": [],
+  "isConversationControlled": false
+ },
+ {
+  "type": "tweet",
+  "id": "2134673966803673345",
+  "url": "https://x.com/UnderdogNFL/status/2134673966803673345",
+  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2134673966803673345",
+  "text": "Rap: Browns have been \"beyond impressed\" with Shedeur Sanders as starting QB.",
+  "fullText": "Rap: Browns have been \"beyond impressed\" with Shedeur Sanders as starting QB.",
+  "source": "",
+  "retweetCount": 103,
+  "replyCount": 47,
+  "likeCount": 2285,
+  "quoteCount": 30,
+  "viewCount": 121112,
+  "createdAt": "Sun Dec 20 15:35:08 +0000 2026",
+  "lang": "en",
+  "bookmarkCount": 44,
+  "isReply": false,
+  "conversationId": "2134673966803673345",
+  "isPinned": false,
+  "author": {
+   "type": "user",
+   "userName": "UnderdogNFL",
+   "url": "https://x.com/UnderdogNFL",
+   "twitterUrl": "https://twitter.com/UnderdogNFL",
+   "id": "1449054490062110725",
+   "name": "Underdog NFL",
+   "isVerified": false,
+   "verifiedType": "Business",
+   "isBlueVerified": true,
+   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
+   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
+   "location": "",
+   "followers": 440943,
+   "following": 13,
+   "protected": false,
+   "status": "",
+   "canDm": false,
+   "canMediaTag": true,
+   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
+       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/3wHuxASkII"
+      }
+     ]
+    }
+   },
+   "fastFollowersCount": 0,
+   "favouritesCount": 10,
+   "hasCustomTimelines": false,
+   "isTranslator": false,
+   "mediaCount": 6873,
+   "statusesCount": 38908,
+   "affiliatesHighlightedLabel": {
+    "label": {
+     "badge": {
+      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
+     },
+     "description": "Underdog",
+     "url": {
+      "url": "https://twitter.com/Underdog",
+      "urlType": "DeepLink"
+     },
+     "userLabelDisplayType": "Badge",
+     "userLabelType": "BusinessLabel"
+    }
+   },
+   "possiblySensitive": false,
+   "pinnedTweetIds": [
+    "2134646250121154810"
+   ],
+   "professional": {
+    "category": [],
+    "professional_type": "Business",
+    "rest_id": "2093064754826977383"
+   }
+  },
+  "extendedEntities": {},
+  "card": {},
+  "place": {},
+  "entities": {},
+  "isRetweet": false,
+  "isQuote": false,
+  "media": [],
+  "videos": [],
+  "isConversationControlled": false
+ },
+ {
+  "type": "tweet",
+  "id": "2134636367196127365",
+  "url": "https://x.com/UnderdogNFL/status/2134636367196127365",
+  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2134636367196127365",
+  "text": "Schefter: No telling if or when Bucky Irving (ankle, personal) will return this season. https://t.co/h4MtnTN3uP",
+  "fullText": "Schefter: No telling if or when Bucky Irving (ankle, personal) will return this season. https://t.co/h4MtnTN3uP",
+  "source": "",
+  "retweetCount": 26,
+  "replyCount": 21,
+  "likeCount": 562,
+  "quoteCount": 5,
+  "viewCount": 108196,
+  "createdAt": "Sun Dec 20 13:05:44 +0000 2026",
+  "lang": "en",
+  "bookmarkCount": 9,
+  "isReply": false,
+  "conversationId": "2134636367196127365",
+  "possiblySensitive": false,
+  "isPinned": false,
+  "author": {
+   "type": "user",
+   "userName": "UnderdogNFL",
+   "url": "https://x.com/UnderdogNFL",
+   "twitterUrl": "https://twitter.com/UnderdogNFL",
+   "id": "1449054490062110725",
+   "name": "Underdog NFL",
+   "isVerified": false,
+   "verifiedType": "Business",
+   "isBlueVerified": true,
+   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
+   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
+   "location": "",
+   "followers": 440943,
+   "following": 13,
+   "protected": false,
+   "status": "",
+   "canDm": false,
+   "canMediaTag": true,
+   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
+       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/3wHuxASkII"
+      }
+     ]
+    }
+   },
+   "fastFollowersCount": 0,
+   "favouritesCount": 10,
+   "hasCustomTimelines": false,
+   "isTranslator": false,
+   "mediaCount": 6873,
+   "statusesCount": 38908,
+   "affiliatesHighlightedLabel": {
+    "label": {
+     "badge": {
+      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
+     },
+     "description": "Underdog",
+     "url": {
+      "url": "https://twitter.com/Underdog",
+      "urlType": "DeepLink"
+     },
+     "userLabelDisplayType": "Badge",
+     "userLabelType": "BusinessLabel"
+    }
+   },
+   "possiblySensitive": false,
+   "pinnedTweetIds": [
+    "2134646250121154810"
+   ],
    "professional": {
     "category": [],
     "professional_type": "Business",
@@ -85,8 +857,11 @@
   "extendedEntities": {
    "media": [
     {
-     "display_url": "pic.x.com/HCuvRLoHZL",
-     "expanded_url": "https://x.com/UnderdogNFL/status/2133353550881202244/photo/1",
+     "allow_download_status": {
+      "allow_download": true
+     },
+     "display_url": "pic.x.com/h4MtnTN3uP",
+     "expanded_url": "https://x.com/UnderdogNFL/status/2134636367196127365/photo/1",
      "ext_media_availability": {
       "status": "Available"
      },
@@ -104,69 +879,69 @@
        "faces": []
       }
      },
-     "id_str": "2133353441283985408",
+     "id_str": "2134635983001763841",
      "indices": [
-      34,
-      57
+      88,
+      111
      ],
-     "media_key": "3_2133353441283985408",
+     "media_key": "3_2134635983001763841",
      "media_results": {
       "result": {
-       "media_key": "3_2133353441283985408"
+       "media_key": "3_2134635983001763841"
       }
      },
-     "media_url_https": "https://pbs.twimg.com/media/HZsxpuAW0AAaJK4.jpg",
+     "media_url_https": "https://pbs.twimg.com/media/HZ_AHeOWQAESzsj.jpg",
      "original_info": {
       "focus_rects": [
        {
-        "h": 631,
-        "w": 1126,
+        "h": 605,
+        "w": 1080,
         "x": 0,
-        "y": 350
+        "y": 745
        },
        {
-        "h": 1126,
-        "w": 1126,
+        "h": 1080,
+        "w": 1080,
         "x": 0,
-        "y": 102
+        "y": 270
        },
        {
-        "h": 1284,
-        "w": 1126,
+        "h": 1231,
+        "w": 1080,
         "x": 0,
-        "y": 23
+        "y": 119
        },
        {
-        "h": 2048,
-        "w": 1024,
-        "x": 51,
+        "h": 1350,
+        "w": 675,
+        "x": 236,
         "y": 0
        },
        {
-        "h": 2048,
-        "w": 1126,
+        "h": 1350,
+        "w": 1080,
         "x": 0,
         "y": 0
        }
       ],
-      "height": 2048,
-      "width": 1126
+      "height": 1350,
+      "width": 1080
      },
      "sizes": {
       "large": {
-       "h": 2048,
+       "h": 1350,
        "resize": "fit",
-       "w": 1126
+       "w": 1080
       },
       "medium": {
        "h": 1200,
        "resize": "fit",
-       "w": 660
+       "w": 960
       },
       "small": {
        "h": 680,
        "resize": "fit",
-       "w": 374
+       "w": 544
       },
       "thumb": {
        "h": 150,
@@ -175,7 +950,7 @@
       }
      },
      "type": "photo",
-     "url": "https://t.co/HCuvRLoHZL"
+     "url": "https://t.co/h4MtnTN3uP"
     }
    ]
   },
@@ -184,8 +959,11 @@
   "entities": {
    "media": [
     {
-     "display_url": "pic.x.com/HCuvRLoHZL",
-     "expanded_url": "https://x.com/UnderdogNFL/status/2133353550881202244/photo/1",
+     "allow_download_status": {
+      "allow_download": true
+     },
+     "display_url": "pic.x.com/h4MtnTN3uP",
+     "expanded_url": "https://x.com/UnderdogNFL/status/2134636367196127365/photo/1",
      "ext_media_availability": {
       "status": "Available"
      },
@@ -203,69 +981,69 @@
        "faces": []
       }
      },
-     "id_str": "2133353441283985408",
+     "id_str": "2134635983001763841",
      "indices": [
-      34,
-      57
+      88,
+      111
      ],
-     "media_key": "3_2133353441283985408",
+     "media_key": "3_2134635983001763841",
      "media_results": {
       "result": {
-       "media_key": "3_2133353441283985408"
+       "media_key": "3_2134635983001763841"
       }
      },
-     "media_url_https": "https://pbs.twimg.com/media/HZsxpuAW0AAaJK4.jpg",
+     "media_url_https": "https://pbs.twimg.com/media/HZ_AHeOWQAESzsj.jpg",
      "original_info": {
       "focus_rects": [
        {
-        "h": 631,
-        "w": 1126,
+        "h": 605,
+        "w": 1080,
         "x": 0,
-        "y": 350
+        "y": 745
        },
        {
-        "h": 1126,
-        "w": 1126,
+        "h": 1080,
+        "w": 1080,
         "x": 0,
-        "y": 102
+        "y": 270
        },
        {
-        "h": 1284,
-        "w": 1126,
+        "h": 1231,
+        "w": 1080,
         "x": 0,
-        "y": 23
+        "y": 119
        },
        {
-        "h": 2048,
-        "w": 1024,
-        "x": 51,
+        "h": 1350,
+        "w": 675,
+        "x": 236,
         "y": 0
        },
        {
-        "h": 2048,
-        "w": 1126,
+        "h": 1350,
+        "w": 1080,
         "x": 0,
         "y": 0
        }
       ],
-      "height": 2048,
-      "width": 1126
+      "height": 1350,
+      "width": 1080
      },
      "sizes": {
       "large": {
-       "h": 2048,
+       "h": 1350,
        "resize": "fit",
-       "w": 1126
+       "w": 1080
       },
       "medium": {
        "h": 1200,
        "resize": "fit",
-       "w": 660
+       "w": 960
       },
       "small": {
        "h": 680,
        "resize": "fit",
-       "w": 374
+       "w": 544
       },
       "thumb": {
        "h": 150,
@@ -274,312 +1052,37 @@
       }
      },
      "type": "photo",
-     "url": "https://t.co/HCuvRLoHZL"
+     "url": "https://t.co/h4MtnTN3uP"
     }
    ]
   },
   "isRetweet": false,
   "isQuote": false,
   "media": [
-   "https://pbs.twimg.com/media/HZsxpuAW0AAaJK4.jpg"
+   "https://pbs.twimg.com/media/HZ_AHeOWQAESzsj.jpg"
   ],
   "videos": [],
   "isConversationControlled": false
  },
  {
   "type": "tweet",
-  "id": "2133351341103726944",
-  "url": "https://x.com/UnderdogNFL/status/2133351341103726944",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2133351341103726944",
-  "text": "Trey McBride (concussion evaluation) not listed on injury report for Week 15.",
-  "fullText": "Trey McBride (concussion evaluation) not listed on injury report for Week 15.",
-  "source": "",
-  "retweetCount": 2,
-  "replyCount": 2,
-  "likeCount": 106,
-  "quoteCount": 1,
-  "viewCount": 65689,
-  "createdAt": "Wed Dec 16 23:59:30 +0000 2026",
-  "lang": "en",
-  "bookmarkCount": 2,
-  "isReply": false,
-  "conversationId": "2133351341103726944",
-  "author": {
-   "type": "user",
-   "userName": "UnderdogNFL",
-   "url": "https://x.com/UnderdogNFL",
-   "twitterUrl": "https://twitter.com/UnderdogNFL",
-   "id": "1449054490062110725",
-   "name": "Underdog NFL",
-   "isVerified": false,
-   "verifiedType": "Business",
-   "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
-   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
-   "location": "",
-   "followers": 440322,
-   "following": 13,
-   "protected": false,
-   "status": "",
-   "canDm": false,
-   "canMediaTag": true,
-   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
-   "entities": {
-    "description": {},
-    "url": {
-     "urls": [
-      {
-       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
-       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
-       "indices": [
-        0,
-        23
-       ],
-       "url": "https://t.co/3wHuxASkII"
-      }
-     ]
-    }
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 10,
-   "hasCustomTimelines": false,
-   "isTranslator": false,
-   "mediaCount": 6839,
-   "statusesCount": 38757,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
-     },
-     "description": "Underdog",
-     "url": {
-      "url": "https://twitter.com/Underdog",
-      "urlType": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel"
-    }
-   },
-   "possiblySensitive": false,
-   "professional": {
-    "category": [],
-    "professional_type": "Business",
-    "rest_id": "2093064754826977383"
-   }
-  },
-  "extendedEntities": {},
-  "card": {},
-  "place": {},
-  "entities": {},
-  "isRetweet": false,
-  "isQuote": false,
-  "media": [],
-  "videos": [],
-  "isConversationControlled": false
- },
- {
-  "type": "tweet",
-  "id": "2133351254189592865",
-  "url": "https://x.com/UnderdogNFL/status/2133351254189592865",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2133351254189592865",
-  "text": "Jeremiyah Love (ankle) limited in practice Wednesday.",
-  "fullText": "Jeremiyah Love (ankle) limited in practice Wednesday.",
-  "source": "",
-  "retweetCount": 3,
-  "replyCount": 0,
-  "likeCount": 55,
-  "quoteCount": 2,
-  "viewCount": 58768,
-  "createdAt": "Wed Dec 16 23:59:09 +0000 2026",
-  "lang": "en",
-  "bookmarkCount": 1,
-  "isReply": false,
-  "conversationId": "2133351254189592865",
-  "author": {
-   "type": "user",
-   "userName": "UnderdogNFL",
-   "url": "https://x.com/UnderdogNFL",
-   "twitterUrl": "https://twitter.com/UnderdogNFL",
-   "id": "1449054490062110725",
-   "name": "Underdog NFL",
-   "isVerified": false,
-   "verifiedType": "Business",
-   "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
-   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
-   "location": "",
-   "followers": 440322,
-   "following": 13,
-   "protected": false,
-   "status": "",
-   "canDm": false,
-   "canMediaTag": true,
-   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
-   "entities": {
-    "description": {},
-    "url": {
-     "urls": [
-      {
-       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
-       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
-       "indices": [
-        0,
-        23
-       ],
-       "url": "https://t.co/3wHuxASkII"
-      }
-     ]
-    }
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 10,
-   "hasCustomTimelines": false,
-   "isTranslator": false,
-   "mediaCount": 6839,
-   "statusesCount": 38757,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
-     },
-     "description": "Underdog",
-     "url": {
-      "url": "https://twitter.com/Underdog",
-      "urlType": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel"
-    }
-   },
-   "possiblySensitive": false,
-   "professional": {
-    "category": [],
-    "professional_type": "Business",
-    "rest_id": "2093064754826977383"
-   }
-  },
-  "extendedEntities": {},
-  "card": {},
-  "place": {},
-  "entities": {},
-  "isRetweet": false,
-  "isQuote": false,
-  "media": [],
-  "videos": [],
-  "isConversationControlled": false
- },
- {
-  "type": "tweet",
-  "id": "2133337261282333129",
-  "url": "https://x.com/UnderdogNFL/status/2133337261282333129",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2133337261282333129",
-  "text": "Parker Washington (shoulder) officially limited in practice Wednesday.",
-  "fullText": "Parker Washington (shoulder) officially limited in practice Wednesday.",
+  "id": "2134621582773649490",
+  "url": "https://x.com/UnderdogNFL/status/2134621582773649490",
+  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2134621582773649490",
+  "text": "Fowler: Samaje Perine (hip) is \u201ctrending positively\u201d toward playing in Week 15.",
+  "fullText": "Fowler: Samaje Perine (hip) is \u201ctrending positively\u201d toward playing in Week 15.",
   "source": "",
   "retweetCount": 6,
-  "replyCount": 5,
-  "likeCount": 215,
-  "quoteCount": 1,
-  "viewCount": 84303,
-  "createdAt": "Wed Dec 16 23:03:33 +0000 2026",
-  "lang": "en",
-  "bookmarkCount": 2,
-  "isReply": false,
-  "conversationId": "2133337261282333129",
-  "author": {
-   "type": "user",
-   "userName": "UnderdogNFL",
-   "url": "https://x.com/UnderdogNFL",
-   "twitterUrl": "https://twitter.com/UnderdogNFL",
-   "id": "1449054490062110725",
-   "name": "Underdog NFL",
-   "isVerified": false,
-   "verifiedType": "Business",
-   "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
-   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
-   "location": "",
-   "followers": 440322,
-   "following": 13,
-   "protected": false,
-   "status": "",
-   "canDm": false,
-   "canMediaTag": true,
-   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
-   "entities": {
-    "description": {},
-    "url": {
-     "urls": [
-      {
-       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
-       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
-       "indices": [
-        0,
-        23
-       ],
-       "url": "https://t.co/3wHuxASkII"
-      }
-     ]
-    }
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 10,
-   "hasCustomTimelines": false,
-   "isTranslator": false,
-   "mediaCount": 6839,
-   "statusesCount": 38757,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
-     },
-     "description": "Underdog",
-     "url": {
-      "url": "https://twitter.com/Underdog",
-      "urlType": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel"
-    }
-   },
-   "possiblySensitive": false,
-   "professional": {
-    "category": [],
-    "professional_type": "Business",
-    "rest_id": "2093064754826977383"
-   }
-  },
-  "extendedEntities": {},
-  "card": {},
-  "place": {},
-  "entities": {},
-  "isRetweet": false,
-  "isQuote": false,
-  "media": [],
-  "videos": [],
-  "isConversationControlled": false
- },
- {
-  "type": "tweet",
-  "id": "2133337207058633091",
-  "url": "https://x.com/UnderdogNFL/status/2133337207058633091",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2133337207058633091",
-  "text": "Trevor Lawrence (concussion) officially doesn't practice Wednesday.",
-  "fullText": "Trevor Lawrence (concussion) officially doesn't practice Wednesday.",
-  "source": "",
-  "retweetCount": 3,
-  "replyCount": 9,
-  "likeCount": 193,
-  "quoteCount": 1,
-  "viewCount": 85404,
-  "createdAt": "Wed Dec 16 23:03:20 +0000 2026",
+  "replyCount": 16,
+  "likeCount": 169,
+  "quoteCount": 3,
+  "viewCount": 96834,
+  "createdAt": "Sun Dec 20 12:06:59 +0000 2026",
   "lang": "en",
   "bookmarkCount": 3,
   "isReply": false,
-  "conversationId": "2133337207058633091",
+  "conversationId": "2134621582773649490",
+  "isPinned": false,
   "author": {
    "type": "user",
    "userName": "UnderdogNFL",
@@ -594,7 +1097,7 @@
    "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
    "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
    "location": "",
-   "followers": 440322,
+   "followers": 440943,
    "following": 13,
    "protected": false,
    "status": "",
@@ -621,8 +1124,8 @@
    "favouritesCount": 10,
    "hasCustomTimelines": false,
    "isTranslator": false,
-   "mediaCount": 6839,
-   "statusesCount": 38757,
+   "mediaCount": 6873,
+   "statusesCount": 38908,
    "affiliatesHighlightedLabel": {
     "label": {
      "badge": {
@@ -638,466 +1141,9 @@
     }
    },
    "possiblySensitive": false,
-   "professional": {
-    "category": [],
-    "professional_type": "Business",
-    "rest_id": "2093064754826977383"
-   }
-  },
-  "extendedEntities": {},
-  "card": {},
-  "place": {},
-  "entities": {},
-  "isRetweet": false,
-  "isQuote": false,
-  "media": [],
-  "videos": [],
-  "isConversationControlled": false
- },
- {
-  "type": "tweet",
-  "id": "2133326828710379579",
-  "url": "https://x.com/UnderdogNFL/status/2133326828710379579",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2133326828710379579",
-  "text": "Dallas Goedert (shoulder) limited in practice Wednesday.",
-  "fullText": "Dallas Goedert (shoulder) limited in practice Wednesday.",
-  "source": "",
-  "retweetCount": 2,
-  "replyCount": 1,
-  "likeCount": 64,
-  "quoteCount": 0,
-  "viewCount": 84087,
-  "createdAt": "Wed Dec 16 22:22:05 +0000 2026",
-  "lang": "en",
-  "bookmarkCount": 1,
-  "isReply": false,
-  "conversationId": "2133326828710379579",
-  "author": {
-   "type": "user",
-   "userName": "UnderdogNFL",
-   "url": "https://x.com/UnderdogNFL",
-   "twitterUrl": "https://twitter.com/UnderdogNFL",
-   "id": "1449054490062110725",
-   "name": "Underdog NFL",
-   "isVerified": false,
-   "verifiedType": "Business",
-   "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
-   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
-   "location": "",
-   "followers": 440322,
-   "following": 13,
-   "protected": false,
-   "status": "",
-   "canDm": false,
-   "canMediaTag": true,
-   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
-   "entities": {
-    "description": {},
-    "url": {
-     "urls": [
-      {
-       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
-       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
-       "indices": [
-        0,
-        23
-       ],
-       "url": "https://t.co/3wHuxASkII"
-      }
-     ]
-    }
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 10,
-   "hasCustomTimelines": false,
-   "isTranslator": false,
-   "mediaCount": 6839,
-   "statusesCount": 38757,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
-     },
-     "description": "Underdog",
-     "url": {
-      "url": "https://twitter.com/Underdog",
-      "urlType": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel"
-    }
-   },
-   "possiblySensitive": false,
-   "professional": {
-    "category": [],
-    "professional_type": "Business",
-    "rest_id": "2093064754826977383"
-   }
-  },
-  "extendedEntities": {},
-  "card": {},
-  "place": {},
-  "entities": {},
-  "isRetweet": false,
-  "isQuote": false,
-  "media": [],
-  "videos": [],
-  "isConversationControlled": false
- },
- {
-  "type": "tweet",
-  "id": "2133321906761715801",
-  "url": "https://x.com/UnderdogNFL/status/2133321906761715801",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2133321906761715801",
-  "text": "Rashod Bateman (illness) fully practices Wednesday.",
-  "fullText": "Rashod Bateman (illness) fully practices Wednesday.",
-  "source": "",
-  "retweetCount": 2,
-  "replyCount": 0,
-  "likeCount": 50,
-  "quoteCount": 0,
-  "viewCount": 83666,
-  "createdAt": "Wed Dec 16 22:02:32 +0000 2026",
-  "lang": "en",
-  "bookmarkCount": 0,
-  "isReply": false,
-  "conversationId": "2133321906761715801",
-  "author": {
-   "type": "user",
-   "userName": "UnderdogNFL",
-   "url": "https://x.com/UnderdogNFL",
-   "twitterUrl": "https://twitter.com/UnderdogNFL",
-   "id": "1449054490062110725",
-   "name": "Underdog NFL",
-   "isVerified": false,
-   "verifiedType": "Business",
-   "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
-   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
-   "location": "",
-   "followers": 440322,
-   "following": 13,
-   "protected": false,
-   "status": "",
-   "canDm": false,
-   "canMediaTag": true,
-   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
-   "entities": {
-    "description": {},
-    "url": {
-     "urls": [
-      {
-       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
-       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
-       "indices": [
-        0,
-        23
-       ],
-       "url": "https://t.co/3wHuxASkII"
-      }
-     ]
-    }
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 10,
-   "hasCustomTimelines": false,
-   "isTranslator": false,
-   "mediaCount": 6839,
-   "statusesCount": 38757,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
-     },
-     "description": "Underdog",
-     "url": {
-      "url": "https://twitter.com/Underdog",
-      "urlType": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel"
-    }
-   },
-   "possiblySensitive": false,
-   "professional": {
-    "category": [],
-    "professional_type": "Business",
-    "rest_id": "2093064754826977383"
-   }
-  },
-  "extendedEntities": {},
-  "card": {},
-  "place": {},
-  "entities": {},
-  "isRetweet": false,
-  "isQuote": false,
-  "media": [],
-  "videos": [],
-  "isConversationControlled": false
- },
- {
-  "type": "tweet",
-  "id": "2133319452322099460",
-  "url": "https://x.com/UnderdogNFL/status/2133319452322099460",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2133319452322099460",
-  "text": "Malik Willis (groin), Caleb Douglas (quad) limited in practice Wednesday.",
-  "fullText": "Malik Willis (groin), Caleb Douglas (quad) limited in practice Wednesday.",
-  "source": "",
-  "retweetCount": 3,
-  "replyCount": 0,
-  "likeCount": 79,
-  "quoteCount": 2,
-  "viewCount": 87531,
-  "createdAt": "Wed Dec 16 21:52:47 +0000 2026",
-  "lang": "en",
-  "bookmarkCount": 0,
-  "isReply": false,
-  "conversationId": "2133319452322099460",
-  "author": {
-   "type": "user",
-   "userName": "UnderdogNFL",
-   "url": "https://x.com/UnderdogNFL",
-   "twitterUrl": "https://twitter.com/UnderdogNFL",
-   "id": "1449054490062110725",
-   "name": "Underdog NFL",
-   "isVerified": false,
-   "verifiedType": "Business",
-   "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
-   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
-   "location": "",
-   "followers": 440322,
-   "following": 13,
-   "protected": false,
-   "status": "",
-   "canDm": false,
-   "canMediaTag": true,
-   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
-   "entities": {
-    "description": {},
-    "url": {
-     "urls": [
-      {
-       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
-       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
-       "indices": [
-        0,
-        23
-       ],
-       "url": "https://t.co/3wHuxASkII"
-      }
-     ]
-    }
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 10,
-   "hasCustomTimelines": false,
-   "isTranslator": false,
-   "mediaCount": 6839,
-   "statusesCount": 38757,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
-     },
-     "description": "Underdog",
-     "url": {
-      "url": "https://twitter.com/Underdog",
-      "urlType": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel"
-    }
-   },
-   "possiblySensitive": false,
-   "professional": {
-    "category": [],
-    "professional_type": "Business",
-    "rest_id": "2093064754826977383"
-   }
-  },
-  "extendedEntities": {},
-  "card": {},
-  "place": {},
-  "entities": {},
-  "isRetweet": false,
-  "isQuote": false,
-  "media": [],
-  "videos": [],
-  "isConversationControlled": false
- },
- {
-  "type": "tweet",
-  "id": "2133316210355765479",
-  "url": "https://x.com/UnderdogNFL/status/2133316210355765479",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2133316210355765479",
-  "text": "Bucky Irving (personal, ankle) officially doesn't practice Wednesday.",
-  "fullText": "Bucky Irving (personal, ankle) officially doesn't practice Wednesday.",
-  "source": "",
-  "retweetCount": 21,
-  "replyCount": 57,
-  "likeCount": 1327,
-  "quoteCount": 11,
-  "viewCount": 156528,
-  "createdAt": "Wed Dec 16 21:39:54 +0000 2026",
-  "lang": "en",
-  "bookmarkCount": 13,
-  "isReply": false,
-  "conversationId": "2133316210355765479",
-  "author": {
-   "type": "user",
-   "userName": "UnderdogNFL",
-   "url": "https://x.com/UnderdogNFL",
-   "twitterUrl": "https://twitter.com/UnderdogNFL",
-   "id": "1449054490062110725",
-   "name": "Underdog NFL",
-   "isVerified": false,
-   "verifiedType": "Business",
-   "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
-   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
-   "location": "",
-   "followers": 440322,
-   "following": 13,
-   "protected": false,
-   "status": "",
-   "canDm": false,
-   "canMediaTag": true,
-   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
-   "entities": {
-    "description": {},
-    "url": {
-     "urls": [
-      {
-       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
-       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
-       "indices": [
-        0,
-        23
-       ],
-       "url": "https://t.co/3wHuxASkII"
-      }
-     ]
-    }
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 10,
-   "hasCustomTimelines": false,
-   "isTranslator": false,
-   "mediaCount": 6839,
-   "statusesCount": 38757,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
-     },
-     "description": "Underdog",
-     "url": {
-      "url": "https://twitter.com/Underdog",
-      "urlType": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel"
-    }
-   },
-   "possiblySensitive": false,
-   "professional": {
-    "category": [],
-    "professional_type": "Business",
-    "rest_id": "2093064754826977383"
-   }
-  },
-  "extendedEntities": {},
-  "card": {},
-  "place": {},
-  "entities": {},
-  "isRetweet": false,
-  "isQuote": false,
-  "media": [],
-  "videos": [],
-  "isConversationControlled": false
- },
- {
-  "type": "tweet",
-  "id": "2133316163836739847",
-  "url": "https://x.com/UnderdogNFL/status/2133316163836739847",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2133316163836739847",
-  "text": "Chris Godwin (shoulder) fully practices Wednesday.",
-  "fullText": "Chris Godwin (shoulder) fully practices Wednesday.",
-  "source": "",
-  "retweetCount": 2,
-  "replyCount": 0,
-  "likeCount": 60,
-  "quoteCount": 1,
-  "viewCount": 84979,
-  "createdAt": "Wed Dec 16 21:39:43 +0000 2026",
-  "lang": "en",
-  "bookmarkCount": 1,
-  "isReply": false,
-  "conversationId": "2133316163836739847",
-  "author": {
-   "type": "user",
-   "userName": "UnderdogNFL",
-   "url": "https://x.com/UnderdogNFL",
-   "twitterUrl": "https://twitter.com/UnderdogNFL",
-   "id": "1449054490062110725",
-   "name": "Underdog NFL",
-   "isVerified": false,
-   "verifiedType": "Business",
-   "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
-   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
-   "location": "",
-   "followers": 440322,
-   "following": 13,
-   "protected": false,
-   "status": "",
-   "canDm": false,
-   "canMediaTag": true,
-   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
-   "entities": {
-    "description": {},
-    "url": {
-     "urls": [
-      {
-       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
-       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
-       "indices": [
-        0,
-        23
-       ],
-       "url": "https://t.co/3wHuxASkII"
-      }
-     ]
-    }
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 10,
-   "hasCustomTimelines": false,
-   "isTranslator": false,
-   "mediaCount": 6839,
-   "statusesCount": 38757,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/2124998941968076800/7E8K9CLC_bigger.jpg"
-     },
-     "description": "Underdog",
-     "url": {
-      "url": "https://twitter.com/Underdog",
-      "urlType": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel"
-    }
-   },
-   "possiblySensitive": false,
+   "pinnedTweetIds": [
+    "2134646250121154810"
+   ],
    "professional": {
     "category": [],
     "professional_type": "Business",
