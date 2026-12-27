@@ -1,609 +1,90 @@
 [
  {
   "type": "tweet",
-  "id": "2137212481403752716",
-  "url": "https://x.com/Ihartitz/status/2137212481403752716",
-  "twitterUrl": "https://twitter.com/Ihartitz/status/2137212481403752716",
-  "text": ".@RobLowe Gunnar Helm or Tommy Tremble half-PPR?",
-  "fullText": ".@RobLowe Gunnar Helm or Tommy Tremble half-PPR?",
-  "source": "",
-  "retweetCount": 2,
-  "replyCount": 10,
-  "likeCount": 61,
-  "quoteCount": 1,
-  "viewCount": 8339,
-  "createdAt": "Sun Dec 27 15:42:17 +0000 2026",
-  "lang": "en",
-  "bookmarkCount": 2,
-  "isReply": false,
-  "conversationId": "2137212481403752716",
-  "isPinned": false,
-  "author": {
-   "type": "user",
-   "userName": "Ihartitz",
-   "url": "https://x.com/Ihartitz",
-   "twitterUrl": "https://twitter.com/Ihartitz",
-   "id": "43192090",
-   "name": "Ian Hartitz",
-   "isVerified": false,
-   "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/758008372549525504/dNk28IvA_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/43192090/1720906603",
-   "description": "@RotoWire + @OddsJam | Chop wood, carry water | In Jalen Coker we trust | Konata Mumpfield is my favorite player | Great day to be great!",
-   "location": "Columbus, OH",
-   "followers": 240711,
-   "following": 1592,
-   "protected": false,
-   "status": "",
-   "canDm": true,
-   "canMediaTag": true,
-   "createdAt": "Thu May 28 20:43:55 +0000 2009",
-   "entities": {
-    "description": {},
-    "url": {
-     "urls": [
-      {
-       "display_url": "youtube.com/@ihartitz?si=H\u2026",
-       "expanded_url": "https://youtube.com/@ihartitz?si=HPB7vuwlNn2CAO87",
-       "indices": [
-        0,
-        23
-       ],
-       "url": "https://t.co/sgF9v0Ib0b"
-      }
-     ]
-    }
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 145436,
-   "hasCustomTimelines": true,
-   "isTranslator": false,
-   "mediaCount": 19722,
-   "statusesCount": 87728,
-   "affiliatesHighlightedLabel": {},
-   "possiblySensitive": false,
-   "pinnedTweetIds": [
-    "2124901111584977025"
-   ],
-   "professional": {
-    "category": [],
-    "professional_type": "Creator",
-    "rest_id": "1643289126379089921"
-   }
-  },
-  "extendedEntities": {},
-  "card": {},
-  "place": {},
-  "entities": {
-   "user_mentions": [
-    {
-     "id_str": "121626258",
-     "indices": [
-      1,
-      9
-     ],
-     "name": "Rob Lowe",
-     "screen_name": "RobLowe"
-    }
-   ]
-  },
-  "isRetweet": false,
-  "isQuote": false,
-  "media": [],
-  "videos": [],
-  "isConversationControlled": false
- },
- {
-  "type": "tweet",
-  "id": "2136982548878426524",
-  "url": "https://x.com/Ihartitz/status/2136982548878426524",
-  "twitterUrl": "https://twitter.com/Ihartitz/status/2136982548878426524",
-  "text": "Anthony Richardson with 20+ fantasy points tonight nothing to see here https://t.co/e8agMT72mN",
-  "fullText": "Anthony Richardson with 20+ fantasy points tonight nothing to see here https://t.co/e8agMT72mN",
-  "source": "",
-  "retweetCount": 20,
-  "replyCount": 34,
-  "likeCount": 3686,
-  "quoteCount": 4,
-  "viewCount": 165970,
-  "createdAt": "Sun Dec 27 00:28:37 +0000 2026",
-  "lang": "en",
-  "bookmarkCount": 38,
-  "isReply": false,
-  "conversationId": "2136982548878426524",
-  "possiblySensitive": false,
-  "isPinned": false,
-  "author": {
-   "type": "user",
-   "userName": "Ihartitz",
-   "url": "https://x.com/Ihartitz",
-   "twitterUrl": "https://twitter.com/Ihartitz",
-   "id": "43192090",
-   "name": "Ian Hartitz",
-   "isVerified": false,
-   "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/758008372549525504/dNk28IvA_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/43192090/1720906603",
-   "description": "@RotoWire + @OddsJam | Chop wood, carry water | In Jalen Coker we trust | Konata Mumpfield is my favorite player | Great day to be great!",
-   "location": "Columbus, OH",
-   "followers": 240711,
-   "following": 1592,
-   "protected": false,
-   "status": "",
-   "canDm": true,
-   "canMediaTag": true,
-   "createdAt": "Thu May 28 20:43:55 +0000 2009",
-   "entities": {
-    "description": {},
-    "url": {
-     "urls": [
-      {
-       "display_url": "youtube.com/@ihartitz?si=H\u2026",
-       "expanded_url": "https://youtube.com/@ihartitz?si=HPB7vuwlNn2CAO87",
-       "indices": [
-        0,
-        23
-       ],
-       "url": "https://t.co/sgF9v0Ib0b"
-      }
-     ]
-    }
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 145436,
-   "hasCustomTimelines": true,
-   "isTranslator": false,
-   "mediaCount": 19722,
-   "statusesCount": 87728,
-   "affiliatesHighlightedLabel": {},
-   "possiblySensitive": false,
-   "pinnedTweetIds": [
-    "2124901111584977025"
-   ],
-   "professional": {
-    "category": [],
-    "professional_type": "Creator",
-    "rest_id": "1643289126379089921"
-   }
-  },
-  "extendedEntities": {
-   "media": [
-    {
-     "display_url": "pic.x.com/e8agMT72mN",
-     "expanded_url": "https://x.com/Ihartitz/status/2136982548878426524/photo/1",
-     "ext_media_availability": {
-      "status": "Available"
-     },
-     "features": {
-      "large": {
-       "faces": []
-      },
-      "medium": {
-       "faces": []
-      },
-      "orig": {
-       "faces": []
-      },
-      "small": {
-       "faces": []
-      }
-     },
-     "id_str": "2136982544151142400",
-     "indices": [
-      71,
-      94
-     ],
-     "media_key": "3_2136982544151142400",
-     "media_results": {
-      "result": {
-       "media_key": "3_2136982544151142400"
-      }
-     },
-     "media_url_https": "https://pbs.twimg.com/media/HagWTTtW4AAk7kr.jpg",
-     "original_info": {
-      "focus_rects": [
-       {
-        "h": 320,
-        "w": 571,
-        "x": 0,
-        "y": 111
-       },
-       {
-        "h": 431,
-        "w": 431,
-        "x": 0,
-        "y": 0
-       },
-       {
-        "h": 431,
-        "w": 378,
-        "x": 0,
-        "y": 0
-       },
-       {
-        "h": 431,
-        "w": 216,
-        "x": 20,
-        "y": 0
-       },
-       {
-        "h": 431,
-        "w": 571,
-        "x": 0,
-        "y": 0
-       }
-      ],
-      "height": 431,
-      "width": 571
-     },
-     "sizes": {
-      "large": {
-       "h": 431,
-       "resize": "fit",
-       "w": 571
-      },
-      "medium": {
-       "h": 431,
-       "resize": "fit",
-       "w": 571
-      },
-      "small": {
-       "h": 431,
-       "resize": "fit",
-       "w": 571
-      },
-      "thumb": {
-       "h": 150,
-       "resize": "crop",
-       "w": 150
-      }
-     },
-     "type": "photo",
-     "url": "https://t.co/e8agMT72mN"
-    }
-   ]
-  },
-  "card": {},
-  "place": {},
-  "entities": {
-   "media": [
-    {
-     "display_url": "pic.x.com/e8agMT72mN",
-     "expanded_url": "https://x.com/Ihartitz/status/2136982548878426524/photo/1",
-     "ext_media_availability": {
-      "status": "Available"
-     },
-     "features": {
-      "large": {
-       "faces": []
-      },
-      "medium": {
-       "faces": []
-      },
-      "orig": {
-       "faces": []
-      },
-      "small": {
-       "faces": []
-      }
-     },
-     "id_str": "2136982544151142400",
-     "indices": [
-      71,
-      94
-     ],
-     "media_key": "3_2136982544151142400",
-     "media_results": {
-      "result": {
-       "media_key": "3_2136982544151142400"
-      }
-     },
-     "media_url_https": "https://pbs.twimg.com/media/HagWTTtW4AAk7kr.jpg",
-     "original_info": {
-      "focus_rects": [
-       {
-        "h": 320,
-        "w": 571,
-        "x": 0,
-        "y": 111
-       },
-       {
-        "h": 431,
-        "w": 431,
-        "x": 0,
-        "y": 0
-       },
-       {
-        "h": 431,
-        "w": 378,
-        "x": 0,
-        "y": 0
-       },
-       {
-        "h": 431,
-        "w": 216,
-        "x": 20,
-        "y": 0
-       },
-       {
-        "h": 431,
-        "w": 571,
-        "x": 0,
-        "y": 0
-       }
-      ],
-      "height": 431,
-      "width": 571
-     },
-     "sizes": {
-      "large": {
-       "h": 431,
-       "resize": "fit",
-       "w": 571
-      },
-      "medium": {
-       "h": 431,
-       "resize": "fit",
-       "w": 571
-      },
-      "small": {
-       "h": 431,
-       "resize": "fit",
-       "w": 571
-      },
-      "thumb": {
-       "h": 150,
-       "resize": "crop",
-       "w": 150
-      }
-     },
-     "type": "photo",
-     "url": "https://t.co/e8agMT72mN"
-    }
-   ]
-  },
-  "isRetweet": false,
-  "isQuote": false,
-  "media": [
-   "https://pbs.twimg.com/media/HagWTTtW4AAk7kr.jpg"
-  ],
-  "videos": [],
-  "isConversationControlled": false
- },
- {
-  "type": "tweet",
-  "id": "2136978509536825557",
-  "url": "https://x.com/Ihartitz/status/2136978509536825557",
-  "twitterUrl": "https://twitter.com/Ihartitz/status/2136978509536825557",
-  "text": "Anthony Richardson is a top-five QB in fun per play",
-  "fullText": "Anthony Richardson is a top-five QB in fun per play",
-  "source": "",
-  "retweetCount": 24,
-  "replyCount": 19,
-  "likeCount": 977,
-  "quoteCount": 0,
-  "viewCount": 29442,
-  "createdAt": "Sun Dec 27 00:12:34 +0000 2026",
-  "lang": "en",
-  "bookmarkCount": 5,
-  "isReply": false,
-  "conversationId": "2136978509536825557",
-  "isPinned": false,
-  "author": {
-   "type": "user",
-   "userName": "Ihartitz",
-   "url": "https://x.com/Ihartitz",
-   "twitterUrl": "https://twitter.com/Ihartitz",
-   "id": "43192090",
-   "name": "Ian Hartitz",
-   "isVerified": false,
-   "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/758008372549525504/dNk28IvA_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/43192090/1720906603",
-   "description": "@RotoWire + @OddsJam | Chop wood, carry water | In Jalen Coker we trust | Konata Mumpfield is my favorite player | Great day to be great!",
-   "location": "Columbus, OH",
-   "followers": 240711,
-   "following": 1592,
-   "protected": false,
-   "status": "",
-   "canDm": true,
-   "canMediaTag": true,
-   "createdAt": "Thu May 28 20:43:55 +0000 2009",
-   "entities": {
-    "description": {},
-    "url": {
-     "urls": [
-      {
-       "display_url": "youtube.com/@ihartitz?si=H\u2026",
-       "expanded_url": "https://youtube.com/@ihartitz?si=HPB7vuwlNn2CAO87",
-       "indices": [
-        0,
-        23
-       ],
-       "url": "https://t.co/sgF9v0Ib0b"
-      }
-     ]
-    }
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 145436,
-   "hasCustomTimelines": true,
-   "isTranslator": false,
-   "mediaCount": 19722,
-   "statusesCount": 87728,
-   "affiliatesHighlightedLabel": {},
-   "possiblySensitive": false,
-   "pinnedTweetIds": [
-    "2124901111584977025"
-   ],
-   "professional": {
-    "category": [],
-    "professional_type": "Creator",
-    "rest_id": "1643289126379089921"
-   }
-  },
-  "extendedEntities": {},
-  "card": {},
-  "place": {},
-  "entities": {},
-  "isRetweet": false,
-  "isQuote": false,
-  "media": [],
-  "videos": [],
-  "isConversationControlled": false
- },
- {
-  "type": "tweet",
-  "id": "2136976124592927228",
-  "url": "https://x.com/Ihartitz/status/2136976124592927228",
-  "twitterUrl": "https://twitter.com/Ihartitz/status/2136976124592927228",
-  "text": "Bengals DST should literally have 3 touchdowns tonight",
-  "fullText": "Bengals DST should literally have 3 touchdowns tonight",
-  "source": "",
-  "retweetCount": 6,
-  "replyCount": 8,
-  "likeCount": 276,
-  "quoteCount": 0,
-  "viewCount": 21795,
-  "createdAt": "Sun Dec 27 00:03:05 +0000 2026",
-  "lang": "en",
-  "bookmarkCount": 3,
-  "isReply": false,
-  "conversationId": "2136976124592927228",
-  "isPinned": false,
-  "author": {
-   "type": "user",
-   "userName": "Ihartitz",
-   "url": "https://x.com/Ihartitz",
-   "twitterUrl": "https://twitter.com/Ihartitz",
-   "id": "43192090",
-   "name": "Ian Hartitz",
-   "isVerified": false,
-   "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/758008372549525504/dNk28IvA_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/43192090/1720906603",
-   "description": "@RotoWire + @OddsJam | Chop wood, carry water | In Jalen Coker we trust | Konata Mumpfield is my favorite player | Great day to be great!",
-   "location": "Columbus, OH",
-   "followers": 240711,
-   "following": 1592,
-   "protected": false,
-   "status": "",
-   "canDm": true,
-   "canMediaTag": true,
-   "createdAt": "Thu May 28 20:43:55 +0000 2009",
-   "entities": {
-    "description": {},
-    "url": {
-     "urls": [
-      {
-       "display_url": "youtube.com/@ihartitz?si=H\u2026",
-       "expanded_url": "https://youtube.com/@ihartitz?si=HPB7vuwlNn2CAO87",
-       "indices": [
-        0,
-        23
-       ],
-       "url": "https://t.co/sgF9v0Ib0b"
-      }
-     ]
-    }
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 145436,
-   "hasCustomTimelines": true,
-   "isTranslator": false,
-   "mediaCount": 19722,
-   "statusesCount": 87728,
-   "affiliatesHighlightedLabel": {},
-   "possiblySensitive": false,
-   "pinnedTweetIds": [
-    "2124901111584977025"
-   ],
-   "professional": {
-    "category": [],
-    "professional_type": "Creator",
-    "rest_id": "1643289126379089921"
-   }
-  },
-  "extendedEntities": {},
-  "card": {},
-  "place": {},
-  "entities": {},
-  "isRetweet": false,
-  "isQuote": false,
-  "media": [],
-  "videos": [],
-  "isConversationControlled": false
- },
- {
-  "type": "tweet",
-  "id": "2136975759889854934",
-  "url": "https://x.com/Ihartitz/status/2136975759889854934",
-  "twitterUrl": "https://twitter.com/Ihartitz/status/2136975759889854934",
-  "text": "RT @JakobSanderson: Why start Anthony Richardson in fantasy when you can just snort cocaine and ride a motorcycle out of a helicopter?",
-  "fullText": "RT @JakobSanderson: Why start Anthony Richardson in fantasy when you can just snort cocaine and ride a motorcycle out of a helicopter?",
+  "id": "2136264826955456854",
+  "url": "https://x.com/ffdataroma/status/2136264826955456854",
+  "twitterUrl": "https://twitter.com/ffdataroma/status/2136264826955456854",
+  "text": "RT @ffdataroma: Christma Slate Preview \ud83c\udf85\n\nGoing through my favorite plays of the 6 games taking place this Thursday through Saturday\n\n\u2b07\ufe0f\ud83e\uddf5",
+  "fullText": "RT @ffdataroma: Christma Slate Preview \ud83c\udf85\n\nGoing through my favorite plays of the 6 games taking place this Thursday through Saturday\n\n\u2b07\ufe0f\ud83e\uddf5",
   "source": "Twitter for iPhone",
-  "retweetCount": 29,
-  "replyCount": 19,
-  "likeCount": 1267,
-  "quoteCount": 3,
-  "viewCount": 107945,
-  "createdAt": "Sun Dec 27 00:01:38 +0000 2026",
+  "retweetCount": 2,
+  "replyCount": 1,
+  "likeCount": 41,
+  "quoteCount": 0,
+  "viewCount": 22188,
+  "createdAt": "Fri Dec 25 00:56:39 +0000 2026",
   "lang": "en",
-  "bookmarkCount": 28,
+  "bookmarkCount": 21,
   "isReply": false,
-  "conversationId": "2136975759889854934",
+  "conversationId": "2136264826955456854",
   "isPinned": false,
   "author": {
    "type": "user",
-   "userName": "Ihartitz",
-   "url": "https://x.com/Ihartitz",
-   "twitterUrl": "https://twitter.com/Ihartitz",
-   "id": "43192090",
-   "name": "Ian Hartitz",
+   "userName": "ffdataroma",
+   "url": "https://x.com/ffdataroma",
+   "twitterUrl": "https://twitter.com/ffdataroma",
+   "id": "1673448826340798465",
+   "name": "Dataroma",
    "isVerified": false,
    "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/758008372549525504/dNk28IvA_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/43192090/1720906603",
-   "description": "@RotoWire + @OddsJam | Chop wood, carry water | In Jalen Coker we trust | Konata Mumpfield is my favorite player | Great day to be great!",
-   "location": "Columbus, OH",
-   "followers": 240711,
-   "following": 1592,
+   "profilePicture": "https://pbs.twimg.com/profile_images/1902843108536020992/aYxAUHTw_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/1673448826340798465/1789675479",
+   "description": "Using data-driven analysis to help you win $$$ and fantasy football | Join my Substack to get all my written content via email + player rankings and more \u2b07\ufe0f",
+   "location": "",
+   "followers": 22110,
+   "following": 429,
    "protected": false,
    "status": "",
    "canDm": true,
    "canMediaTag": true,
-   "createdAt": "Thu May 28 20:43:55 +0000 2009",
+   "createdAt": "Mon Jun 26 21:51:16 +0000 2023",
    "entities": {
     "description": {},
     "url": {
      "urls": [
       {
-       "display_url": "youtube.com/@ihartitz?si=H\u2026",
-       "expanded_url": "https://youtube.com/@ihartitz?si=HPB7vuwlNn2CAO87",
+       "display_url": "beacons.ai/ffdataroma",
+       "expanded_url": "https://beacons.ai/ffdataroma",
        "indices": [
         0,
         23
        ],
-       "url": "https://t.co/sgF9v0Ib0b"
+       "url": "https://t.co/4QmVXjPECs"
       }
      ]
     }
    },
    "fastFollowersCount": 0,
-   "favouritesCount": 145436,
-   "hasCustomTimelines": true,
+   "favouritesCount": 6795,
+   "hasCustomTimelines": false,
    "isTranslator": false,
-   "mediaCount": 19722,
-   "statusesCount": 87728,
-   "affiliatesHighlightedLabel": {},
+   "mediaCount": 854,
+   "statusesCount": 10984,
+   "affiliatesHighlightedLabel": {
+    "label": {
+     "badge": {
+      "url": "https://pbs.twimg.com/profile_images/2008631587919872001/CY-7MMLV_bigger.jpg"
+     },
+     "description": "Sleeper",
+     "url": {
+      "url": "https://twitter.com/SleeperHQ",
+      "urlType": "DeepLink",
+      "url_type": "DeepLink"
+     },
+     "userLabelDisplayType": "Badge",
+     "userLabelType": "BusinessLabel",
+     "user_label_type": "BusinessLabel",
+     "user_label_display_type": "Badge"
+    }
+   },
    "possiblySensitive": false,
    "pinnedTweetIds": [
-    "2124901111584977025"
+    "2137148271839887788"
    ],
    "professional": {
     "category": [],
     "professional_type": "Creator",
-    "rest_id": "1643289126379089921"
+    "rest_id": "1689775700130095228"
    }
   },
   "extendedEntities": {},
@@ -612,83 +93,109 @@
   "entities": {
    "user_mentions": [
     {
-     "id_str": "1302702201601622016",
+     "id_str": "1673448826340798465",
      "indices": [
       3,
-      18
+      14
      ],
-     "name": "Jakob Sanderson",
-     "screen_name": "JakobSanderson"
+     "name": "Dataroma",
+     "screen_name": "ffdataroma"
     }
    ]
   },
   "isRetweet": true,
   "retweet": {
    "type": "tweet",
-   "id": "2136975412320248067",
-   "text": "Why start Anthony Richardson in fantasy when you can just snort cocaine and ride a motorcycle out of a helicopter?",
+   "id": "2136169241498054994",
+   "text": "Christma Slate Preview \ud83c\udf85\n\nGoing through my favorite plays of the 6 games taking place this Thursday through Saturday\n\n\u2b07\ufe0f\ud83e\uddf5",
    "source": "",
-   "retweetCount": 29,
-   "replyCount": 19,
-   "likeCount": 1267,
-   "quoteCount": 3,
-   "viewCount": 107945,
-   "createdAt": "Sun Dec 27 00:00:16 +0000 2026",
+   "retweetCount": 2,
+   "replyCount": 1,
+   "likeCount": 41,
+   "quoteCount": 0,
+   "viewCount": 22188,
+   "createdAt": "Thu Dec 24 18:36:49 +0000 2026",
    "lang": "en",
-   "bookmarkCount": 28,
+   "bookmarkCount": 21,
    "isPinned": false,
    "author": {
     "type": "user",
-    "userName": "JakobSanderson",
-    "url": "https://x.com/JakobSanderson",
-    "twitterUrl": "https://twitter.com/JakobSanderson",
-    "id": "1302702201601622016",
-    "name": "Jakob Sanderson",
+    "userName": "ffdataroma",
+    "url": "https://x.com/ffdataroma",
+    "twitterUrl": "https://twitter.com/ffdataroma",
+    "id": "1673448826340798465",
+    "name": "Dataroma",
     "isVerified": false,
-    "isBlueVerified": false,
-    "profilePicture": "https://pbs.twimg.com/profile_images/2076723105586958336/WPWAGKOw_normal.jpg",
-    "coverPicture": "https://pbs.twimg.com/profile_banners/1302702201601622016/1762530985",
-    "description": "Thinking About Thinking, Football, & Whatever. What\u2019s so funny about \u262e\ufe0f, \u2665\ufe0f & the means of production? @fantasypts ; @shipchasing ; @TheAthletic ; Long View Pod",
+    "isBlueVerified": true,
+    "profilePicture": "https://pbs.twimg.com/profile_images/1902843108536020992/aYxAUHTw_normal.jpg",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/1673448826340798465/1789675479",
+    "description": "Using data-driven analysis to help you win $$$ and fantasy football | Join my Substack to get all my written content via email + player rankings and more \u2b07\ufe0f",
     "location": "",
-    "followers": 33137,
-    "following": 2087,
+    "followers": 22110,
+    "following": 429,
     "protected": false,
     "status": "",
     "canDm": true,
     "canMediaTag": true,
-    "createdAt": "Sun Sep 06 20:16:29 +0000 2020",
+    "createdAt": "Mon Jun 26 21:51:16 +0000 2023",
     "entities": {
      "description": {},
      "url": {
       "urls": [
        {
-        "display_url": "jakobsanderson.substack.com",
-        "expanded_url": "https://jakobsanderson.substack.com/",
+        "display_url": "beacons.ai/ffdataroma",
+        "expanded_url": "https://beacons.ai/ffdataroma",
         "indices": [
          0,
          23
         ],
-        "url": "https://t.co/TnSGjknLO0"
+        "url": "https://t.co/4QmVXjPECs"
        }
       ]
      }
     },
     "fastFollowersCount": 0,
-    "favouritesCount": 70923,
-    "hasCustomTimelines": true,
+    "favouritesCount": 6795,
+    "hasCustomTimelines": false,
     "isTranslator": false,
-    "mediaCount": 5378,
-    "statusesCount": 67277,
-    "affiliatesHighlightedLabel": {},
+    "mediaCount": 854,
+    "statusesCount": 10984,
+    "affiliatesHighlightedLabel": {
+     "label": {
+      "badge": {
+       "url": "https://pbs.twimg.com/profile_images/2008631587919872001/CY-7MMLV_bigger.jpg"
+      },
+      "description": "Sleeper",
+      "url": {
+       "url": "https://twitter.com/SleeperHQ",
+       "urlType": "DeepLink",
+       "url_type": "DeepLink"
+      },
+      "userLabelDisplayType": "Badge",
+      "userLabelType": "BusinessLabel",
+      "user_label_type": "BusinessLabel",
+      "user_label_display_type": "Badge"
+     }
+    },
     "possiblySensitive": false,
     "pinnedTweetIds": [
-     "2112722553395609842"
-    ]
+     "2137148271839887788"
+    ],
+    "professional": {
+     "category": [],
+     "professional_type": "Creator",
+     "rest_id": "1689775700130095228"
+    }
    },
    "extendedEntities": {},
    "card": {},
    "place": {},
-   "entities": {}
+   "entities": {
+    "hashtags": [],
+    "symbols": [],
+    "urls": [],
+    "user_mentions": []
+   }
   },
   "isQuote": false,
   "media": [],
@@ -697,1173 +204,313 @@
  },
  {
   "type": "tweet",
-  "id": "2136975631132885073",
-  "url": "https://x.com/Ihartitz/status/2136975631132885073",
-  "twitterUrl": "https://twitter.com/Ihartitz/status/2136975631132885073",
-  "text": "Shane Steichen calling an Anthony Richardson draw immediately after he returned https://t.co/ThEdry1P7R",
-  "fullText": "Shane Steichen calling an Anthony Richardson draw immediately after he returned https://t.co/ThEdry1P7R",
-  "source": "",
-  "retweetCount": 76,
-  "replyCount": 12,
-  "likeCount": 1522,
-  "quoteCount": 3,
-  "viewCount": 148863,
-  "createdAt": "Sun Dec 27 00:01:08 +0000 2026",
-  "lang": "en",
-  "bookmarkCount": 56,
-  "isReply": false,
-  "conversationId": "2136975631132885073",
-  "possiblySensitive": false,
-  "isPinned": false,
-  "author": {
-   "type": "user",
-   "userName": "Ihartitz",
-   "url": "https://x.com/Ihartitz",
-   "twitterUrl": "https://twitter.com/Ihartitz",
-   "id": "43192090",
-   "name": "Ian Hartitz",
-   "isVerified": false,
-   "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/758008372549525504/dNk28IvA_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/43192090/1720906603",
-   "description": "@RotoWire + @OddsJam | Chop wood, carry water | In Jalen Coker we trust | Konata Mumpfield is my favorite player | Great day to be great!",
-   "location": "Columbus, OH",
-   "followers": 240711,
-   "following": 1592,
-   "protected": false,
-   "status": "",
-   "canDm": true,
-   "canMediaTag": true,
-   "createdAt": "Thu May 28 20:43:55 +0000 2009",
-   "entities": {
-    "description": {},
-    "url": {
-     "urls": [
-      {
-       "display_url": "youtube.com/@ihartitz?si=H\u2026",
-       "expanded_url": "https://youtube.com/@ihartitz?si=HPB7vuwlNn2CAO87",
-       "indices": [
-        0,
-        23
-       ],
-       "url": "https://t.co/sgF9v0Ib0b"
-      }
-     ]
-    }
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 145436,
-   "hasCustomTimelines": true,
-   "isTranslator": false,
-   "mediaCount": 19722,
-   "statusesCount": 87728,
-   "affiliatesHighlightedLabel": {},
-   "possiblySensitive": false,
-   "pinnedTweetIds": [
-    "2124901111584977025"
-   ],
-   "professional": {
-    "category": [],
-    "professional_type": "Creator",
-    "rest_id": "1643289126379089921"
-   }
-  },
-  "extendedEntities": {
-   "media": [
-    {
-     "additional_media_info": {
-      "monetizable": false,
-      "source_user": {
-       "user_results": {
-        "result": {
-         "__typename": "User",
-         "affiliates_highlighted_label": {},
-         "has_graduated_access": true,
-         "id": "VXNlcjo0MzE5MjA5MA==",
-         "is_blue_verified": true,
-         "legacy": {
-          "blocked_by": false,
-          "blocking": false,
-          "can_dm": true,
-          "can_media_tag": true,
-          "created_at": "Thu May 28 20:43:55 +0000 2009",
-          "default_profile": false,
-          "default_profile_image": false,
-          "description": "@RotoWire + @OddsJam | Chop wood, carry water | In Jalen Coker we trust | Konata Mumpfield is my favorite player | Great day to be great!",
-          "entities": {
-           "description": {},
-           "url": {
-            "urls": [
-             {
-              "display_url": "youtube.com/@ihartitz?si=H\u2026",
-              "expanded_url": "https://youtube.com/@ihartitz?si=HPB7vuwlNn2CAO87",
-              "indices": [
-               0,
-               23
-              ],
-              "url": "https://t.co/sgF9v0Ib0b"
-             }
-            ]
-           }
-          },
-          "fast_followers_count": 0,
-          "favourites_count": 145436,
-          "follow_request_sent": false,
-          "followed_by": false,
-          "followers_count": 240711,
-          "following": false,
-          "friends_count": 1592,
-          "has_custom_timelines": true,
-          "is_translator": false,
-          "listed_count": 4169,
-          "location": "Columbus, OH",
-          "media_count": 19722,
-          "muting": false,
-          "name": "Ian Hartitz",
-          "needs_phone_verification": false,
-          "normal_followers_count": 240711,
-          "notifications": false,
-          "pinned_tweet_ids_str": [
-           "2124901111584977025"
-          ],
-          "possibly_sensitive": false,
-          "profile_banner_url": "https://pbs.twimg.com/profile_banners/43192090/1720906603",
-          "profile_image_url_https": "https://pbs.twimg.com/profile_images/758008372549525504/dNk28IvA_normal.jpg",
-          "profile_interstitial_type": "",
-          "protected": false,
-          "screen_name": "Ihartitz",
-          "statuses_count": 87728,
-          "time_zone": "",
-          "translator_type": "none",
-          "url": "https://t.co/sgF9v0Ib0b",
-          "utc_offset": 0,
-          "verified": false,
-          "want_retweets": false,
-          "withheld_description": "",
-          "withheld_scope": ""
-         },
-         "professional": {
-          "category": [],
-          "professional_type": "Creator",
-          "rest_id": "1643289126379089921"
-         },
-         "profile_image_shape": "Circle",
-         "rest_id": "43192090",
-         "super_follow_eligible": false,
-         "super_followed_by": false,
-         "super_following": false,
-         "tipjar_settings": {
-          "is_enabled": true,
-          "venmo_handle": "ian-hartitz"
-         }
-        }
-       }
-      }
-     },
-     "display_url": "pic.x.com/ThEdry1P7R",
-     "expanded_url": "https://x.com/ihartitz/status/1467249729507663879/video/1",
-     "ext_media_availability": {
-      "status": "Available"
-     },
-     "id_str": "1467249696775278600",
-     "indices": [
-      80,
-      103
-     ],
-     "media_key": "7_1467249696775278600",
-     "media_results": {
-      "result": {
-       "media_key": "7_1467249696775278600"
-      }
-     },
-     "media_url_https": "https://pbs.twimg.com/ext_tw_video_thumb/1467249696775278600/pu/img/CV5XrYUqOcZABiVX.jpg",
-     "original_info": {
-      "focus_rects": [],
-      "height": 628,
-      "width": 1122
-     },
-     "sizes": {
-      "large": {
-       "h": 628,
-       "resize": "fit",
-       "w": 1122
-      },
-      "medium": {
-       "h": 628,
-       "resize": "fit",
-       "w": 1122
-      },
-      "small": {
-       "h": 381,
-       "resize": "fit",
-       "w": 680
-      },
-      "thumb": {
-       "h": 150,
-       "resize": "crop",
-       "w": 150
-      }
-     },
-     "source_status_id_str": "1467249729507663879",
-     "source_user_id_str": "43192090",
-     "type": "video",
-     "url": "https://t.co/ThEdry1P7R",
-     "video_info": {
-      "aspect_ratio": [
-       561,
-       314
-      ],
-      "duration_millis": 6264,
-      "variants": [
-       {
-        "content_type": "application/x-mpegURL",
-        "url": "https://video.twimg.com/ext_tw_video/1467249696775278600/pu/pl/JthQH9TIeCRF4c_C.m3u8?tag=12"
-       },
-       {
-        "bitrate": 256000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/ext_tw_video/1467249696775278600/pu/vid/482x270/dVKQmdMuLwy5vkR0.mp4?tag=12"
-       },
-       {
-        "bitrate": 832000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/ext_tw_video/1467249696775278600/pu/vid/642x360/-olTQdP6w-KlMzog.mp4?tag=12"
-       },
-       {
-        "bitrate": 2176000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/ext_tw_video/1467249696775278600/pu/vid/1122x628/gu-vKb5sfhBczXv5.mp4?tag=12"
-       }
-      ]
-     }
-    }
-   ]
-  },
-  "card": {
-   "rest_id": "https://t.co/ThEdry1P7R"
-  },
-  "place": {},
-  "entities": {
-   "media": [
-    {
-     "additional_media_info": {
-      "monetizable": false,
-      "source_user": {
-       "user_results": {
-        "result": {
-         "__typename": "User",
-         "affiliates_highlighted_label": {},
-         "has_graduated_access": true,
-         "id": "VXNlcjo0MzE5MjA5MA==",
-         "is_blue_verified": true,
-         "legacy": {
-          "blocked_by": false,
-          "blocking": false,
-          "can_dm": true,
-          "can_media_tag": true,
-          "created_at": "Thu May 28 20:43:55 +0000 2009",
-          "default_profile": false,
-          "default_profile_image": false,
-          "description": "@RotoWire + @OddsJam | Chop wood, carry water | In Jalen Coker we trust | Konata Mumpfield is my favorite player | Great day to be great!",
-          "entities": {
-           "description": {},
-           "url": {
-            "urls": [
-             {
-              "display_url": "youtube.com/@ihartitz?si=H\u2026",
-              "expanded_url": "https://youtube.com/@ihartitz?si=HPB7vuwlNn2CAO87",
-              "indices": [
-               0,
-               23
-              ],
-              "url": "https://t.co/sgF9v0Ib0b"
-             }
-            ]
-           }
-          },
-          "fast_followers_count": 0,
-          "favourites_count": 145436,
-          "follow_request_sent": false,
-          "followed_by": false,
-          "followers_count": 240711,
-          "following": false,
-          "friends_count": 1592,
-          "has_custom_timelines": true,
-          "is_translator": false,
-          "listed_count": 4169,
-          "location": "Columbus, OH",
-          "media_count": 19722,
-          "muting": false,
-          "name": "Ian Hartitz",
-          "needs_phone_verification": false,
-          "normal_followers_count": 240711,
-          "notifications": false,
-          "pinned_tweet_ids_str": [
-           "2124901111584977025"
-          ],
-          "possibly_sensitive": false,
-          "profile_banner_url": "https://pbs.twimg.com/profile_banners/43192090/1720906603",
-          "profile_image_url_https": "https://pbs.twimg.com/profile_images/758008372549525504/dNk28IvA_normal.jpg",
-          "profile_interstitial_type": "",
-          "protected": false,
-          "screen_name": "Ihartitz",
-          "statuses_count": 87728,
-          "time_zone": "",
-          "translator_type": "none",
-          "url": "https://t.co/sgF9v0Ib0b",
-          "utc_offset": 0,
-          "verified": false,
-          "want_retweets": false,
-          "withheld_description": "",
-          "withheld_scope": ""
-         },
-         "professional": {
-          "category": [],
-          "professional_type": "Creator",
-          "rest_id": "1643289126379089921"
-         },
-         "profile_image_shape": "Circle",
-         "rest_id": "43192090",
-         "super_follow_eligible": false,
-         "super_followed_by": false,
-         "super_following": false,
-         "tipjar_settings": {
-          "is_enabled": true,
-          "venmo_handle": "ian-hartitz"
-         }
-        }
-       }
-      }
-     },
-     "display_url": "pic.x.com/ThEdry1P7R",
-     "expanded_url": "https://x.com/ihartitz/status/1467249729507663879/video/1",
-     "ext_media_availability": {
-      "status": "Available"
-     },
-     "id_str": "1467249696775278600",
-     "indices": [
-      80,
-      103
-     ],
-     "media_key": "7_1467249696775278600",
-     "media_results": {
-      "result": {
-       "media_key": "7_1467249696775278600"
-      }
-     },
-     "media_url_https": "https://pbs.twimg.com/ext_tw_video_thumb/1467249696775278600/pu/img/CV5XrYUqOcZABiVX.jpg",
-     "original_info": {
-      "focus_rects": [],
-      "height": 628,
-      "width": 1122
-     },
-     "sizes": {
-      "large": {
-       "h": 628,
-       "resize": "fit",
-       "w": 1122
-      },
-      "medium": {
-       "h": 628,
-       "resize": "fit",
-       "w": 1122
-      },
-      "small": {
-       "h": 381,
-       "resize": "fit",
-       "w": 680
-      },
-      "thumb": {
-       "h": 150,
-       "resize": "crop",
-       "w": 150
-      }
-     },
-     "source_status_id_str": "1467249729507663879",
-     "source_user_id_str": "43192090",
-     "type": "video",
-     "url": "https://t.co/ThEdry1P7R",
-     "video_info": {
-      "aspect_ratio": [
-       561,
-       314
-      ],
-      "duration_millis": 6264,
-      "variants": [
-       {
-        "content_type": "application/x-mpegURL",
-        "url": "https://video.twimg.com/ext_tw_video/1467249696775278600/pu/pl/JthQH9TIeCRF4c_C.m3u8?tag=12"
-       },
-       {
-        "bitrate": 256000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/ext_tw_video/1467249696775278600/pu/vid/482x270/dVKQmdMuLwy5vkR0.mp4?tag=12"
-       },
-       {
-        "bitrate": 832000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/ext_tw_video/1467249696775278600/pu/vid/642x360/-olTQdP6w-KlMzog.mp4?tag=12"
-       },
-       {
-        "bitrate": 2176000,
-        "content_type": "video/mp4",
-        "url": "https://video.twimg.com/ext_tw_video/1467249696775278600/pu/vid/1122x628/gu-vKb5sfhBczXv5.mp4?tag=12"
-       }
-      ]
-     }
-    }
-   ]
-  },
-  "isRetweet": false,
-  "isQuote": false,
-  "media": [
-   "https://pbs.twimg.com/ext_tw_video_thumb/1467249696775278600/pu/img/CV5XrYUqOcZABiVX.jpg"
-  ],
-  "videos": [
-   {
-    "durationMillis": 6264,
-    "aspectRatio": [
-     561,
-     314
-    ],
-    "variants": [
-     {
-      "contentType": "application/x-mpegURL",
-      "url": "https://video.twimg.com/ext_tw_video/1467249696775278600/pu/pl/JthQH9TIeCRF4c_C.m3u8?tag=12"
-     },
-     {
-      "bitrate": 256000,
-      "contentType": "video/mp4",
-      "url": "https://video.twimg.com/ext_tw_video/1467249696775278600/pu/vid/482x270/dVKQmdMuLwy5vkR0.mp4?tag=12"
-     },
-     {
-      "bitrate": 832000,
-      "contentType": "video/mp4",
-      "url": "https://video.twimg.com/ext_tw_video/1467249696775278600/pu/vid/642x360/-olTQdP6w-KlMzog.mp4?tag=12"
-     },
-     {
-      "bitrate": 2176000,
-      "contentType": "video/mp4",
-      "url": "https://video.twimg.com/ext_tw_video/1467249696775278600/pu/vid/1122x628/gu-vKb5sfhBczXv5.mp4?tag=12"
-     }
-    ]
-   }
-  ],
-  "isConversationControlled": false
- },
- {
-  "type": "tweet",
-  "id": "2136975079074582715",
-  "url": "https://x.com/Ihartitz/status/2136975079074582715",
-  "twitterUrl": "https://twitter.com/Ihartitz/status/2136975079074582715",
-  "text": "Touching DJ Moore tribute from Anthony Richardson",
-  "fullText": "Touching DJ Moore tribute from Anthony Richardson",
-  "source": "",
-  "retweetCount": 2,
-  "replyCount": 1,
-  "likeCount": 232,
-  "quoteCount": 0,
-  "viewCount": 18893,
-  "createdAt": "Sat Dec 26 23:58:56 +0000 2026",
-  "lang": "en",
-  "bookmarkCount": 2,
-  "isReply": false,
-  "conversationId": "2136975079074582715",
-  "isPinned": false,
-  "author": {
-   "type": "user",
-   "userName": "Ihartitz",
-   "url": "https://x.com/Ihartitz",
-   "twitterUrl": "https://twitter.com/Ihartitz",
-   "id": "43192090",
-   "name": "Ian Hartitz",
-   "isVerified": false,
-   "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/758008372549525504/dNk28IvA_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/43192090/1720906603",
-   "description": "@RotoWire + @OddsJam | Chop wood, carry water | In Jalen Coker we trust | Konata Mumpfield is my favorite player | Great day to be great!",
-   "location": "Columbus, OH",
-   "followers": 240711,
-   "following": 1592,
-   "protected": false,
-   "status": "",
-   "canDm": true,
-   "canMediaTag": true,
-   "createdAt": "Thu May 28 20:43:55 +0000 2009",
-   "entities": {
-    "description": {},
-    "url": {
-     "urls": [
-      {
-       "display_url": "youtube.com/@ihartitz?si=H\u2026",
-       "expanded_url": "https://youtube.com/@ihartitz?si=HPB7vuwlNn2CAO87",
-       "indices": [
-        0,
-        23
-       ],
-       "url": "https://t.co/sgF9v0Ib0b"
-      }
-     ]
-    }
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 145436,
-   "hasCustomTimelines": true,
-   "isTranslator": false,
-   "mediaCount": 19722,
-   "statusesCount": 87728,
-   "affiliatesHighlightedLabel": {},
-   "possiblySensitive": false,
-   "pinnedTweetIds": [
-    "2124901111584977025"
-   ],
-   "professional": {
-    "category": [],
-    "professional_type": "Creator",
-    "rest_id": "1643289126379089921"
-   }
-  },
-  "extendedEntities": {},
-  "card": {},
-  "place": {},
-  "entities": {},
-  "isRetweet": false,
-  "isQuote": false,
-  "media": [],
-  "videos": [],
-  "isConversationControlled": false
- },
- {
-  "type": "tweet",
-  "id": "2136974119216218550",
-  "url": "https://x.com/Ihartitz/status/2136974119216218550",
-  "twitterUrl": "https://twitter.com/Ihartitz/status/2136974119216218550",
-  "text": "There\u2019s just something about Riley Leonard https://t.co/nqTxUJv9ja",
-  "fullText": "There\u2019s just something about Riley Leonard https://t.co/nqTxUJv9ja",
+  "id": "2135476148780089545",
+  "url": "https://x.com/ffdataroma/status/2135476148780089545",
+  "twitterUrl": "https://twitter.com/ffdataroma/status/2135476148780089545",
+  "text": "Bears RBs the last 2 games both were healthy, per @FantasyPtsData\n\nSwift\n+ 50% of RB rushes\n+ 5 targets (7.1% tgt share)\n+ 55.3% of backfield XFP\n\nMonangai\n+ 50% of RB rushes\n+ 2 targets (2.9% tgt share)\n+ 44.7% of backfield XFP",
+  "fullText": "Bears RBs the last 2 games both were healthy, per @FantasyPtsData\n\nSwift\n+ 50% of RB rushes\n+ 5 targets (7.1% tgt share)\n+ 55.3% of backfield XFP\n\nMonangai\n+ 50% of RB rushes\n+ 2 targets (2.9% tgt share)\n+ 44.7% of backfield XFP",
   "source": "",
   "retweetCount": 0,
   "replyCount": 0,
-  "likeCount": 71,
+  "likeCount": 53,
   "quoteCount": 0,
-  "viewCount": 14235,
-  "createdAt": "Sat Dec 26 23:55:07 +0000 2026",
+  "viewCount": 12093,
+  "createdAt": "Tue Dec 22 20:42:43 +0000 2026",
   "lang": "en",
-  "bookmarkCount": 1,
+  "bookmarkCount": 6,
   "isReply": false,
-  "conversationId": "2136974119216218550",
-  "possiblySensitive": false,
+  "conversationId": "2135476148780089545",
   "isPinned": false,
   "author": {
    "type": "user",
-   "userName": "Ihartitz",
-   "url": "https://x.com/Ihartitz",
-   "twitterUrl": "https://twitter.com/Ihartitz",
-   "id": "43192090",
-   "name": "Ian Hartitz",
+   "userName": "ffdataroma",
+   "url": "https://x.com/ffdataroma",
+   "twitterUrl": "https://twitter.com/ffdataroma",
+   "id": "1673448826340798465",
+   "name": "Dataroma",
    "isVerified": false,
    "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/758008372549525504/dNk28IvA_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/43192090/1720906603",
-   "description": "@RotoWire + @OddsJam | Chop wood, carry water | In Jalen Coker we trust | Konata Mumpfield is my favorite player | Great day to be great!",
-   "location": "Columbus, OH",
-   "followers": 240711,
-   "following": 1592,
+   "profilePicture": "https://pbs.twimg.com/profile_images/1902843108536020992/aYxAUHTw_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/1673448826340798465/1789675479",
+   "description": "Using data-driven analysis to help you win $$$ and fantasy football | Join my Substack to get all my written content via email + player rankings and more \u2b07\ufe0f",
+   "location": "",
+   "followers": 22110,
+   "following": 429,
    "protected": false,
    "status": "",
    "canDm": true,
    "canMediaTag": true,
-   "createdAt": "Thu May 28 20:43:55 +0000 2009",
+   "createdAt": "Mon Jun 26 21:51:16 +0000 2023",
    "entities": {
     "description": {},
     "url": {
      "urls": [
       {
-       "display_url": "youtube.com/@ihartitz?si=H\u2026",
-       "expanded_url": "https://youtube.com/@ihartitz?si=HPB7vuwlNn2CAO87",
+       "display_url": "beacons.ai/ffdataroma",
+       "expanded_url": "https://beacons.ai/ffdataroma",
        "indices": [
         0,
         23
        ],
-       "url": "https://t.co/sgF9v0Ib0b"
+       "url": "https://t.co/4QmVXjPECs"
       }
      ]
     }
    },
    "fastFollowersCount": 0,
-   "favouritesCount": 145436,
-   "hasCustomTimelines": true,
+   "favouritesCount": 6795,
+   "hasCustomTimelines": false,
    "isTranslator": false,
-   "mediaCount": 19722,
-   "statusesCount": 87728,
-   "affiliatesHighlightedLabel": {},
+   "mediaCount": 854,
+   "statusesCount": 10984,
+   "affiliatesHighlightedLabel": {
+    "label": {
+     "badge": {
+      "url": "https://pbs.twimg.com/profile_images/2008631587919872001/CY-7MMLV_bigger.jpg"
+     },
+     "description": "Sleeper",
+     "url": {
+      "url": "https://twitter.com/SleeperHQ",
+      "urlType": "DeepLink",
+      "url_type": "DeepLink"
+     },
+     "userLabelDisplayType": "Badge",
+     "userLabelType": "BusinessLabel",
+     "user_label_type": "BusinessLabel",
+     "user_label_display_type": "Badge"
+    }
+   },
    "possiblySensitive": false,
    "pinnedTweetIds": [
-    "2124901111584977025"
+    "2137148271839887788"
    ],
    "professional": {
     "category": [],
     "professional_type": "Creator",
-    "rest_id": "1643289126379089921"
+    "rest_id": "1689775700130095228"
    }
   },
-  "extendedEntities": {
-   "media": [
-    {
-     "display_url": "pic.x.com/nqTxUJv9ja",
-     "expanded_url": "https://x.com/Ihartitz/status/2136974119216218550/photo/1",
-     "ext_media_availability": {
-      "status": "Available"
-     },
-     "features": {
-      "large": {
-       "faces": []
-      },
-      "medium": {
-       "faces": []
-      },
-      "orig": {
-       "faces": []
-      },
-      "small": {
-       "faces": []
-      }
-     },
-     "id_str": "2136974115005190144",
-     "indices": [
-      43,
-      66
-     ],
-     "media_key": "3_2136974115005190144",
-     "media_results": {
-      "result": {
-       "media_key": "3_2136974115005190144"
-      }
-     },
-     "media_url_https": "https://pbs.twimg.com/media/HagOoqsW0AAyjcY.jpg",
-     "original_info": {
-      "focus_rects": [
-       {
-        "h": 441,
-        "w": 788,
-        "x": 0,
-        "y": 770
-       },
-       {
-        "h": 788,
-        "w": 788,
-        "x": 0,
-        "y": 490
-       },
-       {
-        "h": 898,
-        "w": 788,
-        "x": 0,
-        "y": 380
-       },
-       {
-        "h": 1278,
-        "w": 639,
-        "x": 149,
-        "y": 0
-       },
-       {
-        "h": 1278,
-        "w": 788,
-        "x": 0,
-        "y": 0
-       }
-      ],
-      "height": 1278,
-      "width": 788
-     },
-     "sizes": {
-      "large": {
-       "h": 1278,
-       "resize": "fit",
-       "w": 788
-      },
-      "medium": {
-       "h": 1200,
-       "resize": "fit",
-       "w": 740
-      },
-      "small": {
-       "h": 680,
-       "resize": "fit",
-       "w": 419
-      },
-      "thumb": {
-       "h": 150,
-       "resize": "crop",
-       "w": 150
-      }
-     },
-     "type": "photo",
-     "url": "https://t.co/nqTxUJv9ja"
-    }
-   ]
-  },
+  "extendedEntities": {},
   "card": {},
   "place": {},
   "entities": {
-   "media": [
+   "user_mentions": [
     {
-     "display_url": "pic.x.com/nqTxUJv9ja",
-     "expanded_url": "https://x.com/Ihartitz/status/2136974119216218550/photo/1",
-     "ext_media_availability": {
-      "status": "Available"
-     },
-     "features": {
-      "large": {
-       "faces": []
-      },
-      "medium": {
-       "faces": []
-      },
-      "orig": {
-       "faces": []
-      },
-      "small": {
-       "faces": []
-      }
-     },
-     "id_str": "2136974115005190144",
+     "id_str": "1512168033011306496",
      "indices": [
-      43,
-      66
+      50,
+      65
      ],
-     "media_key": "3_2136974115005190144",
-     "media_results": {
-      "result": {
-       "media_key": "3_2136974115005190144"
-      }
-     },
-     "media_url_https": "https://pbs.twimg.com/media/HagOoqsW0AAyjcY.jpg",
-     "original_info": {
-      "focus_rects": [
-       {
-        "h": 441,
-        "w": 788,
-        "x": 0,
-        "y": 770
-       },
-       {
-        "h": 788,
-        "w": 788,
-        "x": 0,
-        "y": 490
-       },
-       {
-        "h": 898,
-        "w": 788,
-        "x": 0,
-        "y": 380
-       },
-       {
-        "h": 1278,
-        "w": 639,
-        "x": 149,
-        "y": 0
-       },
-       {
-        "h": 1278,
-        "w": 788,
-        "x": 0,
-        "y": 0
-       }
-      ],
-      "height": 1278,
-      "width": 788
-     },
-     "sizes": {
-      "large": {
-       "h": 1278,
-       "resize": "fit",
-       "w": 788
-      },
-      "medium": {
-       "h": 1200,
-       "resize": "fit",
-       "w": 740
-      },
-      "small": {
-       "h": 680,
-       "resize": "fit",
-       "w": 419
-      },
-      "thumb": {
-       "h": 150,
-       "resize": "crop",
-       "w": 150
-      }
-     },
-     "type": "photo",
-     "url": "https://t.co/nqTxUJv9ja"
+     "name": "Fantasy Points Data",
+     "screen_name": "FantasyPtsData"
     }
    ]
   },
   "isRetweet": false,
   "isQuote": false,
-  "media": [
-   "https://pbs.twimg.com/media/HagOoqsW0AAyjcY.jpg"
-  ],
+  "media": [],
   "videos": [],
   "isConversationControlled": false
  },
  {
   "type": "tweet",
-  "id": "2136915877673214217",
-  "url": "https://x.com/Ihartitz/status/2136915877673214217",
-  "twitterUrl": "https://twitter.com/Ihartitz/status/2136915877673214217",
-  "text": "Very cool! https://t.co/qG3iogX9XH",
-  "fullText": "Very cool! https://t.co/qG3iogX9XH",
+  "id": "2135476084065927463",
+  "url": "https://x.com/ffdataroma/status/2135476084065927463",
+  "twitterUrl": "https://twitter.com/ffdataroma/status/2135476084065927463",
+  "text": "Jaguars backfield the last 2 weeks with Tuten back and Dobbins in the mix, per @FantasyPtsData:\n\nTuten\n+ 60.3% of RB rushes\n+ 58.8% of backfield XFP\n\nDobbins\n+ 33.8% of RB rushes\n+ 32.2% of backfield XFP\n\nA bit of a drop-off from Tuten\u2019s pre-injury volume (roughly 70% from Week 5 on), but still a borderline RB1 in this offense and given the last 2 matchups of the season.",
+  "fullText": "Jaguars backfield the last 2 weeks with Tuten back and Dobbins in the mix, per @FantasyPtsData:\n\nTuten\n+ 60.3% of RB rushes\n+ 58.8% of backfield XFP\n\nDobbins\n+ 33.8% of RB rushes\n+ 32.2% of backfield XFP\n\nA bit of a drop-off from Tuten\u2019s pre-injury volume (roughly 70% from Week 5",
   "source": "",
-  "retweetCount": 70,
-  "replyCount": 45,
-  "likeCount": 3419,
-  "quoteCount": 17,
-  "viewCount": 125390,
-  "createdAt": "Sat Dec 26 20:03:41 +0000 2026",
+  "retweetCount": 1,
+  "replyCount": 2,
+  "likeCount": 50,
+  "quoteCount": 0,
+  "viewCount": 19072,
+  "createdAt": "Tue Dec 22 20:42:28 +0000 2026",
   "lang": "en",
-  "bookmarkCount": 54,
+  "bookmarkCount": 4,
   "isReply": false,
-  "conversationId": "2136915877673214217",
-  "possiblySensitive": false,
+  "conversationId": "2135476084065927463",
   "isPinned": false,
   "author": {
    "type": "user",
-   "userName": "Ihartitz",
-   "url": "https://x.com/Ihartitz",
-   "twitterUrl": "https://twitter.com/Ihartitz",
-   "id": "43192090",
-   "name": "Ian Hartitz",
+   "userName": "ffdataroma",
+   "url": "https://x.com/ffdataroma",
+   "twitterUrl": "https://twitter.com/ffdataroma",
+   "id": "1673448826340798465",
+   "name": "Dataroma",
    "isVerified": false,
    "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/758008372549525504/dNk28IvA_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/43192090/1720906603",
-   "description": "@RotoWire + @OddsJam | Chop wood, carry water | In Jalen Coker we trust | Konata Mumpfield is my favorite player | Great day to be great!",
-   "location": "Columbus, OH",
-   "followers": 240711,
-   "following": 1592,
+   "profilePicture": "https://pbs.twimg.com/profile_images/1902843108536020992/aYxAUHTw_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/1673448826340798465/1789675479",
+   "description": "Using data-driven analysis to help you win $$$ and fantasy football | Join my Substack to get all my written content via email + player rankings and more \u2b07\ufe0f",
+   "location": "",
+   "followers": 22110,
+   "following": 429,
    "protected": false,
    "status": "",
    "canDm": true,
    "canMediaTag": true,
-   "createdAt": "Thu May 28 20:43:55 +0000 2009",
+   "createdAt": "Mon Jun 26 21:51:16 +0000 2023",
    "entities": {
     "description": {},
     "url": {
      "urls": [
       {
-       "display_url": "youtube.com/@ihartitz?si=H\u2026",
-       "expanded_url": "https://youtube.com/@ihartitz?si=HPB7vuwlNn2CAO87",
+       "display_url": "beacons.ai/ffdataroma",
+       "expanded_url": "https://beacons.ai/ffdataroma",
        "indices": [
         0,
         23
        ],
-       "url": "https://t.co/sgF9v0Ib0b"
+       "url": "https://t.co/4QmVXjPECs"
       }
      ]
     }
    },
    "fastFollowersCount": 0,
-   "favouritesCount": 145436,
-   "hasCustomTimelines": true,
+   "favouritesCount": 6795,
+   "hasCustomTimelines": false,
    "isTranslator": false,
-   "mediaCount": 19722,
-   "statusesCount": 87728,
-   "affiliatesHighlightedLabel": {},
+   "mediaCount": 854,
+   "statusesCount": 10984,
+   "affiliatesHighlightedLabel": {
+    "label": {
+     "badge": {
+      "url": "https://pbs.twimg.com/profile_images/2008631587919872001/CY-7MMLV_bigger.jpg"
+     },
+     "description": "Sleeper",
+     "url": {
+      "url": "https://twitter.com/SleeperHQ",
+      "urlType": "DeepLink",
+      "url_type": "DeepLink"
+     },
+     "userLabelDisplayType": "Badge",
+     "userLabelType": "BusinessLabel",
+     "user_label_type": "BusinessLabel",
+     "user_label_display_type": "Badge"
+    }
+   },
    "possiblySensitive": false,
    "pinnedTweetIds": [
-    "2124901111584977025"
+    "2137148271839887788"
    ],
    "professional": {
     "category": [],
     "professional_type": "Creator",
-    "rest_id": "1643289126379089921"
+    "rest_id": "1689775700130095228"
    }
   },
-  "extendedEntities": {
-   "media": [
-    {
-     "allow_download_status": {
-      "allow_download": true
-     },
-     "display_url": "pic.x.com/qG3iogX9XH",
-     "expanded_url": "https://x.com/Ihartitz/status/2136915877673214217/photo/1",
-     "ext_media_availability": {
-      "status": "Available"
-     },
-     "features": {
-      "large": {
-       "faces": []
-      },
-      "medium": {
-       "faces": []
-      },
-      "orig": {
-       "faces": []
-      },
-      "small": {
-       "faces": []
-      }
-     },
-     "id_str": "2136915872627179521",
-     "indices": [
-      11,
-      34
-     ],
-     "media_key": "3_2136915872627179521",
-     "media_results": {
-      "result": {
-       "media_key": "3_2136915872627179521"
-      }
-     },
-     "media_url_https": "https://pbs.twimg.com/media/HafZqg7WQAEHVz4.jpg",
-     "original_info": {
-      "focus_rects": [
-       {
-        "h": 655,
-        "w": 1170,
-        "x": 0,
-        "y": 345
-       },
-       {
-        "h": 1064,
-        "w": 1064,
-        "x": 0,
-        "y": 0
-       },
-       {
-        "h": 1064,
-        "w": 933,
-        "x": 0,
-        "y": 0
-       },
-       {
-        "h": 1064,
-        "w": 532,
-        "x": 114,
-        "y": 0
-       },
-       {
-        "h": 1064,
-        "w": 1170,
-        "x": 0,
-        "y": 0
-       }
-      ],
-      "height": 1064,
-      "width": 1170
-     },
-     "sizes": {
-      "large": {
-       "h": 1064,
-       "resize": "fit",
-       "w": 1170
-      },
-      "medium": {
-       "h": 1064,
-       "resize": "fit",
-       "w": 1170
-      },
-      "small": {
-       "h": 618,
-       "resize": "fit",
-       "w": 680
-      },
-      "thumb": {
-       "h": 150,
-       "resize": "crop",
-       "w": 150
-      }
-     },
-     "type": "photo",
-     "url": "https://t.co/qG3iogX9XH"
-    }
-   ]
-  },
+  "extendedEntities": {},
   "card": {},
   "place": {},
   "entities": {
-   "media": [
+   "hashtags": [],
+   "symbols": [],
+   "urls": [],
+   "user_mentions": [
     {
-     "allow_download_status": {
-      "allow_download": true
-     },
-     "display_url": "pic.x.com/qG3iogX9XH",
-     "expanded_url": "https://x.com/Ihartitz/status/2136915877673214217/photo/1",
-     "ext_media_availability": {
-      "status": "Available"
-     },
-     "features": {
-      "large": {
-       "faces": []
-      },
-      "medium": {
-       "faces": []
-      },
-      "orig": {
-       "faces": []
-      },
-      "small": {
-       "faces": []
-      }
-     },
-     "id_str": "2136915872627179521",
+     "id_str": "1512168033011306496",
      "indices": [
-      11,
-      34
+      79,
+      94
      ],
-     "media_key": "3_2136915872627179521",
-     "media_results": {
-      "result": {
-       "media_key": "3_2136915872627179521"
-      }
-     },
-     "media_url_https": "https://pbs.twimg.com/media/HafZqg7WQAEHVz4.jpg",
-     "original_info": {
-      "focus_rects": [
-       {
-        "h": 655,
-        "w": 1170,
-        "x": 0,
-        "y": 345
-       },
-       {
-        "h": 1064,
-        "w": 1064,
-        "x": 0,
-        "y": 0
-       },
-       {
-        "h": 1064,
-        "w": 933,
-        "x": 0,
-        "y": 0
-       },
-       {
-        "h": 1064,
-        "w": 532,
-        "x": 114,
-        "y": 0
-       },
-       {
-        "h": 1064,
-        "w": 1170,
-        "x": 0,
-        "y": 0
-       }
-      ],
-      "height": 1064,
-      "width": 1170
-     },
-     "sizes": {
-      "large": {
-       "h": 1064,
-       "resize": "fit",
-       "w": 1170
-      },
-      "medium": {
-       "h": 1064,
-       "resize": "fit",
-       "w": 1170
-      },
-      "small": {
-       "h": 618,
-       "resize": "fit",
-       "w": 680
-      },
-      "thumb": {
-       "h": 150,
-       "resize": "crop",
-       "w": 150
-      }
-     },
-     "type": "photo",
-     "url": "https://t.co/qG3iogX9XH"
+     "name": "Fantasy Points Data",
+     "screen_name": "FantasyPtsData"
     }
    ]
   },
   "isRetweet": false,
   "isQuote": false,
-  "media": [
-   "https://pbs.twimg.com/media/HafZqg7WQAEHVz4.jpg"
-  ],
+  "media": [],
   "videos": [],
   "isConversationControlled": false
  },
  {
   "type": "tweet",
-  "id": "2136880712846291185",
-  "url": "https://x.com/Ihartitz/status/2136880712846291185",
-  "twitterUrl": "https://twitter.com/Ihartitz/status/2136880712846291185",
-  "text": "Rookie year Chris Herndon",
-  "fullText": "Rookie year Chris Herndon",
+  "id": "2135472912023122320",
+  "url": "https://x.com/ffdataroma/status/2135472912023122320",
+  "twitterUrl": "https://twitter.com/ffdataroma/status/2135472912023122320",
+  "text": "Sean Tucker's workload without Bucky Irving in Week 15, per @FantasyPtsDat:\n\n+ 91.3% of RB rushes\n+ 100% of goal line opportunities (3)\n+ 68.2% of backfield XFP",
+  "fullText": "Sean Tucker's workload without Bucky Irving in Week 15, per @FantasyPtsDat:\n\n+ 91.3% of RB rushes\n+ 100% of goal line opportunities (3)\n+ 68.2% of backfield XFP",
   "source": "",
-  "retweetCount": 24,
-  "replyCount": 39,
-  "likeCount": 772,
-  "quoteCount": 4,
-  "viewCount": 49298,
-  "createdAt": "Sat Dec 26 17:43:57 +0000 2026",
+  "retweetCount": 0,
+  "replyCount": 2,
+  "likeCount": 309,
+  "quoteCount": 1,
+  "viewCount": 19529,
+  "createdAt": "Tue Dec 22 20:29:52 +0000 2026",
   "lang": "en",
-  "quoteId": "2136835187291865494",
-  "bookmarkCount": 7,
+  "bookmarkCount": 12,
   "isReply": false,
-  "conversationId": "2136880712846291185",
+  "conversationId": "2135472912023122320",
   "isPinned": false,
   "author": {
    "type": "user",
-   "userName": "Ihartitz",
-   "url": "https://x.com/Ihartitz",
-   "twitterUrl": "https://twitter.com/Ihartitz",
-   "id": "43192090",
-   "name": "Ian Hartitz",
+   "userName": "ffdataroma",
+   "url": "https://x.com/ffdataroma",
+   "twitterUrl": "https://twitter.com/ffdataroma",
+   "id": "1673448826340798465",
+   "name": "Dataroma",
    "isVerified": false,
    "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/758008372549525504/dNk28IvA_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/43192090/1720906603",
-   "description": "@RotoWire + @OddsJam | Chop wood, carry water | In Jalen Coker we trust | Konata Mumpfield is my favorite player | Great day to be great!",
-   "location": "Columbus, OH",
-   "followers": 240711,
-   "following": 1592,
+   "profilePicture": "https://pbs.twimg.com/profile_images/1902843108536020992/aYxAUHTw_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/1673448826340798465/1789675479",
+   "description": "Using data-driven analysis to help you win $$$ and fantasy football | Join my Substack to get all my written content via email + player rankings and more \u2b07\ufe0f",
+   "location": "",
+   "followers": 22110,
+   "following": 429,
    "protected": false,
    "status": "",
    "canDm": true,
    "canMediaTag": true,
-   "createdAt": "Thu May 28 20:43:55 +0000 2009",
+   "createdAt": "Mon Jun 26 21:51:16 +0000 2023",
    "entities": {
     "description": {},
     "url": {
      "urls": [
       {
-       "display_url": "youtube.com/@ihartitz?si=H\u2026",
-       "expanded_url": "https://youtube.com/@ihartitz?si=HPB7vuwlNn2CAO87",
+       "display_url": "beacons.ai/ffdataroma",
+       "expanded_url": "https://beacons.ai/ffdataroma",
        "indices": [
         0,
         23
        ],
-       "url": "https://t.co/sgF9v0Ib0b"
+       "url": "https://t.co/4QmVXjPECs"
       }
      ]
     }
    },
    "fastFollowersCount": 0,
-   "favouritesCount": 145436,
-   "hasCustomTimelines": true,
+   "favouritesCount": 6795,
+   "hasCustomTimelines": false,
    "isTranslator": false,
-   "mediaCount": 19722,
-   "statusesCount": 87728,
-   "affiliatesHighlightedLabel": {},
+   "mediaCount": 854,
+   "statusesCount": 10984,
+   "affiliatesHighlightedLabel": {
+    "label": {
+     "badge": {
+      "url": "https://pbs.twimg.com/profile_images/2008631587919872001/CY-7MMLV_bigger.jpg"
+     },
+     "description": "Sleeper",
+     "url": {
+      "url": "https://twitter.com/SleeperHQ",
+      "urlType": "DeepLink",
+      "url_type": "DeepLink"
+     },
+     "userLabelDisplayType": "Badge",
+     "userLabelType": "BusinessLabel",
+     "user_label_type": "BusinessLabel",
+     "user_label_display_type": "Badge"
+    }
+   },
    "possiblySensitive": false,
    "pinnedTweetIds": [
-    "2124901111584977025"
+    "2137148271839887788"
    ],
    "professional": {
     "category": [],
     "professional_type": "Creator",
-    "rest_id": "1643289126379089921"
+    "rest_id": "1689775700130095228"
    }
   },
   "extendedEntities": {},
@@ -1871,62 +518,675 @@
   "place": {},
   "entities": {},
   "isRetweet": false,
-  "isQuote": true,
-  "quote": {
-   "type": "tweet",
-   "id": "2136835187291865494",
-   "text": "You can't say Gronk, Tony Gonzalez, or Travis Kelce. Your life is on the line and you need one catch. Which tight end are you throwing it to?",
-   "source": "",
-   "retweetCount": 25,
-   "replyCount": 1927,
-   "likeCount": 1095,
-   "quoteCount": 866,
-   "viewCount": 755474,
-   "createdAt": "Sat Dec 26 14:43:03 +0000 2026",
-   "lang": "en",
-   "bookmarkCount": 58,
-   "author": {
-    "type": "user",
-    "userName": "NickPerry8",
-    "url": "https://x.com/NickPerry8",
-    "twitterUrl": "https://twitter.com/NickPerry8",
-    "id": "194738361",
-    "name": "Nick Perry",
-    "isVerified": false,
-    "isBlueVerified": true,
-    "profilePicture": "https://pbs.twimg.com/profile_images/1497750326081949701/OQFrqOOk_normal.jpg",
-    "coverPicture": "https://pbs.twimg.com/profile_banners/194738361/1798170044",
-    "description": "Daily sports debates and tough \"pick one\" questions across NFL, college football, NBA, MLB, boxing, and pro wrestling.",
-    "location": "United States",
-    "followers": 16576,
-    "following": 15318,
-    "protected": false,
-    "status": "",
-    "canDm": true,
-    "canMediaTag": false,
-    "createdAt": "Fri Sep 24 21:57:34 +0000 2010",
-    "entities": {
-     "description": {}
-    },
-    "fastFollowersCount": 0,
-    "favouritesCount": 51940,
-    "hasCustomTimelines": true,
-    "isTranslator": false,
-    "mediaCount": 3593,
-    "statusesCount": 26197,
-    "affiliatesHighlightedLabel": {},
-    "possiblySensitive": false,
-    "professional": {
-     "category": [],
-     "professional_type": "Business",
-     "rest_id": "1517320605858766855"
+  "isQuote": false,
+  "media": [],
+  "videos": [],
+  "isConversationControlled": false
+ },
+ {
+  "type": "tweet",
+  "id": "2135403913809363164",
+  "url": "https://x.com/ffdataroma/status/2135403913809363164",
+  "twitterUrl": "https://twitter.com/ffdataroma/status/2135403913809363164",
+  "text": "Jets RB workload these last 2 weeks, per @FantasyPtsDat:\n\nBreece Hall\n+ 37.5% of RB rushes\n+ 33.3% of goal line carries\n+ 52.7% of backfield XFP\n\nBraelon Allen\n+ 62.5% of RB rushes \ud83d\udcc8\n+ 66.7% of goal line carries\n+ 47.0% of backfield XFP",
+  "fullText": "Jets RB workload these last 2 weeks, per @FantasyPtsDat:\n\nBreece Hall\n+ 37.5% of RB rushes\n+ 33.3% of goal line carries\n+ 52.7% of backfield XFP\n\nBraelon Allen\n+ 62.5% of RB rushes \ud83d\udcc8\n+ 66.7% of goal line carries\n+ 47.0% of backfield XFP",
+  "source": "",
+  "retweetCount": 1,
+  "replyCount": 5,
+  "likeCount": 48,
+  "quoteCount": 1,
+  "viewCount": 24201,
+  "createdAt": "Tue Dec 22 15:55:41 +0000 2026",
+  "lang": "en",
+  "bookmarkCount": 2,
+  "isReply": false,
+  "conversationId": "2135403913809363164",
+  "isPinned": false,
+  "author": {
+   "type": "user",
+   "userName": "ffdataroma",
+   "url": "https://x.com/ffdataroma",
+   "twitterUrl": "https://twitter.com/ffdataroma",
+   "id": "1673448826340798465",
+   "name": "Dataroma",
+   "isVerified": false,
+   "isBlueVerified": true,
+   "profilePicture": "https://pbs.twimg.com/profile_images/1902843108536020992/aYxAUHTw_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/1673448826340798465/1789675479",
+   "description": "Using data-driven analysis to help you win $$$ and fantasy football | Join my Substack to get all my written content via email + player rankings and more \u2b07\ufe0f",
+   "location": "",
+   "followers": 22110,
+   "following": 429,
+   "protected": false,
+   "status": "",
+   "canDm": true,
+   "canMediaTag": true,
+   "createdAt": "Mon Jun 26 21:51:16 +0000 2023",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "beacons.ai/ffdataroma",
+       "expanded_url": "https://beacons.ai/ffdataroma",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/4QmVXjPECs"
+      }
+     ]
     }
    },
-   "extendedEntities": {},
-   "card": {},
-   "place": {},
-   "entities": {}
+   "fastFollowersCount": 0,
+   "favouritesCount": 6795,
+   "hasCustomTimelines": false,
+   "isTranslator": false,
+   "mediaCount": 854,
+   "statusesCount": 10984,
+   "affiliatesHighlightedLabel": {
+    "label": {
+     "badge": {
+      "url": "https://pbs.twimg.com/profile_images/2008631587919872001/CY-7MMLV_bigger.jpg"
+     },
+     "description": "Sleeper",
+     "url": {
+      "url": "https://twitter.com/SleeperHQ",
+      "urlType": "DeepLink",
+      "url_type": "DeepLink"
+     },
+     "userLabelDisplayType": "Badge",
+     "userLabelType": "BusinessLabel",
+     "user_label_type": "BusinessLabel",
+     "user_label_display_type": "Badge"
+    }
+   },
+   "possiblySensitive": false,
+   "pinnedTweetIds": [
+    "2137148271839887788"
+   ],
+   "professional": {
+    "category": [],
+    "professional_type": "Creator",
+    "rest_id": "1689775700130095228"
+   }
   },
+  "extendedEntities": {},
+  "card": {},
+  "place": {},
+  "entities": {
+   "hashtags": [],
+   "symbols": [],
+   "urls": [],
+   "user_mentions": []
+  },
+  "isRetweet": false,
+  "isQuote": false,
+  "media": [],
+  "videos": [],
+  "isConversationControlled": false
+ },
+ {
+  "type": "tweet",
+  "id": "2135403864660541561",
+  "url": "https://x.com/ffdataroma/status/2135403864660541561",
+  "twitterUrl": "https://twitter.com/ffdataroma/status/2135403864660541561",
+  "text": "Bengals RB workload the past 2 weeks, per @FantasyPtsData:\n\nChase Brown \ud83d\udcc8\n+ 73.2% of RB rushes\n+ 55.8% route share\n+ 66.8% of backfield XFP\n\nSamaje Perine\n+ 22.0% of RB rushes\n+ 20.8% route share\n+ 31.0% of backfield XFP",
+  "fullText": "Bengals RB workload the past 2 weeks, per @FantasyPtsData:\n\nChase Brown \ud83d\udcc8\n+ 73.2% of RB rushes\n+ 55.8% route share\n+ 66.8% of backfield XFP\n\nSamaje Perine\n+ 22.0% of RB rushes\n+ 20.8% route share\n+ 31.0% of backfield XFP",
+  "source": "",
+  "retweetCount": 1,
+  "replyCount": 0,
+  "likeCount": 43,
+  "quoteCount": 0,
+  "viewCount": 11470,
+  "createdAt": "Tue Dec 22 15:55:29 +0000 2026",
+  "lang": "en",
+  "bookmarkCount": 5,
+  "isReply": false,
+  "conversationId": "2135403864660541561",
+  "isPinned": false,
+  "author": {
+   "type": "user",
+   "userName": "ffdataroma",
+   "url": "https://x.com/ffdataroma",
+   "twitterUrl": "https://twitter.com/ffdataroma",
+   "id": "1673448826340798465",
+   "name": "Dataroma",
+   "isVerified": false,
+   "isBlueVerified": true,
+   "profilePicture": "https://pbs.twimg.com/profile_images/1902843108536020992/aYxAUHTw_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/1673448826340798465/1789675479",
+   "description": "Using data-driven analysis to help you win $$$ and fantasy football | Join my Substack to get all my written content via email + player rankings and more \u2b07\ufe0f",
+   "location": "",
+   "followers": 22110,
+   "following": 429,
+   "protected": false,
+   "status": "",
+   "canDm": true,
+   "canMediaTag": true,
+   "createdAt": "Mon Jun 26 21:51:16 +0000 2023",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "beacons.ai/ffdataroma",
+       "expanded_url": "https://beacons.ai/ffdataroma",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/4QmVXjPECs"
+      }
+     ]
+    }
+   },
+   "fastFollowersCount": 0,
+   "favouritesCount": 6795,
+   "hasCustomTimelines": false,
+   "isTranslator": false,
+   "mediaCount": 854,
+   "statusesCount": 10984,
+   "affiliatesHighlightedLabel": {
+    "label": {
+     "badge": {
+      "url": "https://pbs.twimg.com/profile_images/2008631587919872001/CY-7MMLV_bigger.jpg"
+     },
+     "description": "Sleeper",
+     "url": {
+      "url": "https://twitter.com/SleeperHQ",
+      "urlType": "DeepLink",
+      "url_type": "DeepLink"
+     },
+     "userLabelDisplayType": "Badge",
+     "userLabelType": "BusinessLabel",
+     "user_label_type": "BusinessLabel",
+     "user_label_display_type": "Badge"
+    }
+   },
+   "possiblySensitive": false,
+   "pinnedTweetIds": [
+    "2137148271839887788"
+   ],
+   "professional": {
+    "category": [],
+    "professional_type": "Creator",
+    "rest_id": "1689775700130095228"
+   }
+  },
+  "extendedEntities": {},
+  "card": {},
+  "place": {},
+  "entities": {
+   "hashtags": [],
+   "symbols": [],
+   "urls": [],
+   "user_mentions": [
+    {
+     "id_str": "1512168033011306496",
+     "indices": [
+      42,
+      57
+     ],
+     "name": "Fantasy Points Data",
+     "screen_name": "FantasyPtsData"
+    }
+   ]
+  },
+  "isRetweet": false,
+  "isQuote": false,
+  "media": [],
+  "videos": [],
+  "isConversationControlled": false
+ },
+ {
+  "type": "tweet",
+  "id": "2135403805663436968",
+  "url": "https://x.com/ffdataroma/status/2135403805663436968",
+  "twitterUrl": "https://twitter.com/ffdataroma/status/2135403805663436968",
+  "text": "If Amon-Ra misses time, we have a good chance to see Jameson Williams explode these last couple weeks. \n\nSee below his (and Laporta's) splits with Amon-Ra ON and OFF the field since 2024, per @FantasyPtsData:\n\nARSB ON\n+ Laporta: 0.19 TPRR, 1.75 YPRR\n+ Jamo: 0.18 TPRR, 1.94 YPRR\n\nARSB OFF\n+ Laporta: 0.26 TPRR, 1.93 YPRR\n+ Jamo: 0.32 TPRR, 3.64 YPRR \ud83d\ude80\n\nThis is a relatively robust ~300 route sample for both Williams and Laporta too. \n\nWilliams' 3.64 YPRR would lead the entire NFL since 2024, while his TPRR would be only 2nd to Puka Nacua",
+  "fullText": "If Amon-Ra misses time, we have a good chance to see Jameson Williams explode these last couple weeks. \n\nSee below his (and Laporta's) splits with Amon-Ra ON and OFF the field since 2024, per @FantasyPtsData:\n\nARSB ON\n+ Laporta: 0.19 TPRR, 1.75 YPRR\n+ Jamo: 0.18 TPRR, 1.94 YPRR",
+  "source": "",
+  "retweetCount": 4,
+  "replyCount": 2,
+  "likeCount": 35,
+  "quoteCount": 0,
+  "viewCount": 9488,
+  "createdAt": "Tue Dec 22 15:55:15 +0000 2026",
+  "lang": "en",
+  "bookmarkCount": 6,
+  "isReply": false,
+  "conversationId": "2135403805663436968",
+  "isPinned": false,
+  "author": {
+   "type": "user",
+   "userName": "ffdataroma",
+   "url": "https://x.com/ffdataroma",
+   "twitterUrl": "https://twitter.com/ffdataroma",
+   "id": "1673448826340798465",
+   "name": "Dataroma",
+   "isVerified": false,
+   "isBlueVerified": true,
+   "profilePicture": "https://pbs.twimg.com/profile_images/1902843108536020992/aYxAUHTw_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/1673448826340798465/1789675479",
+   "description": "Using data-driven analysis to help you win $$$ and fantasy football | Join my Substack to get all my written content via email + player rankings and more \u2b07\ufe0f",
+   "location": "",
+   "followers": 22110,
+   "following": 429,
+   "protected": false,
+   "status": "",
+   "canDm": true,
+   "canMediaTag": true,
+   "createdAt": "Mon Jun 26 21:51:16 +0000 2023",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "beacons.ai/ffdataroma",
+       "expanded_url": "https://beacons.ai/ffdataroma",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/4QmVXjPECs"
+      }
+     ]
+    }
+   },
+   "fastFollowersCount": 0,
+   "favouritesCount": 6795,
+   "hasCustomTimelines": false,
+   "isTranslator": false,
+   "mediaCount": 854,
+   "statusesCount": 10984,
+   "affiliatesHighlightedLabel": {
+    "label": {
+     "badge": {
+      "url": "https://pbs.twimg.com/profile_images/2008631587919872001/CY-7MMLV_bigger.jpg"
+     },
+     "description": "Sleeper",
+     "url": {
+      "url": "https://twitter.com/SleeperHQ",
+      "urlType": "DeepLink",
+      "url_type": "DeepLink"
+     },
+     "userLabelDisplayType": "Badge",
+     "userLabelType": "BusinessLabel",
+     "user_label_type": "BusinessLabel",
+     "user_label_display_type": "Badge"
+    }
+   },
+   "possiblySensitive": false,
+   "pinnedTweetIds": [
+    "2137148271839887788"
+   ],
+   "professional": {
+    "category": [],
+    "professional_type": "Creator",
+    "rest_id": "1689775700130095228"
+   }
+  },
+  "extendedEntities": {},
+  "card": {},
+  "place": {},
+  "entities": {
+   "hashtags": [],
+   "symbols": [],
+   "urls": [],
+   "user_mentions": [
+    {
+     "id_str": "1512168033011306496",
+     "indices": [
+      192,
+      207
+     ],
+     "name": "Fantasy Points Data",
+     "screen_name": "FantasyPtsData"
+    }
+   ]
+  },
+  "isRetweet": false,
+  "isQuote": false,
+  "media": [],
+  "videos": [],
+  "isConversationControlled": false
+ },
+ {
+  "type": "tweet",
+  "id": "2137158888021778777",
+  "url": "https://x.com/ffdataroma/status/2137158888021778777",
+  "twitterUrl": "https://twitter.com/ffdataroma/status/2137158888021778777",
+  "text": "Week 16: Players that you should FADE\n\n\u2b07\ufe0f\ud83e\uddf5",
+  "fullText": "Week 16: Players that you should FADE\n\n\u2b07\ufe0f\ud83e\uddf5",
+  "source": "",
+  "retweetCount": 2,
+  "replyCount": 3,
+  "likeCount": 21,
+  "quoteCount": 0,
+  "viewCount": 21175,
+  "createdAt": "Sun Dec 27 12:09:20 +0000 2026",
+  "lang": "en",
+  "bookmarkCount": 7,
+  "isReply": false,
+  "conversationId": "2137158888021778777",
+  "isPinned": false,
+  "author": {
+   "type": "user",
+   "userName": "ffdataroma",
+   "url": "https://x.com/ffdataroma",
+   "twitterUrl": "https://twitter.com/ffdataroma",
+   "id": "1673448826340798465",
+   "name": "Dataroma",
+   "isVerified": false,
+   "isBlueVerified": true,
+   "profilePicture": "https://pbs.twimg.com/profile_images/1902843108536020992/aYxAUHTw_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/1673448826340798465/1789675479",
+   "description": "Using data-driven analysis to help you win $$$ and fantasy football | Join my Substack to get all my written content via email + player rankings and more \u2b07\ufe0f",
+   "location": "",
+   "followers": 22110,
+   "following": 429,
+   "protected": false,
+   "status": "",
+   "canDm": true,
+   "canMediaTag": true,
+   "createdAt": "Mon Jun 26 21:51:16 +0000 2023",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "beacons.ai/ffdataroma",
+       "expanded_url": "https://beacons.ai/ffdataroma",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/4QmVXjPECs"
+      }
+     ]
+    }
+   },
+   "fastFollowersCount": 0,
+   "favouritesCount": 6795,
+   "hasCustomTimelines": false,
+   "isTranslator": false,
+   "mediaCount": 854,
+   "statusesCount": 10984,
+   "affiliatesHighlightedLabel": {
+    "label": {
+     "badge": {
+      "url": "https://pbs.twimg.com/profile_images/2008631587919872001/CY-7MMLV_bigger.jpg"
+     },
+     "description": "Sleeper",
+     "url": {
+      "url": "https://twitter.com/SleeperHQ",
+      "urlType": "DeepLink",
+      "url_type": "DeepLink"
+     },
+     "userLabelDisplayType": "Badge",
+     "userLabelType": "BusinessLabel",
+     "user_label_type": "BusinessLabel",
+     "user_label_display_type": "Badge"
+    }
+   },
+   "possiblySensitive": false,
+   "pinnedTweetIds": [
+    "2137148271839887788"
+   ],
+   "professional": {
+    "category": [],
+    "professional_type": "Creator",
+    "rest_id": "1689775700130095228"
+   }
+  },
+  "extendedEntities": {},
+  "card": {},
+  "place": {},
+  "entities": {},
+  "isRetweet": false,
+  "isQuote": false,
+  "media": [],
+  "videos": [],
+  "isConversationControlled": false
+ },
+ {
+  "type": "tweet",
+  "id": "2137158892446474472",
+  "url": "https://x.com/ffdataroma/status/2137158892446474472",
+  "twitterUrl": "https://twitter.com/ffdataroma/status/2137158892446474472",
+  "text": "Xavier Restrepo\n\nRestrepo has been a relatively solid target-earner when on the field this year with a 0.23 TPRR, but that figure looks much less impressive when factoring in his minuscule 3.0 aDOT. IMO, the massive price rise here without Carnell Tate is misguided across the entire Titans offense, and most particularly for Restrepo. I think this offense could struggle without Tate as they did following his exit last week (sub-4 ANY/A).\n\nCoverage-wise, the Raiders will likely run a lot of single-high and Cover 3 in particular, top 7 rates of both since Week 6 per @FantasyPtsData. Restrepo has struggled pretty notably against both of these, and while it is a small sample, it makes sense that the slot-heavy receiver struggles to earn volume when the MOF is closed off. Restrepo dips from 0.23\u21920.17 TPRR when facing single-high, and just 0.13 TPRR against Cover 3.\n\nI think we see the Titans go run-heavy without Tate, and I think the whole passing game is frankly being overrated in his absence, despite the theoretically softer matchup. I want to fade Restrepo in particular given that, as he has struggled to earn playing time in Tennessee for most of the year even with some injuries.\n\nThe Play: Under 52.5 rec yards, DFS fade at high ownership",
+  "fullText": "Xavier Restrepo\n\nRestrepo has been a relatively solid target-earner when on the field this year with a 0.23 TPRR, but that figure looks much less impressive when factoring in his minuscule 3.0 aDOT. IMO, the massive price rise here without Carnell Tate is misguided across the",
+  "source": "",
+  "retweetCount": 0,
+  "replyCount": 1,
+  "likeCount": 12,
+  "quoteCount": 0,
+  "viewCount": 6773,
+  "createdAt": "Sun Dec 27 12:09:21 +0000 2026",
+  "lang": "en",
+  "bookmarkCount": 2,
+  "isReply": true,
+  "inReplyToId": "2137158890416374141",
+  "conversationId": "2137158888021778777",
+  "inReplyToUserId": "1673448826340798465",
+  "inReplyToUsername": "ffdataroma",
+  "isPinned": false,
+  "author": {
+   "type": "user",
+   "userName": "ffdataroma",
+   "url": "https://x.com/ffdataroma",
+   "twitterUrl": "https://twitter.com/ffdataroma",
+   "id": "1673448826340798465",
+   "name": "Dataroma",
+   "isVerified": false,
+   "isBlueVerified": true,
+   "profilePicture": "https://pbs.twimg.com/profile_images/1902843108536020992/aYxAUHTw_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/1673448826340798465/1789675479",
+   "description": "Using data-driven analysis to help you win $$$ and fantasy football | Join my Substack to get all my written content via email + player rankings and more \u2b07\ufe0f",
+   "location": "",
+   "followers": 22110,
+   "following": 429,
+   "protected": false,
+   "status": "",
+   "canDm": true,
+   "canMediaTag": true,
+   "createdAt": "Mon Jun 26 21:51:16 +0000 2023",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "beacons.ai/ffdataroma",
+       "expanded_url": "https://beacons.ai/ffdataroma",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/4QmVXjPECs"
+      }
+     ]
+    }
+   },
+   "fastFollowersCount": 0,
+   "favouritesCount": 6795,
+   "hasCustomTimelines": false,
+   "isTranslator": false,
+   "mediaCount": 854,
+   "statusesCount": 10984,
+   "affiliatesHighlightedLabel": {
+    "label": {
+     "badge": {
+      "url": "https://pbs.twimg.com/profile_images/2008631587919872001/CY-7MMLV_bigger.jpg"
+     },
+     "description": "Sleeper",
+     "url": {
+      "url": "https://twitter.com/SleeperHQ",
+      "urlType": "DeepLink",
+      "url_type": "DeepLink"
+     },
+     "userLabelDisplayType": "Badge",
+     "userLabelType": "BusinessLabel",
+     "user_label_type": "BusinessLabel",
+     "user_label_display_type": "Badge"
+    }
+   },
+   "possiblySensitive": false,
+   "pinnedTweetIds": [
+    "2137148271839887788"
+   ],
+   "professional": {
+    "category": [],
+    "professional_type": "Creator",
+    "rest_id": "1689775700130095228"
+   }
+  },
+  "extendedEntities": {},
+  "card": {},
+  "place": {},
+  "entities": {
+   "hashtags": [],
+   "symbols": [],
+   "urls": [],
+   "user_mentions": [
+    {
+     "id_str": "1512168033011306496",
+     "indices": [
+      570,
+      585
+     ],
+     "name": "Fantasy Points Data",
+     "screen_name": "FantasyPtsData"
+    }
+   ]
+  },
+  "isRetweet": false,
+  "isQuote": false,
+  "media": [],
+  "videos": [],
+  "isConversationControlled": false
+ },
+ {
+  "type": "tweet",
+  "id": "2137158894010908965",
+  "url": "https://x.com/ffdataroma/status/2137158894010908965",
+  "twitterUrl": "https://twitter.com/ffdataroma/status/2137158894010908965",
+  "text": "If you want to read through the rest of the \"fades\" for Week 16 (guys who I expect to underperform expectations), click here:\nhttps://t.co/73hL3Batkk\n\nIf you want these articles consistently sent to your email, subscribe to my Substack here: https://t.co/uynfPbFQIj",
+  "fullText": "If you want to read through the rest of the \"fades\" for Week 16 (guys who I expect to underperform expectations), click here:\nhttps://t.co/73hL3Batkk\n\nIf you want these articles consistently sent to your email, subscribe to my Substack here: https://t.co/uynfPbFQIj",
+  "source": "",
+  "retweetCount": 0,
+  "replyCount": 0,
+  "likeCount": 0,
+  "quoteCount": 0,
+  "viewCount": 4343,
+  "createdAt": "Sun Dec 27 12:09:21 +0000 2026",
+  "lang": "en",
+  "bookmarkCount": 0,
+  "isReply": true,
+  "inReplyToId": "2137158892446474472",
+  "conversationId": "2137158888021778777",
+  "inReplyToUserId": "1673448826340798465",
+  "inReplyToUsername": "ffdataroma",
+  "possiblySensitive": false,
+  "isPinned": false,
+  "author": {
+   "type": "user",
+   "userName": "ffdataroma",
+   "url": "https://x.com/ffdataroma",
+   "twitterUrl": "https://twitter.com/ffdataroma",
+   "id": "1673448826340798465",
+   "name": "Dataroma",
+   "isVerified": false,
+   "isBlueVerified": true,
+   "profilePicture": "https://pbs.twimg.com/profile_images/1902843108536020992/aYxAUHTw_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/1673448826340798465/1789675479",
+   "description": "Using data-driven analysis to help you win $$$ and fantasy football | Join my Substack to get all my written content via email + player rankings and more \u2b07\ufe0f",
+   "location": "",
+   "followers": 22110,
+   "following": 429,
+   "protected": false,
+   "status": "",
+   "canDm": true,
+   "canMediaTag": true,
+   "createdAt": "Mon Jun 26 21:51:16 +0000 2023",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "beacons.ai/ffdataroma",
+       "expanded_url": "https://beacons.ai/ffdataroma",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/4QmVXjPECs"
+      }
+     ]
+    }
+   },
+   "fastFollowersCount": 0,
+   "favouritesCount": 6795,
+   "hasCustomTimelines": false,
+   "isTranslator": false,
+   "mediaCount": 854,
+   "statusesCount": 10984,
+   "affiliatesHighlightedLabel": {
+    "label": {
+     "badge": {
+      "url": "https://pbs.twimg.com/profile_images/2008631587919872001/CY-7MMLV_bigger.jpg"
+     },
+     "description": "Sleeper",
+     "url": {
+      "url": "https://twitter.com/SleeperHQ",
+      "urlType": "DeepLink",
+      "url_type": "DeepLink"
+     },
+     "userLabelDisplayType": "Badge",
+     "userLabelType": "BusinessLabel",
+     "user_label_type": "BusinessLabel",
+     "user_label_display_type": "Badge"
+    }
+   },
+   "possiblySensitive": false,
+   "pinnedTweetIds": [
+    "2137148271839887788"
+   ],
+   "professional": {
+    "category": [],
+    "professional_type": "Creator",
+    "rest_id": "1689775700130095228"
+   }
+  },
+  "extendedEntities": {},
+  "card": {
+   "rest_id": "https://t.co/73hL3Batkk"
+  },
+  "place": {},
+  "entities": {
+   "urls": [
+    {
+     "display_url": "ffdataroma.substack.com/p/week-16-play\u2026",
+     "expanded_url": "https://ffdataroma.substack.com/p/week-16-players-you-should-fade-157",
+     "indices": [
+      126,
+      149
+     ],
+     "url": "https://t.co/73hL3Batkk"
+    },
+    {
+     "display_url": "ffdataroma.substack.com/subscribe",
+     "expanded_url": "https://ffdataroma.substack.com/subscribe",
+     "indices": [
+      242,
+      265
+     ],
+     "url": "https://t.co/uynfPbFQIj"
+    }
+   ]
+  },
+  "isRetweet": false,
+  "isQuote": false,
   "media": [],
   "videos": [],
   "isConversationControlled": false

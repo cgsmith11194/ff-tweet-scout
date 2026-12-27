@@ -1,0 +1,508 @@
+{
+ "generated_at": "2026-12-27T20:50:43.487581+00:00",
+ "window": {
+  "since": "2026-12-27",
+  "until": "2026-12-28",
+  "days": 0.292
+ },
+ "counts": {
+  "raw": 570,
+  "unique": 103,
+  "kept": 49,
+  "kills": {
+   "out_of_window": 466,
+   "low_score": 50,
+   "retweet": 3,
+   "pure_link": 1
+  }
+ },
+ "note": "Every collected tweet that did not make candidates, with reason. Near-full text kept (2000-char cap) as a corpus for later league-wide analysis; raw Apify datasets also persist ~1 week in the console.",
+ "rejects": [
+  {
+   "id": "2137212400101462295",
+   "url": "https://x.com/GuruFantasyWrld/status/2137212400101462295",
+   "handle": "GuruFantasyWrld",
+   "reason": "low_score(analysis_hype)",
+   "score": 24.8,
+   "likes": 171,
+   "text": "Amon-Ra St. Brown is a warrior.\n\nI\u2019m starting him everywhere unless I have a legit Top-15 option as an alternative.\n\nIf he sits this week \u2013 feel free to blame me.\n\nI will own it."
+  },
+  {
+   "id": "2137269642896826437",
+   "url": "https://x.com/Ihartitz/status/2137269642896826437",
+   "handle": "Ihartitz",
+   "reason": "low_score(analysis_hype)",
+   "score": 23.8,
+   "likes": 343,
+   "text": "Tommy DeVito with *3* net passing yards on 9 dropbacks in the first half https://t.co/XRTBbcREp6"
+  },
+  {
+   "id": "2137261880897097846",
+   "url": "https://x.com/BenjaminSolak/status/2137261880897097846",
+   "handle": "BenjaminSolak",
+   "reason": "low_score(analysis_hype)",
+   "score": 22.6,
+   "likes": 4205,
+   "text": "okay, he can keep the job"
+  },
+  {
+   "id": "2137212481403752716",
+   "url": "https://x.com/Ihartitz/status/2137212481403752716",
+   "handle": "Ihartitz",
+   "reason": "low_score(analysis_hype)",
+   "score": 22.0,
+   "likes": 275,
+   "text": ".@RobLowe Gunnar Helm or Tommy Tremble half-PPR?"
+  },
+  {
+   "id": "2137245541419692258",
+   "url": "https://x.com/SmolaDS/status/2137245541419692258",
+   "handle": "SmolaDS",
+   "reason": "low_score(analysis_hype)",
+   "score": 21.0,
+   "likes": 13,
+   "text": "Per @JayGlazer ...\n\nReiterates that Amon-Ra St. Brown is pushing to play but that a decision is coming tomorrow.\n\nJeremiyah Love expected to get about half the snaps today."
+  },
+  {
+   "id": "2137225059005559111",
+   "url": "https://x.com/Patriots/status/2137225059005559111",
+   "handle": "Patriots",
+   "reason": "low_score(analysis_hype)",
+   "score": 21.0,
+   "likes": 514,
+   "text": "Patriots inactives for NE vs. NYJ. https://t.co/Zg4Z1hjd5V"
+  },
+  {
+   "id": "2137288829061238896",
+   "url": "https://x.com/UnderdogNFL/status/2137288829061238896",
+   "handle": "UnderdogNFL",
+   "reason": "low_score(analysis_hype)",
+   "score": 20.6,
+   "likes": 253,
+   "text": "Lineup alert: Drew Allar enters game in place of Will Howard (cheeks) on Sunday."
+  },
+  {
+   "id": "2137258518407454795",
+   "url": "https://x.com/Ihartitz/status/2137258518407454795",
+   "handle": "Ihartitz",
+   "reason": "low_score(analysis_hype)",
+   "score": 20.3,
+   "likes": 1123,
+   "text": "If you aren't sleeping in your car for months to remind yourself what desperation feels like, you aren't trying hard enough"
+  },
+  {
+   "id": "2137256544232521767",
+   "url": "https://x.com/UnderdogNFL/status/2137256544232521767",
+   "handle": "UnderdogNFL",
+   "reason": "low_score(analysis_hype)",
+   "score": 20.3,
+   "likes": 165,
+   "text": "Status alert: Geno Smith (leg) headed to locker room Sunday."
+  },
+  {
+   "id": "2137278345461006599",
+   "url": "https://x.com/UnderdogNFL/status/2137278345461006599",
+   "handle": "UnderdogNFL",
+   "reason": "low_score(analysis_hype)",
+   "score": 19.8,
+   "likes": 145,
+   "text": "Status alert: Garrett Wilson (hand) has returned to Sunday's game."
+  },
+  {
+   "id": "2137275537722618121",
+   "url": "https://x.com/UnderdogNFL/status/2137275537722618121",
+   "handle": "UnderdogNFL",
+   "reason": "low_score(analysis_hype)",
+   "score": 19.8,
+   "likes": 142,
+   "text": "Status alert: Garrett Wilson (hand) headed to medical tent Sunday."
+  },
+  {
+   "id": "2137264636911399409",
+   "url": "https://x.com/UnderdogNFL/status/2137264636911399409",
+   "handle": "UnderdogNFL",
+   "reason": "low_score(analysis_hype)",
+   "score": 19.5,
+   "likes": 97,
+   "text": "Status alert: Audric Estime headed to medical tent Sunday."
+  },
+  {
+   "id": "2137273745257476526",
+   "url": "https://x.com/UnderdogNFL/status/2137273745257476526",
+   "handle": "UnderdogNFL",
+   "reason": "low_score(analysis_hype)",
+   "score": 19.4,
+   "likes": 72,
+   "text": "Status alert: Geno Smith (knee) won't return Sunday."
+  },
+  {
+   "id": "2137224893636952068",
+   "url": "https://x.com/jeffzrebiec/status/2137224893636952068",
+   "handle": "jeffzrebiec",
+   "reason": "low_score(analysis_hype)",
+   "score": 19.4,
+   "likes": 126,
+   "text": "Ravens inactives\nRB Adam Randall\nG/T Emery Jones Jr. \nNT John Jenkins\nDT Aeneas Peebles\nCB Nate Wiggins (concussion)\nCB Keyon Martin (concussion)\nS Jaylinn Hawkins (back)\n......................\nS Kyle Hamilton (groin) and CB Marlon Humphrey (concussion) are officially ACTIVE"
+  },
+  {
+   "id": "2137266715910091153",
+   "url": "https://x.com/UnderdogNFL/status/2137266715910091153",
+   "handle": "UnderdogNFL",
+   "reason": "low_score(analysis_hype)",
+   "score": 19.3,
+   "likes": 88,
+   "text": "Status alert: Audric Estime has returned to Sunday's game."
+  },
+  {
+   "id": "2137217853015089448",
+   "url": "https://x.com/CoopAFiasco/status/2137217853015089448",
+   "handle": "CoopAFiasco",
+   "reason": "low_score(analysis_hype)",
+   "score": 18.9,
+   "likes": 2,
+   "text": "Fantasy Football Week 16 Start/Sit, Best Bets &amp; DFS Picks &amp; NFL Inactives https://t.co/1i3q9boiBN"
+  },
+  {
+   "id": "2137285227622154317",
+   "url": "https://x.com/UnderdogNFL/status/2137285227622154317",
+   "handle": "UnderdogNFL",
+   "reason": "low_score(analysis_hype)",
+   "score": 18.9,
+   "likes": 104,
+   "text": "Lineup alert: Behren Morton enters game in place of Tommy DeVito on Sunday."
+  },
+  {
+   "id": "2137225453001744870",
+   "url": "https://x.com/GuruFantasyWrld/status/2137225453001744870",
+   "handle": "GuruFantasyWrld",
+   "reason": "low_score(analysis_hype)",
+   "score": 18.5,
+   "likes": 114,
+   "text": "ARSB seems like exactly the kind of dude to tell you he has a broken rib \u2013  just to make sure he gets the recognition for playing through it.\n\nLike when he listed every WR drafted before him.\n\nHe wants you to know EXACTLY how awesome he is \u2013 you better believe that."
+  },
+  {
+   "id": "2137224627076129201",
+   "url": "https://x.com/Ravens/status/2137224627076129201",
+   "handle": "Ravens",
+   "reason": "low_score(analysis_hype)",
+   "score": 18.5,
+   "likes": 334,
+   "text": "Inactives vs. Browns https://t.co/BBS3kybTj1"
+  },
+  {
+   "id": "2137269038057427316",
+   "url": "https://x.com/BenjaminSolak/status/2137269038057427316",
+   "handle": "BenjaminSolak",
+   "reason": "low_score(analysis_hype)",
+   "score": 18.3,
+   "likes": 369,
+   "text": "Spencer Rattler is a full year younger than Tyler Shough"
+  },
+  {
+   "id": "2137288490069135676",
+   "url": "https://x.com/UnderdogNFL/status/2137288490069135676",
+   "handle": "UnderdogNFL",
+   "reason": "low_score(analysis_hype)",
+   "score": 17.8,
+   "likes": 36,
+   "text": "Status alert: Denzel Boston (abdomen) headed to medical tent Sunday."
+  },
+  {
+   "id": "2137238678389018693",
+   "url": "https://x.com/CoopAFiasco/status/2137238678389018693",
+   "handle": "CoopAFiasco",
+   "reason": "low_score(analysis_hype)",
+   "score": 17.7,
+   "likes": 9,
+   "text": "Just did my final update to tight end rankings for Week 16. So, if you are wondering where I fall on Kyle Pitts, Juwan Johnson, Tommy Tremble, and Gunnar Helm, check this article out.\n\nGood luck and happy holidays!\n\nhttps://t.co/CNkA4WYcez"
+  },
+  {
+   "id": "2137288895427465237",
+   "url": "https://x.com/UnderdogNFL/status/2137288895427465237",
+   "handle": "UnderdogNFL",
+   "reason": "low_score(analysis_hype)",
+   "score": 16.9,
+   "likes": 22,
+   "text": "Status alert: Denzel Boston (abdomen) has returned to Sunday's game."
+  },
+  {
+   "id": "2137284473976758447",
+   "url": "https://x.com/LombardiHimself/status/2137284473976758447",
+   "handle": "LombardiHimself",
+   "reason": "low_score(analysis_hype)",
+   "score": 16.7,
+   "likes": 202,
+   "text": "49ers returners. Jacob Cowing is active again https://t.co/2LKAeOBEAj"
+  },
+  {
+   "id": "2137275435159302388",
+   "url": "https://x.com/Ihartitz/status/2137275435159302388",
+   "handle": "Ihartitz",
+   "reason": "low_score(analysis_hype)",
+   "score": 16.3,
+   "likes": 120,
+   "text": "Breece Hall and Braelon Allen https://t.co/JNdlj67cWQ"
+  },
+  {
+   "id": "2137260134199861633",
+   "url": "https://x.com/BenjaminSolak/status/2137260134199861633",
+   "handle": "BenjaminSolak",
+   "reason": "low_score(analysis_hype)",
+   "score": 16.1,
+   "likes": 98,
+   "text": "\ud83d\udc0d\ud83d\udc0d\ud83d\udc0d"
+  },
+  {
+   "id": "2137222491583967413",
+   "url": "https://x.com/SmolaDS/status/2137222491583967413",
+   "handle": "SmolaDS",
+   "reason": "low_score(analysis_hype)",
+   "score": 14.0,
+   "likes": 17,
+   "text": "WOOF"
+  },
+  {
+   "id": "2137215891465191916",
+   "url": "https://x.com/SmolaDS/status/2137215891465191916",
+   "handle": "SmolaDS",
+   "reason": "low_score(analysis_hype)",
+   "score": 14.0,
+   "likes": 3,
+   "text": "Updated \u2935\ufe0f"
+  },
+  {
+   "id": "2137231340676227412",
+   "url": "https://x.com/GuruFantasyWrld/status/2137231340676227412",
+   "handle": "GuruFantasyWrld",
+   "reason": "low_score(analysis_hype)",
+   "score": 14.0,
+   "likes": 9,
+   "text": "Never in my wildest dreams did I think this would actually matter https://t.co/0InrrffgEP"
+  },
+  {
+   "id": "2137288126452162844",
+   "url": "https://x.com/Ihartitz/status/2137288126452162844",
+   "handle": "Ihartitz",
+   "reason": "low_score(analysis_hype)",
+   "score": 14.0,
+   "likes": 15,
+   "text": "League winner Audric Estime @LateRoundQB"
+  },
+  {
+   "id": "2137225938706288653",
+   "url": "https://x.com/Savageboston/status/2137225938706288653",
+   "handle": "Savageboston",
+   "reason": "low_score(analysis_hype)",
+   "score": 12.2,
+   "likes": 1303,
+   "text": "Christian Gonzalez is ACTIVE today. https://t.co/wTDPAvOFbJ"
+  },
+  {
+   "id": "2137277240802992349",
+   "url": "https://x.com/nwagoner/status/2137277240802992349",
+   "handle": "nwagoner",
+   "reason": "low_score(analysis_hype)",
+   "score": 10.8,
+   "likes": 86,
+   "text": "#49ers inactives vs. Chiefs: \n\nQB Kurtis Rourke (3rd QB)\nOL Dom Puni (knee)\nWR Mike Evans (Achilles)\nWR Deebo Samuel (shoulder) \nCB Deommodore Lenoir (knee) \nDL Khalid Kareem"
+  },
+  {
+   "id": "2137224553286050025",
+   "url": "https://x.com/DanielOyefusi/status/2137224553286050025",
+   "handle": "DanielOyefusi",
+   "reason": "low_score(analysis_hype)",
+   "score": 8.3,
+   "likes": 113,
+   "text": "Browns RT Tytus Howard is ACTIVE.\n\nWeek 16 inactives:\n\nWR Isaiah Bond\nCB Tyson Campbell\nQB Taylen Green (3QB)\nLB Justin Jefferson\nDT Mike Hall Jr. \nC Parker Brailsford\nDE Derek Barnett"
+  },
+  {
+   "id": "2137277305626243144",
+   "url": "https://x.com/Coach_Yac/status/2137277305626243144",
+   "handle": "Coach_Yac",
+   "reason": "low_score(analysis_hype)",
+   "score": 5.4,
+   "likes": 114,
+   "text": "The 49ers inactives:\n\nMike Evans (Achilles)\nDeebo Samuel (shoulder)\nDeommodore Lenoir (knee)\nDominick Puni (knee)\nKhalid Kareem\nKurtis Rourke https://t.co/Kxf60tohQ4"
+  },
+  {
+   "id": "2137226129580896625",
+   "url": "https://x.com/steelers/status/2137226129580896625",
+   "handle": "steelers",
+   "reason": "low_score(analysis_hype)",
+   "score": 5.1,
+   "likes": 483,
+   "text": "Inactives for #CARvsPIT \u2935\ufe0f @UPMC \n\n\ud83d\udcdd: https://t.co/WDbTO1C8nS https://t.co/YGPB9SC2ea"
+  },
+  {
+   "id": "2137225518596702336",
+   "url": "https://x.com/chargers/status/2137225518596702336",
+   "handle": "chargers",
+   "reason": "low_score(analysis_hype)",
+   "score": 4.9,
+   "likes": 86,
+   "text": "inactives for week 16 at MIA\n\nLB Daiyan Henley\nWR Tre\u2019 Harris\nQB Jake Browning*\nS RJ Mickens\nRB Gregory Desrosiers\nCB Kyu Blu Kelly\nG Alex Harkey\n\n*emergency third QB https://t.co/C4OZwRp77q"
+  },
+  {
+   "id": "2137209315798720839",
+   "url": "https://x.com/jeffzrebiec/status/2137209315798720839",
+   "handle": "jeffzrebiec",
+   "reason": "low_score(analysis_hype)",
+   "score": 4.9,
+   "likes": 77,
+   "text": "Inactives due in an hour. Ravens will have seven scratches. S Jaylinn Hawkins (back) and CB Nate Wiggins (concussion) have already been declared out, so Ravens will need five more inactives."
+  },
+  {
+   "id": "2137279359237214498",
+   "url": "https://x.com/KCChiefs_Matt/status/2137279359237214498",
+   "handle": "KCChiefs_Matt",
+   "reason": "low_score(analysis_hype)",
+   "score": 4.5,
+   "likes": 69,
+   "text": "Here are the 49ers\u2019 inactives for today\u2019s game:\n\nCB Deommodore Lenoir\nWR Mike Evans\nQB Kurtis Rourke\nWR Deebo Samuel\nDL Khalid Kareem\nOL Dominick Puni"
+  },
+  {
+   "id": "2137271153202958496",
+   "url": "https://x.com/Raiders/status/2137271153202958496",
+   "handle": "Raiders",
+   "reason": "low_score(analysis_hype)",
+   "score": 4.3,
+   "likes": 298,
+   "text": "Inactives for #TENvsLV https://t.co/vG7A9EJKO2"
+  },
+  {
+   "id": "2137226482317414546",
+   "url": "https://x.com/josephperson/status/2137226482317414546",
+   "handle": "josephperson",
+   "reason": "low_score(analysis_hype)",
+   "score": 4.2,
+   "likes": 334,
+   "text": "All the Panthers' inactives:\nInjured: Pat Jones, Darren Waller\nThird QB: Haynes King\nScratches: Ikem Ekwonu, Sam Hecht, TeRah Edwards"
+  },
+  {
+   "id": "2137279349141209327",
+   "url": "https://x.com/Chiefs/status/2137279349141209327",
+   "handle": "Chiefs",
+   "reason": "low_score(analysis_hype)",
+   "score": 4.0,
+   "likes": 238,
+   "text": "Our inactives for #SFvsKC \u2935\ufe0f https://t.co/tQITalQHN0"
+  },
+  {
+   "id": "2137225012981445069",
+   "url": "https://x.com/MiamiDolphins/status/2137225012981445069",
+   "handle": "MiamiDolphins",
+   "reason": "low_score(analysis_hype)",
+   "score": 3.6,
+   "likes": 167,
+   "text": "Inactives for #LACvsMIA https://t.co/MEiitkHNvi"
+  },
+  {
+   "id": "2137224493022298381",
+   "url": "https://x.com/Browns/status/2137224493022298381",
+   "handle": "Browns",
+   "reason": "low_score(analysis_hype)",
+   "score": 3.3,
+   "likes": 161,
+   "text": "Our inactives for today's matchup https://t.co/Fqn8Xx6xM7"
+  },
+  {
+   "id": "2137225389315616887",
+   "url": "https://x.com/ByMarkDaniels/status/2137225389315616887",
+   "handle": "ByMarkDaniels",
+   "reason": "low_score(analysis_hype)",
+   "score": 3.1,
+   "likes": 175,
+   "text": "Christian Gonzalez (illness) is active"
+  },
+  {
+   "id": "2137224532213567799",
+   "url": "https://x.com/nyjets/status/2137224532213567799",
+   "handle": "nyjets",
+   "reason": "low_score(analysis_hype)",
+   "score": 3.1,
+   "likes": 142,
+   "text": "Inactives for #NEvsNYJ"
+  },
+  {
+   "id": "2137280148424851487",
+   "url": "https://x.com/LedyardNFLDraft/status/2137280148424851487",
+   "handle": "LedyardNFLDraft",
+   "reason": "low_score(analysis_hype)",
+   "score": 1.7,
+   "likes": 71,
+   "text": "Michael Pittman reminding everyone he is active by doing something dumb"
+  },
+  {
+   "id": "2137289000607969736",
+   "url": "https://x.com/MySportsUpdate/status/2137289000607969736",
+   "handle": "MySportsUpdate",
+   "reason": "low_score(cold_water)",
+   "score": 24.4,
+   "likes": 363,
+   "text": "The #Steelers have benched Will Howard. Drew Allar, who started the season as QB4, is now in the game."
+  },
+  {
+   "id": "2137220941105037667",
+   "url": "https://x.com/Ihartitz/status/2137220941105037667",
+   "handle": "Ihartitz",
+   "reason": "low_score(cold_water)",
+   "score": 22.4,
+   "likes": 1537,
+   "text": "Pretty sure our grandfathers didn't go to war with the Germans so we could only have *2* NFL games in the late afternoon window"
+  },
+  {
+   "id": "2137281485321425275",
+   "url": "https://x.com/Ihartitz/status/2137281485321425275",
+   "handle": "Ihartitz",
+   "reason": "low_score(cold_water)",
+   "score": 22.2,
+   "likes": 505,
+   "text": "Chuba Hubbard could lose 12 fumbles today and I still don't want to hear one peep of negativity from his fantasy managers"
+  },
+  {
+   "id": "2137220825094709443",
+   "url": "https://x.com/GuruFantasyWrld/status/2137220825094709443",
+   "handle": "GuruFantasyWrld",
+   "reason": "low_score(cold_water)",
+   "score": 18.0,
+   "likes": 127,
+   "text": "If Amon-Ra goes off on MNF &amp; you lose because you had him on your bench \u2013 you will never forgive yourself.\n\nSTART YOUR STUDS \u203c\ufe0f"
+  },
+  {
+   "id": "2137201655229591936",
+   "url": "https://x.com/CoopAFiasco/status/2137201655229591936",
+   "handle": "CoopAFiasco",
+   "reason": "pure_link",
+   "score": null,
+   "likes": 4,
+   "text": "https://t.co/1i3q9boiBN"
+  },
+  {
+   "id": "2137226969469395300",
+   "url": "https://x.com/SmolaDS/status/2137226969469395300",
+   "handle": "SmolaDS",
+   "reason": "retweet",
+   "score": null,
+   "likes": 4,
+   "text": "RT @DraftSharks: ACTIVE:\n\nRhamondre Stevenson\nKimani Vidal\nJalen Coker\n\nINACTIVE:\n\nDarren Waller"
+  },
+  {
+   "id": "2137223527174431198",
+   "url": "https://x.com/danorlovsky7/status/2137223527174431198",
+   "handle": "danorlovsky7",
+   "reason": "retweet",
+   "score": null,
+   "likes": 7,
+   "text": "RT @StaplesFootbal1: Staples Football closes the 2026 season as Sports Illustrated\u2019s #17 ranked team in New England. \n\nAn accomplishment fo\u2026"
+  },
+  {
+   "id": "2137184532797497621",
+   "url": "https://x.com/danorlovsky7/status/2137184532797497621",
+   "handle": "danorlovsky7",
+   "reason": "retweet",
+   "score": null,
+   "likes": 211,
+   "text": "RT @TGL: \ud83d\udea8 IT'S OFFICIALLY A TGL MATCH DAY \ud83d\udea8\n\n\ud83d\udccb @commongolf vs @MotorCityGC @ 1pm ET on ESPN\n\ud83d\udccb @JupiterLinksGC vs @WeAreLAGC @ 3pm ET on AB\u2026"
+  }
+ ]
+}
