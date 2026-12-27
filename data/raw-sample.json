@@ -1,196 +1,92 @@
 [
  {
   "type": "tweet",
-  "id": "2137210699881255296",
-  "url": "https://x.com/UnderdogNFL/status/2137210699881255296",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2137210699881255296",
-  "text": "Garafolo: Jesse Minter expected to remain Ravens head coach next season.",
-  "fullText": "Garafolo: Jesse Minter expected to remain Ravens head coach next season.",
+  "id": "2137212481403752716",
+  "url": "https://x.com/Ihartitz/status/2137212481403752716",
+  "twitterUrl": "https://twitter.com/Ihartitz/status/2137212481403752716",
+  "text": ".@RobLowe Gunnar Helm or Tommy Tremble half-PPR?",
+  "fullText": ".@RobLowe Gunnar Helm or Tommy Tremble half-PPR?",
   "source": "",
-  "retweetCount": 12,
-  "replyCount": 19,
-  "likeCount": 99,
-  "quoteCount": 15,
-  "viewCount": 33340,
-  "createdAt": "Sun Dec 27 15:35:12 +0000 2026",
-  "lang": "en",
-  "bookmarkCount": 3,
-  "isReply": false,
-  "conversationId": "2137210699881255296",
-  "isPinned": false,
-  "author": {
-   "type": "user",
-   "userName": "UnderdogNFL",
-   "url": "https://x.com/UnderdogNFL",
-   "twitterUrl": "https://twitter.com/UnderdogNFL",
-   "id": "1449054490062110725",
-   "name": "Underdog NFL",
-   "isVerified": false,
-   "verifiedType": "Business",
-   "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
-   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
-   "location": "",
-   "followers": 442346,
-   "following": 13,
-   "protected": false,
-   "status": "",
-   "canDm": false,
-   "canMediaTag": true,
-   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
-   "entities": {
-    "description": {},
-    "url": {
-     "urls": [
-      {
-       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
-       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
-       "indices": [
-        0,
-        23
-       ],
-       "url": "https://t.co/3wHuxASkII"
-      }
-     ]
-    }
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 10,
-   "hasCustomTimelines": false,
-   "isTranslator": false,
-   "mediaCount": 6982,
-   "statusesCount": 39276,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/2136848224141123585/2vx_91sX_bigger.jpg"
-     },
-     "description": "Underdog",
-     "url": {
-      "url": "https://twitter.com/Underdog",
-      "urlType": "DeepLink",
-      "url_type": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel",
-     "user_label_type": "BusinessLabel",
-     "user_label_display_type": "Badge"
-    }
-   },
-   "possiblySensitive": false,
-   "pinnedTweetIds": [
-    "2137187070968037543"
-   ],
-   "professional": {
-    "category": [],
-    "professional_type": "Business",
-    "rest_id": "2093064754826977383"
-   }
-  },
-  "extendedEntities": {},
-  "card": {},
-  "place": {},
-  "entities": {},
-  "isRetweet": false,
-  "isQuote": false,
-  "media": [],
-  "videos": [],
-  "isConversationControlled": false
- },
- {
-  "type": "tweet",
-  "id": "2137208467173892603",
-  "url": "https://x.com/UnderdogNFL/status/2137208467173892603",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2137208467173892603",
-  "text": "Schefter: Tommy DeVito (chest), Rhamondre Stevenson (knee) will play Week 16.",
-  "fullText": "Schefter: Tommy DeVito (chest), Rhamondre Stevenson (knee) will play Week 16.",
-  "source": "",
-  "retweetCount": 6,
-  "replyCount": 5,
-  "likeCount": 118,
-  "quoteCount": 0,
-  "viewCount": 40335,
-  "createdAt": "Sun Dec 27 15:26:20 +0000 2026",
+  "retweetCount": 2,
+  "replyCount": 10,
+  "likeCount": 61,
+  "quoteCount": 1,
+  "viewCount": 8339,
+  "createdAt": "Sun Dec 27 15:42:17 +0000 2026",
   "lang": "en",
   "bookmarkCount": 2,
   "isReply": false,
-  "conversationId": "2137208467173892603",
+  "conversationId": "2137212481403752716",
   "isPinned": false,
   "author": {
    "type": "user",
-   "userName": "UnderdogNFL",
-   "url": "https://x.com/UnderdogNFL",
-   "twitterUrl": "https://twitter.com/UnderdogNFL",
-   "id": "1449054490062110725",
-   "name": "Underdog NFL",
+   "userName": "Ihartitz",
+   "url": "https://x.com/Ihartitz",
+   "twitterUrl": "https://twitter.com/Ihartitz",
+   "id": "43192090",
+   "name": "Ian Hartitz",
    "isVerified": false,
-   "verifiedType": "Business",
    "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
-   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
-   "location": "",
-   "followers": 442346,
-   "following": 13,
+   "profilePicture": "https://pbs.twimg.com/profile_images/758008372549525504/dNk28IvA_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/43192090/1720906603",
+   "description": "@RotoWire + @OddsJam | Chop wood, carry water | In Jalen Coker we trust | Konata Mumpfield is my favorite player | Great day to be great!",
+   "location": "Columbus, OH",
+   "followers": 240711,
+   "following": 1592,
    "protected": false,
    "status": "",
-   "canDm": false,
+   "canDm": true,
    "canMediaTag": true,
-   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
+   "createdAt": "Thu May 28 20:43:55 +0000 2009",
    "entities": {
     "description": {},
     "url": {
      "urls": [
       {
-       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
-       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
+       "display_url": "youtube.com/@ihartitz?si=H\u2026",
+       "expanded_url": "https://youtube.com/@ihartitz?si=HPB7vuwlNn2CAO87",
        "indices": [
         0,
         23
        ],
-       "url": "https://t.co/3wHuxASkII"
+       "url": "https://t.co/sgF9v0Ib0b"
       }
      ]
     }
    },
    "fastFollowersCount": 0,
-   "favouritesCount": 10,
-   "hasCustomTimelines": false,
+   "favouritesCount": 145436,
+   "hasCustomTimelines": true,
    "isTranslator": false,
-   "mediaCount": 6982,
-   "statusesCount": 39276,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/2136848224141123585/2vx_91sX_bigger.jpg"
-     },
-     "description": "Underdog",
-     "url": {
-      "url": "https://twitter.com/Underdog",
-      "urlType": "DeepLink",
-      "url_type": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel",
-     "user_label_type": "BusinessLabel",
-     "user_label_display_type": "Badge"
-    }
-   },
+   "mediaCount": 19722,
+   "statusesCount": 87728,
+   "affiliatesHighlightedLabel": {},
    "possiblySensitive": false,
    "pinnedTweetIds": [
-    "2137187070968037543"
+    "2124901111584977025"
    ],
    "professional": {
     "category": [],
-    "professional_type": "Business",
-    "rest_id": "2093064754826977383"
+    "professional_type": "Creator",
+    "rest_id": "1643289126379089921"
    }
   },
   "extendedEntities": {},
   "card": {},
   "place": {},
-  "entities": {},
+  "entities": {
+   "user_mentions": [
+    {
+     "id_str": "121626258",
+     "indices": [
+      1,
+      9
+     ],
+     "name": "Rob Lowe",
+     "screen_name": "RobLowe"
+    }
+   ]
+  },
   "isRetweet": false,
   "isQuote": false,
   "media": [],
@@ -199,309 +95,162 @@
  },
  {
   "type": "tweet",
-  "id": "2137192856049639685",
-  "url": "https://x.com/UnderdogNFL/status/2137192856049639685",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2137192856049639685",
-  "text": "Rap: Kyle Monangai suffered MCL sprain; MRI revealed no meniscus damage.",
-  "fullText": "Rap: Kyle Monangai suffered MCL sprain; MRI revealed no meniscus damage.",
+  "id": "2136982548878426524",
+  "url": "https://x.com/Ihartitz/status/2136982548878426524",
+  "twitterUrl": "https://twitter.com/Ihartitz/status/2136982548878426524",
+  "text": "Anthony Richardson with 20+ fantasy points tonight nothing to see here https://t.co/e8agMT72mN",
+  "fullText": "Anthony Richardson with 20+ fantasy points tonight nothing to see here https://t.co/e8agMT72mN",
   "source": "",
-  "retweetCount": 45,
-  "replyCount": 19,
-  "likeCount": 1152,
-  "quoteCount": 20,
-  "viewCount": 99639,
-  "createdAt": "Sun Dec 27 14:24:18 +0000 2026",
+  "retweetCount": 20,
+  "replyCount": 34,
+  "likeCount": 3686,
+  "quoteCount": 4,
+  "viewCount": 165970,
+  "createdAt": "Sun Dec 27 00:28:37 +0000 2026",
   "lang": "en",
-  "bookmarkCount": 19,
+  "bookmarkCount": 38,
   "isReply": false,
-  "conversationId": "2137192856049639685",
-  "isPinned": false,
-  "author": {
-   "type": "user",
-   "userName": "UnderdogNFL",
-   "url": "https://x.com/UnderdogNFL",
-   "twitterUrl": "https://twitter.com/UnderdogNFL",
-   "id": "1449054490062110725",
-   "name": "Underdog NFL",
-   "isVerified": false,
-   "verifiedType": "Business",
-   "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
-   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
-   "location": "",
-   "followers": 442346,
-   "following": 13,
-   "protected": false,
-   "status": "",
-   "canDm": false,
-   "canMediaTag": true,
-   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
-   "entities": {
-    "description": {},
-    "url": {
-     "urls": [
-      {
-       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
-       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
-       "indices": [
-        0,
-        23
-       ],
-       "url": "https://t.co/3wHuxASkII"
-      }
-     ]
-    }
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 10,
-   "hasCustomTimelines": false,
-   "isTranslator": false,
-   "mediaCount": 6982,
-   "statusesCount": 39276,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/2136848224141123585/2vx_91sX_bigger.jpg"
-     },
-     "description": "Underdog",
-     "url": {
-      "url": "https://twitter.com/Underdog",
-      "urlType": "DeepLink",
-      "url_type": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel",
-     "user_label_type": "BusinessLabel",
-     "user_label_display_type": "Badge"
-    }
-   },
-   "possiblySensitive": false,
-   "pinnedTweetIds": [
-    "2137187070968037543"
-   ],
-   "professional": {
-    "category": [],
-    "professional_type": "Business",
-    "rest_id": "2093064754826977383"
-   }
-  },
-  "extendedEntities": {},
-  "card": {},
-  "place": {},
-  "entities": {},
-  "isRetweet": false,
-  "isQuote": false,
-  "media": [],
-  "videos": [],
-  "isConversationControlled": false
- },
- {
-  "type": "tweet",
-  "id": "2137190732737716565",
-  "url": "https://x.com/UnderdogNFL/status/2137190732737716565",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2137190732737716565",
-  "text": "Rap: Chase Brown (ankle) expected to play Week 17.\n\nBrown was inactive in Week 16. https://t.co/HBUCG1Fue4",
-  "fullText": "Rap: Chase Brown (ankle) expected to play Week 17.\n\nBrown was inactive in Week 16. https://t.co/HBUCG1Fue4",
-  "source": "",
-  "retweetCount": 4,
-  "replyCount": 71,
-  "likeCount": 214,
-  "quoteCount": 15,
-  "viewCount": 92617,
-  "createdAt": "Sun Dec 27 14:15:52 +0000 2026",
-  "lang": "en",
-  "bookmarkCount": 10,
-  "isReply": false,
-  "conversationId": "2137190732737716565",
+  "conversationId": "2136982548878426524",
   "possiblySensitive": false,
   "isPinned": false,
   "author": {
    "type": "user",
-   "userName": "UnderdogNFL",
-   "url": "https://x.com/UnderdogNFL",
-   "twitterUrl": "https://twitter.com/UnderdogNFL",
-   "id": "1449054490062110725",
-   "name": "Underdog NFL",
+   "userName": "Ihartitz",
+   "url": "https://x.com/Ihartitz",
+   "twitterUrl": "https://twitter.com/Ihartitz",
+   "id": "43192090",
+   "name": "Ian Hartitz",
    "isVerified": false,
-   "verifiedType": "Business",
    "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
-   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
-   "location": "",
-   "followers": 442346,
-   "following": 13,
+   "profilePicture": "https://pbs.twimg.com/profile_images/758008372549525504/dNk28IvA_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/43192090/1720906603",
+   "description": "@RotoWire + @OddsJam | Chop wood, carry water | In Jalen Coker we trust | Konata Mumpfield is my favorite player | Great day to be great!",
+   "location": "Columbus, OH",
+   "followers": 240711,
+   "following": 1592,
    "protected": false,
    "status": "",
-   "canDm": false,
+   "canDm": true,
    "canMediaTag": true,
-   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
+   "createdAt": "Thu May 28 20:43:55 +0000 2009",
    "entities": {
     "description": {},
     "url": {
      "urls": [
       {
-       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
-       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
+       "display_url": "youtube.com/@ihartitz?si=H\u2026",
+       "expanded_url": "https://youtube.com/@ihartitz?si=HPB7vuwlNn2CAO87",
        "indices": [
         0,
         23
        ],
-       "url": "https://t.co/3wHuxASkII"
+       "url": "https://t.co/sgF9v0Ib0b"
       }
      ]
     }
    },
    "fastFollowersCount": 0,
-   "favouritesCount": 10,
-   "hasCustomTimelines": false,
+   "favouritesCount": 145436,
+   "hasCustomTimelines": true,
    "isTranslator": false,
-   "mediaCount": 6982,
-   "statusesCount": 39276,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/2136848224141123585/2vx_91sX_bigger.jpg"
-     },
-     "description": "Underdog",
-     "url": {
-      "url": "https://twitter.com/Underdog",
-      "urlType": "DeepLink",
-      "url_type": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel",
-     "user_label_type": "BusinessLabel",
-     "user_label_display_type": "Badge"
-    }
-   },
+   "mediaCount": 19722,
+   "statusesCount": 87728,
+   "affiliatesHighlightedLabel": {},
    "possiblySensitive": false,
    "pinnedTweetIds": [
-    "2137187070968037543"
+    "2124901111584977025"
    ],
    "professional": {
     "category": [],
-    "professional_type": "Business",
-    "rest_id": "2093064754826977383"
+    "professional_type": "Creator",
+    "rest_id": "1643289126379089921"
    }
   },
   "extendedEntities": {
    "media": [
     {
-     "allow_download_status": {
-      "allow_download": true
-     },
-     "display_url": "pic.x.com/HBUCG1Fue4",
-     "expanded_url": "https://x.com/UnderdogNFL/status/2137190732737716565/photo/1",
+     "display_url": "pic.x.com/e8agMT72mN",
+     "expanded_url": "https://x.com/Ihartitz/status/2136982548878426524/photo/1",
      "ext_media_availability": {
       "status": "Available"
      },
      "features": {
       "large": {
-       "faces": [
-        {
-         "h": 256,
-         "w": 256,
-         "x": 788,
-         "y": 162
-        }
-       ]
+       "faces": []
       },
       "medium": {
-       "faces": [
-        {
-         "h": 150,
-         "w": 150,
-         "x": 461,
-         "y": 94
-        }
-       ]
+       "faces": []
       },
       "orig": {
-       "faces": [
-        {
-         "h": 512,
-         "w": 512,
-         "x": 1576,
-         "y": 324
-        }
-       ]
+       "faces": []
       },
       "small": {
-       "faces": [
-        {
-         "h": 85,
-         "w": 85,
-         "x": 261,
-         "y": 53
-        }
-       ]
+       "faces": []
       }
      },
-     "id_str": "2137190510208905216",
+     "id_str": "2136982544151142400",
      "indices": [
-      83,
-      106
+      71,
+      94
      ],
-     "media_key": "3_2137190510208905216",
+     "media_key": "3_2136982544151142400",
      "media_results": {
       "result": {
-       "media_key": "3_2137190510208905216"
+       "media_key": "3_2136982544151142400"
       }
      },
-     "media_url_https": "https://pbs.twimg.com/media/HajTchpWcAAz_m1.jpg",
+     "media_url_https": "https://pbs.twimg.com/media/HagWTTtW4AAk7kr.jpg",
      "original_info": {
       "focus_rects": [
        {
-        "h": 2294,
-        "w": 4096,
+        "h": 320,
+        "w": 571,
+        "x": 0,
+        "y": 111
+       },
+       {
+        "h": 431,
+        "w": 431,
         "x": 0,
         "y": 0
        },
        {
-        "h": 2731,
-        "w": 2731,
-        "x": 375,
+        "h": 431,
+        "w": 378,
+        "x": 0,
         "y": 0
        },
        {
-        "h": 2731,
-        "w": 2396,
-        "x": 542,
+        "h": 431,
+        "w": 216,
+        "x": 20,
         "y": 0
        },
        {
-        "h": 2731,
-        "w": 1366,
-        "x": 1057,
-        "y": 0
-       },
-       {
-        "h": 2731,
-        "w": 4096,
+        "h": 431,
+        "w": 571,
         "x": 0,
         "y": 0
        }
       ],
-      "height": 2731,
-      "width": 4096
+      "height": 431,
+      "width": 571
      },
      "sizes": {
       "large": {
-       "h": 1366,
+       "h": 431,
        "resize": "fit",
-       "w": 2048
+       "w": 571
       },
       "medium": {
-       "h": 800,
+       "h": 431,
        "resize": "fit",
-       "w": 1200
+       "w": 571
       },
       "small": {
-       "h": 453,
+       "h": 431,
        "resize": "fit",
-       "w": 680
+       "w": 571
       },
       "thumb": {
        "h": 150,
@@ -510,7 +259,7 @@
       }
      },
      "type": "photo",
-     "url": "https://t.co/HBUCG1Fue4"
+     "url": "https://t.co/e8agMT72mN"
     }
    ]
   },
@@ -519,119 +268,88 @@
   "entities": {
    "media": [
     {
-     "allow_download_status": {
-      "allow_download": true
-     },
-     "display_url": "pic.x.com/HBUCG1Fue4",
-     "expanded_url": "https://x.com/UnderdogNFL/status/2137190732737716565/photo/1",
+     "display_url": "pic.x.com/e8agMT72mN",
+     "expanded_url": "https://x.com/Ihartitz/status/2136982548878426524/photo/1",
      "ext_media_availability": {
       "status": "Available"
      },
      "features": {
       "large": {
-       "faces": [
-        {
-         "h": 256,
-         "w": 256,
-         "x": 788,
-         "y": 162
-        }
-       ]
+       "faces": []
       },
       "medium": {
-       "faces": [
-        {
-         "h": 150,
-         "w": 150,
-         "x": 461,
-         "y": 94
-        }
-       ]
+       "faces": []
       },
       "orig": {
-       "faces": [
-        {
-         "h": 512,
-         "w": 512,
-         "x": 1576,
-         "y": 324
-        }
-       ]
+       "faces": []
       },
       "small": {
-       "faces": [
-        {
-         "h": 85,
-         "w": 85,
-         "x": 261,
-         "y": 53
-        }
-       ]
+       "faces": []
       }
      },
-     "id_str": "2137190510208905216",
+     "id_str": "2136982544151142400",
      "indices": [
-      83,
-      106
+      71,
+      94
      ],
-     "media_key": "3_2137190510208905216",
+     "media_key": "3_2136982544151142400",
      "media_results": {
       "result": {
-       "media_key": "3_2137190510208905216"
+       "media_key": "3_2136982544151142400"
       }
      },
-     "media_url_https": "https://pbs.twimg.com/media/HajTchpWcAAz_m1.jpg",
+     "media_url_https": "https://pbs.twimg.com/media/HagWTTtW4AAk7kr.jpg",
      "original_info": {
       "focus_rects": [
        {
-        "h": 2294,
-        "w": 4096,
+        "h": 320,
+        "w": 571,
+        "x": 0,
+        "y": 111
+       },
+       {
+        "h": 431,
+        "w": 431,
         "x": 0,
         "y": 0
        },
        {
-        "h": 2731,
-        "w": 2731,
-        "x": 375,
+        "h": 431,
+        "w": 378,
+        "x": 0,
         "y": 0
        },
        {
-        "h": 2731,
-        "w": 2396,
-        "x": 542,
+        "h": 431,
+        "w": 216,
+        "x": 20,
         "y": 0
        },
        {
-        "h": 2731,
-        "w": 1366,
-        "x": 1057,
-        "y": 0
-       },
-       {
-        "h": 2731,
-        "w": 4096,
+        "h": 431,
+        "w": 571,
         "x": 0,
         "y": 0
        }
       ],
-      "height": 2731,
-      "width": 4096
+      "height": 431,
+      "width": 571
      },
      "sizes": {
       "large": {
-       "h": 1366,
+       "h": 431,
        "resize": "fit",
-       "w": 2048
+       "w": 571
       },
       "medium": {
-       "h": 800,
+       "h": 431,
        "resize": "fit",
-       "w": 1200
+       "w": 571
       },
       "small": {
-       "h": 453,
+       "h": 431,
        "resize": "fit",
-       "w": 680
+       "w": 571
       },
       "thumb": {
        "h": 150,
@@ -640,653 +358,170 @@
       }
      },
      "type": "photo",
-     "url": "https://t.co/HBUCG1Fue4"
+     "url": "https://t.co/e8agMT72mN"
     }
    ]
   },
   "isRetweet": false,
   "isQuote": false,
   "media": [
-   "https://pbs.twimg.com/media/HajTchpWcAAz_m1.jpg"
+   "https://pbs.twimg.com/media/HagWTTtW4AAk7kr.jpg"
   ],
   "videos": [],
   "isConversationControlled": false
  },
  {
   "type": "tweet",
-  "id": "2137173941969920021",
-  "url": "https://x.com/UnderdogNFL/status/2137173941969920021",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2137173941969920021",
-  "text": "Rap: Penei Sewell needs knee surgery but insists on rehabbing and returning this season.\n\nHe would've already had surgery if not for potential playoff run. https://t.co/Yj5nr5nuZF",
-  "fullText": "Rap: Penei Sewell needs knee surgery but insists on rehabbing and returning this season.\n\nHe would've already had surgery if not for potential playoff run. https://t.co/Yj5nr5nuZF",
+  "id": "2136978509536825557",
+  "url": "https://x.com/Ihartitz/status/2136978509536825557",
+  "twitterUrl": "https://twitter.com/Ihartitz/status/2136978509536825557",
+  "text": "Anthony Richardson is a top-five QB in fun per play",
+  "fullText": "Anthony Richardson is a top-five QB in fun per play",
+  "source": "",
+  "retweetCount": 24,
+  "replyCount": 19,
+  "likeCount": 977,
+  "quoteCount": 0,
+  "viewCount": 29442,
+  "createdAt": "Sun Dec 27 00:12:34 +0000 2026",
+  "lang": "en",
+  "bookmarkCount": 5,
+  "isReply": false,
+  "conversationId": "2136978509536825557",
+  "isPinned": false,
+  "author": {
+   "type": "user",
+   "userName": "Ihartitz",
+   "url": "https://x.com/Ihartitz",
+   "twitterUrl": "https://twitter.com/Ihartitz",
+   "id": "43192090",
+   "name": "Ian Hartitz",
+   "isVerified": false,
+   "isBlueVerified": true,
+   "profilePicture": "https://pbs.twimg.com/profile_images/758008372549525504/dNk28IvA_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/43192090/1720906603",
+   "description": "@RotoWire + @OddsJam | Chop wood, carry water | In Jalen Coker we trust | Konata Mumpfield is my favorite player | Great day to be great!",
+   "location": "Columbus, OH",
+   "followers": 240711,
+   "following": 1592,
+   "protected": false,
+   "status": "",
+   "canDm": true,
+   "canMediaTag": true,
+   "createdAt": "Thu May 28 20:43:55 +0000 2009",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "youtube.com/@ihartitz?si=H\u2026",
+       "expanded_url": "https://youtube.com/@ihartitz?si=HPB7vuwlNn2CAO87",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/sgF9v0Ib0b"
+      }
+     ]
+    }
+   },
+   "fastFollowersCount": 0,
+   "favouritesCount": 145436,
+   "hasCustomTimelines": true,
+   "isTranslator": false,
+   "mediaCount": 19722,
+   "statusesCount": 87728,
+   "affiliatesHighlightedLabel": {},
+   "possiblySensitive": false,
+   "pinnedTweetIds": [
+    "2124901111584977025"
+   ],
+   "professional": {
+    "category": [],
+    "professional_type": "Creator",
+    "rest_id": "1643289126379089921"
+   }
+  },
+  "extendedEntities": {},
+  "card": {},
+  "place": {},
+  "entities": {},
+  "isRetweet": false,
+  "isQuote": false,
+  "media": [],
+  "videos": [],
+  "isConversationControlled": false
+ },
+ {
+  "type": "tweet",
+  "id": "2136976124592927228",
+  "url": "https://x.com/Ihartitz/status/2136976124592927228",
+  "twitterUrl": "https://twitter.com/Ihartitz/status/2136976124592927228",
+  "text": "Bengals DST should literally have 3 touchdowns tonight",
+  "fullText": "Bengals DST should literally have 3 touchdowns tonight",
   "source": "",
   "retweetCount": 6,
   "replyCount": 8,
-  "likeCount": 297,
+  "likeCount": 276,
   "quoteCount": 0,
-  "viewCount": 75906,
-  "createdAt": "Sun Dec 27 13:09:09 +0000 2026",
+  "viewCount": 21795,
+  "createdAt": "Sun Dec 27 00:03:05 +0000 2026",
   "lang": "en",
-  "bookmarkCount": 8,
+  "bookmarkCount": 3,
   "isReply": false,
-  "conversationId": "2137173941969920021",
-  "possiblySensitive": false,
+  "conversationId": "2136976124592927228",
   "isPinned": false,
   "author": {
    "type": "user",
-   "userName": "UnderdogNFL",
-   "url": "https://x.com/UnderdogNFL",
-   "twitterUrl": "https://twitter.com/UnderdogNFL",
-   "id": "1449054490062110725",
-   "name": "Underdog NFL",
+   "userName": "Ihartitz",
+   "url": "https://x.com/Ihartitz",
+   "twitterUrl": "https://twitter.com/Ihartitz",
+   "id": "43192090",
+   "name": "Ian Hartitz",
    "isVerified": false,
-   "verifiedType": "Business",
    "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
-   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
-   "location": "",
-   "followers": 442346,
-   "following": 13,
+   "profilePicture": "https://pbs.twimg.com/profile_images/758008372549525504/dNk28IvA_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/43192090/1720906603",
+   "description": "@RotoWire + @OddsJam | Chop wood, carry water | In Jalen Coker we trust | Konata Mumpfield is my favorite player | Great day to be great!",
+   "location": "Columbus, OH",
+   "followers": 240711,
+   "following": 1592,
    "protected": false,
    "status": "",
-   "canDm": false,
+   "canDm": true,
    "canMediaTag": true,
-   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
+   "createdAt": "Thu May 28 20:43:55 +0000 2009",
    "entities": {
     "description": {},
     "url": {
      "urls": [
       {
-       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
-       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
+       "display_url": "youtube.com/@ihartitz?si=H\u2026",
+       "expanded_url": "https://youtube.com/@ihartitz?si=HPB7vuwlNn2CAO87",
        "indices": [
         0,
         23
        ],
-       "url": "https://t.co/3wHuxASkII"
+       "url": "https://t.co/sgF9v0Ib0b"
       }
      ]
     }
    },
    "fastFollowersCount": 0,
-   "favouritesCount": 10,
-   "hasCustomTimelines": false,
+   "favouritesCount": 145436,
+   "hasCustomTimelines": true,
    "isTranslator": false,
-   "mediaCount": 6982,
-   "statusesCount": 39276,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/2136848224141123585/2vx_91sX_bigger.jpg"
-     },
-     "description": "Underdog",
-     "url": {
-      "url": "https://twitter.com/Underdog",
-      "urlType": "DeepLink",
-      "url_type": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel",
-     "user_label_type": "BusinessLabel",
-     "user_label_display_type": "Badge"
-    }
-   },
+   "mediaCount": 19722,
+   "statusesCount": 87728,
+   "affiliatesHighlightedLabel": {},
    "possiblySensitive": false,
    "pinnedTweetIds": [
-    "2137187070968037543"
+    "2124901111584977025"
    ],
    "professional": {
     "category": [],
-    "professional_type": "Business",
-    "rest_id": "2093064754826977383"
-   }
-  },
-  "extendedEntities": {
-   "media": [
-    {
-     "allow_download_status": {
-      "allow_download": true
-     },
-     "display_url": "pic.x.com/Yj5nr5nuZF",
-     "expanded_url": "https://x.com/UnderdogNFL/status/2137173941969920021/photo/1",
-     "ext_media_availability": {
-      "status": "Available"
-     },
-     "features": {
-      "large": {
-       "faces": [
-        {
-         "h": 88,
-         "w": 88,
-         "x": 1420,
-         "y": 658
-        },
-        {
-         "h": 96,
-         "w": 96,
-         "x": 1766,
-         "y": 788
-        },
-        {
-         "h": 148,
-         "w": 148,
-         "x": 710,
-         "y": 264
-        },
-        {
-         "h": 160,
-         "w": 160,
-         "x": 1208,
-         "y": 346
-        },
-        {
-         "h": 168,
-         "w": 168,
-         "x": 966,
-         "y": 250
-        }
-       ]
-      },
-      "medium": {
-       "faces": [
-        {
-         "h": 51,
-         "w": 51,
-         "x": 832,
-         "y": 385
-        },
-        {
-         "h": 56,
-         "w": 56,
-         "x": 1034,
-         "y": 461
-        },
-        {
-         "h": 86,
-         "w": 86,
-         "x": 416,
-         "y": 154
-        },
-        {
-         "h": 93,
-         "w": 93,
-         "x": 707,
-         "y": 202
-        },
-        {
-         "h": 98,
-         "w": 98,
-         "x": 566,
-         "y": 146
-        }
-       ]
-      },
-      "orig": {
-       "faces": [
-        {
-         "h": 176,
-         "w": 176,
-         "x": 2840,
-         "y": 1316
-        },
-        {
-         "h": 192,
-         "w": 192,
-         "x": 3532,
-         "y": 1576
-        },
-        {
-         "h": 296,
-         "w": 296,
-         "x": 1420,
-         "y": 528
-        },
-        {
-         "h": 320,
-         "w": 320,
-         "x": 2416,
-         "y": 692
-        },
-        {
-         "h": 336,
-         "w": 336,
-         "x": 1932,
-         "y": 500
-        }
-       ]
-      },
-      "small": {
-       "faces": [
-        {
-         "h": 29,
-         "w": 29,
-         "x": 471,
-         "y": 218
-        },
-        {
-         "h": 31,
-         "w": 31,
-         "x": 586,
-         "y": 261
-        },
-        {
-         "h": 49,
-         "w": 49,
-         "x": 235,
-         "y": 87
-        },
-        {
-         "h": 53,
-         "w": 53,
-         "x": 401,
-         "y": 114
-        },
-        {
-         "h": 55,
-         "w": 55,
-         "x": 320,
-         "y": 83
-        }
-       ]
-      }
-     },
-     "id_str": "2137173794716332033",
-     "indices": [
-      156,
-      179
-     ],
-     "media_key": "3_2137173794716332033",
-     "media_results": {
-      "result": {
-       "media_key": "3_2137173794716332033"
-      }
-     },
-     "media_url_https": "https://pbs.twimg.com/media/HajEPjlXMAE8liH.jpg",
-     "original_info": {
-      "focus_rects": [
-       {
-        "h": 2294,
-        "w": 4096,
-        "x": 0,
-        "y": 0
-       },
-       {
-        "h": 2731,
-        "w": 2731,
-        "x": 785,
-        "y": 0
-       },
-       {
-        "h": 2731,
-        "w": 2396,
-        "x": 952,
-        "y": 0
-       },
-       {
-        "h": 2731,
-        "w": 1366,
-        "x": 1467,
-        "y": 0
-       },
-       {
-        "h": 2731,
-        "w": 4096,
-        "x": 0,
-        "y": 0
-       }
-      ],
-      "height": 2731,
-      "width": 4096
-     },
-     "sizes": {
-      "large": {
-       "h": 1366,
-       "resize": "fit",
-       "w": 2048
-      },
-      "medium": {
-       "h": 800,
-       "resize": "fit",
-       "w": 1200
-      },
-      "small": {
-       "h": 453,
-       "resize": "fit",
-       "w": 680
-      },
-      "thumb": {
-       "h": 150,
-       "resize": "crop",
-       "w": 150
-      }
-     },
-     "type": "photo",
-     "url": "https://t.co/Yj5nr5nuZF"
-    }
-   ]
-  },
-  "card": {},
-  "place": {},
-  "entities": {
-   "media": [
-    {
-     "allow_download_status": {
-      "allow_download": true
-     },
-     "display_url": "pic.x.com/Yj5nr5nuZF",
-     "expanded_url": "https://x.com/UnderdogNFL/status/2137173941969920021/photo/1",
-     "ext_media_availability": {
-      "status": "Available"
-     },
-     "features": {
-      "large": {
-       "faces": [
-        {
-         "h": 88,
-         "w": 88,
-         "x": 1420,
-         "y": 658
-        },
-        {
-         "h": 96,
-         "w": 96,
-         "x": 1766,
-         "y": 788
-        },
-        {
-         "h": 148,
-         "w": 148,
-         "x": 710,
-         "y": 264
-        },
-        {
-         "h": 160,
-         "w": 160,
-         "x": 1208,
-         "y": 346
-        },
-        {
-         "h": 168,
-         "w": 168,
-         "x": 966,
-         "y": 250
-        }
-       ]
-      },
-      "medium": {
-       "faces": [
-        {
-         "h": 51,
-         "w": 51,
-         "x": 832,
-         "y": 385
-        },
-        {
-         "h": 56,
-         "w": 56,
-         "x": 1034,
-         "y": 461
-        },
-        {
-         "h": 86,
-         "w": 86,
-         "x": 416,
-         "y": 154
-        },
-        {
-         "h": 93,
-         "w": 93,
-         "x": 707,
-         "y": 202
-        },
-        {
-         "h": 98,
-         "w": 98,
-         "x": 566,
-         "y": 146
-        }
-       ]
-      },
-      "orig": {
-       "faces": [
-        {
-         "h": 176,
-         "w": 176,
-         "x": 2840,
-         "y": 1316
-        },
-        {
-         "h": 192,
-         "w": 192,
-         "x": 3532,
-         "y": 1576
-        },
-        {
-         "h": 296,
-         "w": 296,
-         "x": 1420,
-         "y": 528
-        },
-        {
-         "h": 320,
-         "w": 320,
-         "x": 2416,
-         "y": 692
-        },
-        {
-         "h": 336,
-         "w": 336,
-         "x": 1932,
-         "y": 500
-        }
-       ]
-      },
-      "small": {
-       "faces": [
-        {
-         "h": 29,
-         "w": 29,
-         "x": 471,
-         "y": 218
-        },
-        {
-         "h": 31,
-         "w": 31,
-         "x": 586,
-         "y": 261
-        },
-        {
-         "h": 49,
-         "w": 49,
-         "x": 235,
-         "y": 87
-        },
-        {
-         "h": 53,
-         "w": 53,
-         "x": 401,
-         "y": 114
-        },
-        {
-         "h": 55,
-         "w": 55,
-         "x": 320,
-         "y": 83
-        }
-       ]
-      }
-     },
-     "id_str": "2137173794716332033",
-     "indices": [
-      156,
-      179
-     ],
-     "media_key": "3_2137173794716332033",
-     "media_results": {
-      "result": {
-       "media_key": "3_2137173794716332033"
-      }
-     },
-     "media_url_https": "https://pbs.twimg.com/media/HajEPjlXMAE8liH.jpg",
-     "original_info": {
-      "focus_rects": [
-       {
-        "h": 2294,
-        "w": 4096,
-        "x": 0,
-        "y": 0
-       },
-       {
-        "h": 2731,
-        "w": 2731,
-        "x": 785,
-        "y": 0
-       },
-       {
-        "h": 2731,
-        "w": 2396,
-        "x": 952,
-        "y": 0
-       },
-       {
-        "h": 2731,
-        "w": 1366,
-        "x": 1467,
-        "y": 0
-       },
-       {
-        "h": 2731,
-        "w": 4096,
-        "x": 0,
-        "y": 0
-       }
-      ],
-      "height": 2731,
-      "width": 4096
-     },
-     "sizes": {
-      "large": {
-       "h": 1366,
-       "resize": "fit",
-       "w": 2048
-      },
-      "medium": {
-       "h": 800,
-       "resize": "fit",
-       "w": 1200
-      },
-      "small": {
-       "h": 453,
-       "resize": "fit",
-       "w": 680
-      },
-      "thumb": {
-       "h": 150,
-       "resize": "crop",
-       "w": 150
-      }
-     },
-     "type": "photo",
-     "url": "https://t.co/Yj5nr5nuZF"
-    }
-   ]
-  },
-  "isRetweet": false,
-  "isQuote": false,
-  "media": [
-   "https://pbs.twimg.com/media/HajEPjlXMAE8liH.jpg"
-  ],
-  "videos": [],
-  "isConversationControlled": false
- },
- {
-  "type": "tweet",
-  "id": "2137170845764391402",
-  "url": "https://x.com/UnderdogNFL/status/2137170845764391402",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2137170845764391402",
-  "text": "Schefter: NFL front offices are bracing for one of the most chaotic QB offseasons in recent memory.",
-  "fullText": "Schefter: NFL front offices are bracing for one of the most chaotic QB offseasons in recent memory.",
-  "source": "",
-  "retweetCount": 118,
-  "replyCount": 61,
-  "likeCount": 2969,
-  "quoteCount": 94,
-  "viewCount": 224262,
-  "createdAt": "Sun Dec 27 12:56:51 +0000 2026",
-  "lang": "en",
-  "bookmarkCount": 105,
-  "isReply": false,
-  "conversationId": "2137170845764391402",
-  "isPinned": false,
-  "author": {
-   "type": "user",
-   "userName": "UnderdogNFL",
-   "url": "https://x.com/UnderdogNFL",
-   "twitterUrl": "https://twitter.com/UnderdogNFL",
-   "id": "1449054490062110725",
-   "name": "Underdog NFL",
-   "isVerified": false,
-   "verifiedType": "Business",
-   "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
-   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
-   "location": "",
-   "followers": 442346,
-   "following": 13,
-   "protected": false,
-   "status": "",
-   "canDm": false,
-   "canMediaTag": true,
-   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
-   "entities": {
-    "description": {},
-    "url": {
-     "urls": [
-      {
-       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
-       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
-       "indices": [
-        0,
-        23
-       ],
-       "url": "https://t.co/3wHuxASkII"
-      }
-     ]
-    }
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 10,
-   "hasCustomTimelines": false,
-   "isTranslator": false,
-   "mediaCount": 6982,
-   "statusesCount": 39276,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/2136848224141123585/2vx_91sX_bigger.jpg"
-     },
-     "description": "Underdog",
-     "url": {
-      "url": "https://twitter.com/Underdog",
-      "urlType": "DeepLink",
-      "url_type": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel",
-     "user_label_type": "BusinessLabel",
-     "user_label_display_type": "Badge"
-    }
-   },
-   "possiblySensitive": false,
-   "pinnedTweetIds": [
-    "2137187070968037543"
-   ],
-   "professional": {
-    "category": [],
-    "professional_type": "Business",
-    "rest_id": "2093064754826977383"
+    "professional_type": "Creator",
+    "rest_id": "1643289126379089921"
    }
   },
   "extendedEntities": {},
@@ -1301,102 +536,781 @@
  },
  {
   "type": "tweet",
-  "id": "2137169735917748495",
-  "url": "https://x.com/UnderdogNFL/status/2137169735917748495",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2137169735917748495",
-  "text": "Schefter: Teams waiting to see how Joe Burrow assesses the state of the Bengals and whether his level of urgency changes this offseason. https://t.co/57TYMVLY4e",
-  "fullText": "Schefter: Teams waiting to see how Joe Burrow assesses the state of the Bengals and whether his level of urgency changes this offseason. https://t.co/57TYMVLY4e",
-  "source": "",
-  "retweetCount": 31,
-  "replyCount": 129,
-  "likeCount": 953,
-  "quoteCount": 124,
-  "viewCount": 169973,
-  "createdAt": "Sun Dec 27 12:52:26 +0000 2026",
+  "id": "2136975759889854934",
+  "url": "https://x.com/Ihartitz/status/2136975759889854934",
+  "twitterUrl": "https://twitter.com/Ihartitz/status/2136975759889854934",
+  "text": "RT @JakobSanderson: Why start Anthony Richardson in fantasy when you can just snort cocaine and ride a motorcycle out of a helicopter?",
+  "fullText": "RT @JakobSanderson: Why start Anthony Richardson in fantasy when you can just snort cocaine and ride a motorcycle out of a helicopter?",
+  "source": "Twitter for iPhone",
+  "retweetCount": 29,
+  "replyCount": 19,
+  "likeCount": 1267,
+  "quoteCount": 3,
+  "viewCount": 107945,
+  "createdAt": "Sun Dec 27 00:01:38 +0000 2026",
   "lang": "en",
-  "bookmarkCount": 62,
+  "bookmarkCount": 28,
   "isReply": false,
-  "conversationId": "2137169735917748495",
-  "possiblySensitive": false,
+  "conversationId": "2136975759889854934",
   "isPinned": false,
   "author": {
    "type": "user",
-   "userName": "UnderdogNFL",
-   "url": "https://x.com/UnderdogNFL",
-   "twitterUrl": "https://twitter.com/UnderdogNFL",
-   "id": "1449054490062110725",
-   "name": "Underdog NFL",
+   "userName": "Ihartitz",
+   "url": "https://x.com/Ihartitz",
+   "twitterUrl": "https://twitter.com/Ihartitz",
+   "id": "43192090",
+   "name": "Ian Hartitz",
    "isVerified": false,
-   "verifiedType": "Business",
    "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
-   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
-   "location": "",
-   "followers": 442346,
-   "following": 13,
+   "profilePicture": "https://pbs.twimg.com/profile_images/758008372549525504/dNk28IvA_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/43192090/1720906603",
+   "description": "@RotoWire + @OddsJam | Chop wood, carry water | In Jalen Coker we trust | Konata Mumpfield is my favorite player | Great day to be great!",
+   "location": "Columbus, OH",
+   "followers": 240711,
+   "following": 1592,
    "protected": false,
    "status": "",
-   "canDm": false,
+   "canDm": true,
    "canMediaTag": true,
-   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
+   "createdAt": "Thu May 28 20:43:55 +0000 2009",
    "entities": {
     "description": {},
     "url": {
      "urls": [
       {
-       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
-       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
+       "display_url": "youtube.com/@ihartitz?si=H\u2026",
+       "expanded_url": "https://youtube.com/@ihartitz?si=HPB7vuwlNn2CAO87",
        "indices": [
         0,
         23
        ],
-       "url": "https://t.co/3wHuxASkII"
+       "url": "https://t.co/sgF9v0Ib0b"
       }
      ]
     }
    },
    "fastFollowersCount": 0,
-   "favouritesCount": 10,
-   "hasCustomTimelines": false,
+   "favouritesCount": 145436,
+   "hasCustomTimelines": true,
    "isTranslator": false,
-   "mediaCount": 6982,
-   "statusesCount": 39276,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/2136848224141123585/2vx_91sX_bigger.jpg"
-     },
-     "description": "Underdog",
-     "url": {
-      "url": "https://twitter.com/Underdog",
-      "urlType": "DeepLink",
-      "url_type": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel",
-     "user_label_type": "BusinessLabel",
-     "user_label_display_type": "Badge"
-    }
-   },
+   "mediaCount": 19722,
+   "statusesCount": 87728,
+   "affiliatesHighlightedLabel": {},
    "possiblySensitive": false,
    "pinnedTweetIds": [
-    "2137187070968037543"
+    "2124901111584977025"
    ],
    "professional": {
     "category": [],
-    "professional_type": "Business",
-    "rest_id": "2093064754826977383"
+    "professional_type": "Creator",
+    "rest_id": "1643289126379089921"
+   }
+  },
+  "extendedEntities": {},
+  "card": {},
+  "place": {},
+  "entities": {
+   "user_mentions": [
+    {
+     "id_str": "1302702201601622016",
+     "indices": [
+      3,
+      18
+     ],
+     "name": "Jakob Sanderson",
+     "screen_name": "JakobSanderson"
+    }
+   ]
+  },
+  "isRetweet": true,
+  "retweet": {
+   "type": "tweet",
+   "id": "2136975412320248067",
+   "text": "Why start Anthony Richardson in fantasy when you can just snort cocaine and ride a motorcycle out of a helicopter?",
+   "source": "",
+   "retweetCount": 29,
+   "replyCount": 19,
+   "likeCount": 1267,
+   "quoteCount": 3,
+   "viewCount": 107945,
+   "createdAt": "Sun Dec 27 00:00:16 +0000 2026",
+   "lang": "en",
+   "bookmarkCount": 28,
+   "isPinned": false,
+   "author": {
+    "type": "user",
+    "userName": "JakobSanderson",
+    "url": "https://x.com/JakobSanderson",
+    "twitterUrl": "https://twitter.com/JakobSanderson",
+    "id": "1302702201601622016",
+    "name": "Jakob Sanderson",
+    "isVerified": false,
+    "isBlueVerified": false,
+    "profilePicture": "https://pbs.twimg.com/profile_images/2076723105586958336/WPWAGKOw_normal.jpg",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/1302702201601622016/1762530985",
+    "description": "Thinking About Thinking, Football, & Whatever. What\u2019s so funny about \u262e\ufe0f, \u2665\ufe0f & the means of production? @fantasypts ; @shipchasing ; @TheAthletic ; Long View Pod",
+    "location": "",
+    "followers": 33137,
+    "following": 2087,
+    "protected": false,
+    "status": "",
+    "canDm": true,
+    "canMediaTag": true,
+    "createdAt": "Sun Sep 06 20:16:29 +0000 2020",
+    "entities": {
+     "description": {},
+     "url": {
+      "urls": [
+       {
+        "display_url": "jakobsanderson.substack.com",
+        "expanded_url": "https://jakobsanderson.substack.com/",
+        "indices": [
+         0,
+         23
+        ],
+        "url": "https://t.co/TnSGjknLO0"
+       }
+      ]
+     }
+    },
+    "fastFollowersCount": 0,
+    "favouritesCount": 70923,
+    "hasCustomTimelines": true,
+    "isTranslator": false,
+    "mediaCount": 5378,
+    "statusesCount": 67277,
+    "affiliatesHighlightedLabel": {},
+    "possiblySensitive": false,
+    "pinnedTweetIds": [
+     "2112722553395609842"
+    ]
+   },
+   "extendedEntities": {},
+   "card": {},
+   "place": {},
+   "entities": {}
+  },
+  "isQuote": false,
+  "media": [],
+  "videos": [],
+  "isConversationControlled": false
+ },
+ {
+  "type": "tweet",
+  "id": "2136975631132885073",
+  "url": "https://x.com/Ihartitz/status/2136975631132885073",
+  "twitterUrl": "https://twitter.com/Ihartitz/status/2136975631132885073",
+  "text": "Shane Steichen calling an Anthony Richardson draw immediately after he returned https://t.co/ThEdry1P7R",
+  "fullText": "Shane Steichen calling an Anthony Richardson draw immediately after he returned https://t.co/ThEdry1P7R",
+  "source": "",
+  "retweetCount": 76,
+  "replyCount": 12,
+  "likeCount": 1522,
+  "quoteCount": 3,
+  "viewCount": 148863,
+  "createdAt": "Sun Dec 27 00:01:08 +0000 2026",
+  "lang": "en",
+  "bookmarkCount": 56,
+  "isReply": false,
+  "conversationId": "2136975631132885073",
+  "possiblySensitive": false,
+  "isPinned": false,
+  "author": {
+   "type": "user",
+   "userName": "Ihartitz",
+   "url": "https://x.com/Ihartitz",
+   "twitterUrl": "https://twitter.com/Ihartitz",
+   "id": "43192090",
+   "name": "Ian Hartitz",
+   "isVerified": false,
+   "isBlueVerified": true,
+   "profilePicture": "https://pbs.twimg.com/profile_images/758008372549525504/dNk28IvA_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/43192090/1720906603",
+   "description": "@RotoWire + @OddsJam | Chop wood, carry water | In Jalen Coker we trust | Konata Mumpfield is my favorite player | Great day to be great!",
+   "location": "Columbus, OH",
+   "followers": 240711,
+   "following": 1592,
+   "protected": false,
+   "status": "",
+   "canDm": true,
+   "canMediaTag": true,
+   "createdAt": "Thu May 28 20:43:55 +0000 2009",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "youtube.com/@ihartitz?si=H\u2026",
+       "expanded_url": "https://youtube.com/@ihartitz?si=HPB7vuwlNn2CAO87",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/sgF9v0Ib0b"
+      }
+     ]
+    }
+   },
+   "fastFollowersCount": 0,
+   "favouritesCount": 145436,
+   "hasCustomTimelines": true,
+   "isTranslator": false,
+   "mediaCount": 19722,
+   "statusesCount": 87728,
+   "affiliatesHighlightedLabel": {},
+   "possiblySensitive": false,
+   "pinnedTweetIds": [
+    "2124901111584977025"
+   ],
+   "professional": {
+    "category": [],
+    "professional_type": "Creator",
+    "rest_id": "1643289126379089921"
    }
   },
   "extendedEntities": {
    "media": [
     {
-     "allow_download_status": {
-      "allow_download": true
+     "additional_media_info": {
+      "monetizable": false,
+      "source_user": {
+       "user_results": {
+        "result": {
+         "__typename": "User",
+         "affiliates_highlighted_label": {},
+         "has_graduated_access": true,
+         "id": "VXNlcjo0MzE5MjA5MA==",
+         "is_blue_verified": true,
+         "legacy": {
+          "blocked_by": false,
+          "blocking": false,
+          "can_dm": true,
+          "can_media_tag": true,
+          "created_at": "Thu May 28 20:43:55 +0000 2009",
+          "default_profile": false,
+          "default_profile_image": false,
+          "description": "@RotoWire + @OddsJam | Chop wood, carry water | In Jalen Coker we trust | Konata Mumpfield is my favorite player | Great day to be great!",
+          "entities": {
+           "description": {},
+           "url": {
+            "urls": [
+             {
+              "display_url": "youtube.com/@ihartitz?si=H\u2026",
+              "expanded_url": "https://youtube.com/@ihartitz?si=HPB7vuwlNn2CAO87",
+              "indices": [
+               0,
+               23
+              ],
+              "url": "https://t.co/sgF9v0Ib0b"
+             }
+            ]
+           }
+          },
+          "fast_followers_count": 0,
+          "favourites_count": 145436,
+          "follow_request_sent": false,
+          "followed_by": false,
+          "followers_count": 240711,
+          "following": false,
+          "friends_count": 1592,
+          "has_custom_timelines": true,
+          "is_translator": false,
+          "listed_count": 4169,
+          "location": "Columbus, OH",
+          "media_count": 19722,
+          "muting": false,
+          "name": "Ian Hartitz",
+          "needs_phone_verification": false,
+          "normal_followers_count": 240711,
+          "notifications": false,
+          "pinned_tweet_ids_str": [
+           "2124901111584977025"
+          ],
+          "possibly_sensitive": false,
+          "profile_banner_url": "https://pbs.twimg.com/profile_banners/43192090/1720906603",
+          "profile_image_url_https": "https://pbs.twimg.com/profile_images/758008372549525504/dNk28IvA_normal.jpg",
+          "profile_interstitial_type": "",
+          "protected": false,
+          "screen_name": "Ihartitz",
+          "statuses_count": 87728,
+          "time_zone": "",
+          "translator_type": "none",
+          "url": "https://t.co/sgF9v0Ib0b",
+          "utc_offset": 0,
+          "verified": false,
+          "want_retweets": false,
+          "withheld_description": "",
+          "withheld_scope": ""
+         },
+         "professional": {
+          "category": [],
+          "professional_type": "Creator",
+          "rest_id": "1643289126379089921"
+         },
+         "profile_image_shape": "Circle",
+         "rest_id": "43192090",
+         "super_follow_eligible": false,
+         "super_followed_by": false,
+         "super_following": false,
+         "tipjar_settings": {
+          "is_enabled": true,
+          "venmo_handle": "ian-hartitz"
+         }
+        }
+       }
+      }
      },
-     "display_url": "pic.x.com/57TYMVLY4e",
-     "expanded_url": "https://x.com/UnderdogNFL/status/2137169735917748495/photo/1",
+     "display_url": "pic.x.com/ThEdry1P7R",
+     "expanded_url": "https://x.com/ihartitz/status/1467249729507663879/video/1",
+     "ext_media_availability": {
+      "status": "Available"
+     },
+     "id_str": "1467249696775278600",
+     "indices": [
+      80,
+      103
+     ],
+     "media_key": "7_1467249696775278600",
+     "media_results": {
+      "result": {
+       "media_key": "7_1467249696775278600"
+      }
+     },
+     "media_url_https": "https://pbs.twimg.com/ext_tw_video_thumb/1467249696775278600/pu/img/CV5XrYUqOcZABiVX.jpg",
+     "original_info": {
+      "focus_rects": [],
+      "height": 628,
+      "width": 1122
+     },
+     "sizes": {
+      "large": {
+       "h": 628,
+       "resize": "fit",
+       "w": 1122
+      },
+      "medium": {
+       "h": 628,
+       "resize": "fit",
+       "w": 1122
+      },
+      "small": {
+       "h": 381,
+       "resize": "fit",
+       "w": 680
+      },
+      "thumb": {
+       "h": 150,
+       "resize": "crop",
+       "w": 150
+      }
+     },
+     "source_status_id_str": "1467249729507663879",
+     "source_user_id_str": "43192090",
+     "type": "video",
+     "url": "https://t.co/ThEdry1P7R",
+     "video_info": {
+      "aspect_ratio": [
+       561,
+       314
+      ],
+      "duration_millis": 6264,
+      "variants": [
+       {
+        "content_type": "application/x-mpegURL",
+        "url": "https://video.twimg.com/ext_tw_video/1467249696775278600/pu/pl/JthQH9TIeCRF4c_C.m3u8?tag=12"
+       },
+       {
+        "bitrate": 256000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/ext_tw_video/1467249696775278600/pu/vid/482x270/dVKQmdMuLwy5vkR0.mp4?tag=12"
+       },
+       {
+        "bitrate": 832000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/ext_tw_video/1467249696775278600/pu/vid/642x360/-olTQdP6w-KlMzog.mp4?tag=12"
+       },
+       {
+        "bitrate": 2176000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/ext_tw_video/1467249696775278600/pu/vid/1122x628/gu-vKb5sfhBczXv5.mp4?tag=12"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "card": {
+   "rest_id": "https://t.co/ThEdry1P7R"
+  },
+  "place": {},
+  "entities": {
+   "media": [
+    {
+     "additional_media_info": {
+      "monetizable": false,
+      "source_user": {
+       "user_results": {
+        "result": {
+         "__typename": "User",
+         "affiliates_highlighted_label": {},
+         "has_graduated_access": true,
+         "id": "VXNlcjo0MzE5MjA5MA==",
+         "is_blue_verified": true,
+         "legacy": {
+          "blocked_by": false,
+          "blocking": false,
+          "can_dm": true,
+          "can_media_tag": true,
+          "created_at": "Thu May 28 20:43:55 +0000 2009",
+          "default_profile": false,
+          "default_profile_image": false,
+          "description": "@RotoWire + @OddsJam | Chop wood, carry water | In Jalen Coker we trust | Konata Mumpfield is my favorite player | Great day to be great!",
+          "entities": {
+           "description": {},
+           "url": {
+            "urls": [
+             {
+              "display_url": "youtube.com/@ihartitz?si=H\u2026",
+              "expanded_url": "https://youtube.com/@ihartitz?si=HPB7vuwlNn2CAO87",
+              "indices": [
+               0,
+               23
+              ],
+              "url": "https://t.co/sgF9v0Ib0b"
+             }
+            ]
+           }
+          },
+          "fast_followers_count": 0,
+          "favourites_count": 145436,
+          "follow_request_sent": false,
+          "followed_by": false,
+          "followers_count": 240711,
+          "following": false,
+          "friends_count": 1592,
+          "has_custom_timelines": true,
+          "is_translator": false,
+          "listed_count": 4169,
+          "location": "Columbus, OH",
+          "media_count": 19722,
+          "muting": false,
+          "name": "Ian Hartitz",
+          "needs_phone_verification": false,
+          "normal_followers_count": 240711,
+          "notifications": false,
+          "pinned_tweet_ids_str": [
+           "2124901111584977025"
+          ],
+          "possibly_sensitive": false,
+          "profile_banner_url": "https://pbs.twimg.com/profile_banners/43192090/1720906603",
+          "profile_image_url_https": "https://pbs.twimg.com/profile_images/758008372549525504/dNk28IvA_normal.jpg",
+          "profile_interstitial_type": "",
+          "protected": false,
+          "screen_name": "Ihartitz",
+          "statuses_count": 87728,
+          "time_zone": "",
+          "translator_type": "none",
+          "url": "https://t.co/sgF9v0Ib0b",
+          "utc_offset": 0,
+          "verified": false,
+          "want_retweets": false,
+          "withheld_description": "",
+          "withheld_scope": ""
+         },
+         "professional": {
+          "category": [],
+          "professional_type": "Creator",
+          "rest_id": "1643289126379089921"
+         },
+         "profile_image_shape": "Circle",
+         "rest_id": "43192090",
+         "super_follow_eligible": false,
+         "super_followed_by": false,
+         "super_following": false,
+         "tipjar_settings": {
+          "is_enabled": true,
+          "venmo_handle": "ian-hartitz"
+         }
+        }
+       }
+      }
+     },
+     "display_url": "pic.x.com/ThEdry1P7R",
+     "expanded_url": "https://x.com/ihartitz/status/1467249729507663879/video/1",
+     "ext_media_availability": {
+      "status": "Available"
+     },
+     "id_str": "1467249696775278600",
+     "indices": [
+      80,
+      103
+     ],
+     "media_key": "7_1467249696775278600",
+     "media_results": {
+      "result": {
+       "media_key": "7_1467249696775278600"
+      }
+     },
+     "media_url_https": "https://pbs.twimg.com/ext_tw_video_thumb/1467249696775278600/pu/img/CV5XrYUqOcZABiVX.jpg",
+     "original_info": {
+      "focus_rects": [],
+      "height": 628,
+      "width": 1122
+     },
+     "sizes": {
+      "large": {
+       "h": 628,
+       "resize": "fit",
+       "w": 1122
+      },
+      "medium": {
+       "h": 628,
+       "resize": "fit",
+       "w": 1122
+      },
+      "small": {
+       "h": 381,
+       "resize": "fit",
+       "w": 680
+      },
+      "thumb": {
+       "h": 150,
+       "resize": "crop",
+       "w": 150
+      }
+     },
+     "source_status_id_str": "1467249729507663879",
+     "source_user_id_str": "43192090",
+     "type": "video",
+     "url": "https://t.co/ThEdry1P7R",
+     "video_info": {
+      "aspect_ratio": [
+       561,
+       314
+      ],
+      "duration_millis": 6264,
+      "variants": [
+       {
+        "content_type": "application/x-mpegURL",
+        "url": "https://video.twimg.com/ext_tw_video/1467249696775278600/pu/pl/JthQH9TIeCRF4c_C.m3u8?tag=12"
+       },
+       {
+        "bitrate": 256000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/ext_tw_video/1467249696775278600/pu/vid/482x270/dVKQmdMuLwy5vkR0.mp4?tag=12"
+       },
+       {
+        "bitrate": 832000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/ext_tw_video/1467249696775278600/pu/vid/642x360/-olTQdP6w-KlMzog.mp4?tag=12"
+       },
+       {
+        "bitrate": 2176000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/ext_tw_video/1467249696775278600/pu/vid/1122x628/gu-vKb5sfhBczXv5.mp4?tag=12"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "isRetweet": false,
+  "isQuote": false,
+  "media": [
+   "https://pbs.twimg.com/ext_tw_video_thumb/1467249696775278600/pu/img/CV5XrYUqOcZABiVX.jpg"
+  ],
+  "videos": [
+   {
+    "durationMillis": 6264,
+    "aspectRatio": [
+     561,
+     314
+    ],
+    "variants": [
+     {
+      "contentType": "application/x-mpegURL",
+      "url": "https://video.twimg.com/ext_tw_video/1467249696775278600/pu/pl/JthQH9TIeCRF4c_C.m3u8?tag=12"
+     },
+     {
+      "bitrate": 256000,
+      "contentType": "video/mp4",
+      "url": "https://video.twimg.com/ext_tw_video/1467249696775278600/pu/vid/482x270/dVKQmdMuLwy5vkR0.mp4?tag=12"
+     },
+     {
+      "bitrate": 832000,
+      "contentType": "video/mp4",
+      "url": "https://video.twimg.com/ext_tw_video/1467249696775278600/pu/vid/642x360/-olTQdP6w-KlMzog.mp4?tag=12"
+     },
+     {
+      "bitrate": 2176000,
+      "contentType": "video/mp4",
+      "url": "https://video.twimg.com/ext_tw_video/1467249696775278600/pu/vid/1122x628/gu-vKb5sfhBczXv5.mp4?tag=12"
+     }
+    ]
+   }
+  ],
+  "isConversationControlled": false
+ },
+ {
+  "type": "tweet",
+  "id": "2136975079074582715",
+  "url": "https://x.com/Ihartitz/status/2136975079074582715",
+  "twitterUrl": "https://twitter.com/Ihartitz/status/2136975079074582715",
+  "text": "Touching DJ Moore tribute from Anthony Richardson",
+  "fullText": "Touching DJ Moore tribute from Anthony Richardson",
+  "source": "",
+  "retweetCount": 2,
+  "replyCount": 1,
+  "likeCount": 232,
+  "quoteCount": 0,
+  "viewCount": 18893,
+  "createdAt": "Sat Dec 26 23:58:56 +0000 2026",
+  "lang": "en",
+  "bookmarkCount": 2,
+  "isReply": false,
+  "conversationId": "2136975079074582715",
+  "isPinned": false,
+  "author": {
+   "type": "user",
+   "userName": "Ihartitz",
+   "url": "https://x.com/Ihartitz",
+   "twitterUrl": "https://twitter.com/Ihartitz",
+   "id": "43192090",
+   "name": "Ian Hartitz",
+   "isVerified": false,
+   "isBlueVerified": true,
+   "profilePicture": "https://pbs.twimg.com/profile_images/758008372549525504/dNk28IvA_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/43192090/1720906603",
+   "description": "@RotoWire + @OddsJam | Chop wood, carry water | In Jalen Coker we trust | Konata Mumpfield is my favorite player | Great day to be great!",
+   "location": "Columbus, OH",
+   "followers": 240711,
+   "following": 1592,
+   "protected": false,
+   "status": "",
+   "canDm": true,
+   "canMediaTag": true,
+   "createdAt": "Thu May 28 20:43:55 +0000 2009",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "youtube.com/@ihartitz?si=H\u2026",
+       "expanded_url": "https://youtube.com/@ihartitz?si=HPB7vuwlNn2CAO87",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/sgF9v0Ib0b"
+      }
+     ]
+    }
+   },
+   "fastFollowersCount": 0,
+   "favouritesCount": 145436,
+   "hasCustomTimelines": true,
+   "isTranslator": false,
+   "mediaCount": 19722,
+   "statusesCount": 87728,
+   "affiliatesHighlightedLabel": {},
+   "possiblySensitive": false,
+   "pinnedTweetIds": [
+    "2124901111584977025"
+   ],
+   "professional": {
+    "category": [],
+    "professional_type": "Creator",
+    "rest_id": "1643289126379089921"
+   }
+  },
+  "extendedEntities": {},
+  "card": {},
+  "place": {},
+  "entities": {},
+  "isRetweet": false,
+  "isQuote": false,
+  "media": [],
+  "videos": [],
+  "isConversationControlled": false
+ },
+ {
+  "type": "tweet",
+  "id": "2136974119216218550",
+  "url": "https://x.com/Ihartitz/status/2136974119216218550",
+  "twitterUrl": "https://twitter.com/Ihartitz/status/2136974119216218550",
+  "text": "There\u2019s just something about Riley Leonard https://t.co/nqTxUJv9ja",
+  "fullText": "There\u2019s just something about Riley Leonard https://t.co/nqTxUJv9ja",
+  "source": "",
+  "retweetCount": 0,
+  "replyCount": 0,
+  "likeCount": 71,
+  "quoteCount": 0,
+  "viewCount": 14235,
+  "createdAt": "Sat Dec 26 23:55:07 +0000 2026",
+  "lang": "en",
+  "bookmarkCount": 1,
+  "isReply": false,
+  "conversationId": "2136974119216218550",
+  "possiblySensitive": false,
+  "isPinned": false,
+  "author": {
+   "type": "user",
+   "userName": "Ihartitz",
+   "url": "https://x.com/Ihartitz",
+   "twitterUrl": "https://twitter.com/Ihartitz",
+   "id": "43192090",
+   "name": "Ian Hartitz",
+   "isVerified": false,
+   "isBlueVerified": true,
+   "profilePicture": "https://pbs.twimg.com/profile_images/758008372549525504/dNk28IvA_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/43192090/1720906603",
+   "description": "@RotoWire + @OddsJam | Chop wood, carry water | In Jalen Coker we trust | Konata Mumpfield is my favorite player | Great day to be great!",
+   "location": "Columbus, OH",
+   "followers": 240711,
+   "following": 1592,
+   "protected": false,
+   "status": "",
+   "canDm": true,
+   "canMediaTag": true,
+   "createdAt": "Thu May 28 20:43:55 +0000 2009",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "youtube.com/@ihartitz?si=H\u2026",
+       "expanded_url": "https://youtube.com/@ihartitz?si=HPB7vuwlNn2CAO87",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/sgF9v0Ib0b"
+      }
+     ]
+    }
+   },
+   "fastFollowersCount": 0,
+   "favouritesCount": 145436,
+   "hasCustomTimelines": true,
+   "isTranslator": false,
+   "mediaCount": 19722,
+   "statusesCount": 87728,
+   "affiliatesHighlightedLabel": {},
+   "possiblySensitive": false,
+   "pinnedTweetIds": [
+    "2124901111584977025"
+   ],
+   "professional": {
+    "category": [],
+    "professional_type": "Creator",
+    "rest_id": "1643289126379089921"
+   }
+  },
+  "extendedEntities": {
+   "media": [
+    {
+     "display_url": "pic.x.com/nqTxUJv9ja",
+     "expanded_url": "https://x.com/Ihartitz/status/2136974119216218550/photo/1",
      "ext_media_availability": {
       "status": "Available"
      },
@@ -1414,67 +1328,347 @@
        "faces": []
       }
      },
-     "id_str": "2137169670750740480",
+     "id_str": "2136974115005190144",
      "indices": [
-      137,
-      160
+      43,
+      66
      ],
-     "media_key": "3_2137169670750740480",
+     "media_key": "3_2136974115005190144",
      "media_results": {
       "result": {
-       "media_key": "3_2137169670750740480"
+       "media_key": "3_2136974115005190144"
       }
      },
-     "media_url_https": "https://pbs.twimg.com/media/HajAfgnWIAAnHwo.jpg",
+     "media_url_https": "https://pbs.twimg.com/media/HagOoqsW0AAyjcY.jpg",
      "original_info": {
       "focus_rects": [
        {
-        "h": 2294,
-        "w": 4096,
+        "h": 441,
+        "w": 788,
         "x": 0,
+        "y": 770
+       },
+       {
+        "h": 788,
+        "w": 788,
+        "x": 0,
+        "y": 490
+       },
+       {
+        "h": 898,
+        "w": 788,
+        "x": 0,
+        "y": 380
+       },
+       {
+        "h": 1278,
+        "w": 639,
+        "x": 149,
         "y": 0
        },
        {
-        "h": 2731,
-        "w": 2731,
-        "x": 580,
-        "y": 0
-       },
-       {
-        "h": 2731,
-        "w": 2396,
-        "x": 747,
-        "y": 0
-       },
-       {
-        "h": 2731,
-        "w": 1366,
-        "x": 1262,
-        "y": 0
-       },
-       {
-        "h": 2731,
-        "w": 4096,
+        "h": 1278,
+        "w": 788,
         "x": 0,
         "y": 0
        }
       ],
-      "height": 2731,
-      "width": 4096
+      "height": 1278,
+      "width": 788
      },
      "sizes": {
       "large": {
-       "h": 1366,
+       "h": 1278,
        "resize": "fit",
-       "w": 2048
+       "w": 788
       },
       "medium": {
-       "h": 800,
+       "h": 1200,
        "resize": "fit",
-       "w": 1200
+       "w": 740
       },
       "small": {
-       "h": 453,
+       "h": 680,
+       "resize": "fit",
+       "w": 419
+      },
+      "thumb": {
+       "h": 150,
+       "resize": "crop",
+       "w": 150
+      }
+     },
+     "type": "photo",
+     "url": "https://t.co/nqTxUJv9ja"
+    }
+   ]
+  },
+  "card": {},
+  "place": {},
+  "entities": {
+   "media": [
+    {
+     "display_url": "pic.x.com/nqTxUJv9ja",
+     "expanded_url": "https://x.com/Ihartitz/status/2136974119216218550/photo/1",
+     "ext_media_availability": {
+      "status": "Available"
+     },
+     "features": {
+      "large": {
+       "faces": []
+      },
+      "medium": {
+       "faces": []
+      },
+      "orig": {
+       "faces": []
+      },
+      "small": {
+       "faces": []
+      }
+     },
+     "id_str": "2136974115005190144",
+     "indices": [
+      43,
+      66
+     ],
+     "media_key": "3_2136974115005190144",
+     "media_results": {
+      "result": {
+       "media_key": "3_2136974115005190144"
+      }
+     },
+     "media_url_https": "https://pbs.twimg.com/media/HagOoqsW0AAyjcY.jpg",
+     "original_info": {
+      "focus_rects": [
+       {
+        "h": 441,
+        "w": 788,
+        "x": 0,
+        "y": 770
+       },
+       {
+        "h": 788,
+        "w": 788,
+        "x": 0,
+        "y": 490
+       },
+       {
+        "h": 898,
+        "w": 788,
+        "x": 0,
+        "y": 380
+       },
+       {
+        "h": 1278,
+        "w": 639,
+        "x": 149,
+        "y": 0
+       },
+       {
+        "h": 1278,
+        "w": 788,
+        "x": 0,
+        "y": 0
+       }
+      ],
+      "height": 1278,
+      "width": 788
+     },
+     "sizes": {
+      "large": {
+       "h": 1278,
+       "resize": "fit",
+       "w": 788
+      },
+      "medium": {
+       "h": 1200,
+       "resize": "fit",
+       "w": 740
+      },
+      "small": {
+       "h": 680,
+       "resize": "fit",
+       "w": 419
+      },
+      "thumb": {
+       "h": 150,
+       "resize": "crop",
+       "w": 150
+      }
+     },
+     "type": "photo",
+     "url": "https://t.co/nqTxUJv9ja"
+    }
+   ]
+  },
+  "isRetweet": false,
+  "isQuote": false,
+  "media": [
+   "https://pbs.twimg.com/media/HagOoqsW0AAyjcY.jpg"
+  ],
+  "videos": [],
+  "isConversationControlled": false
+ },
+ {
+  "type": "tweet",
+  "id": "2136915877673214217",
+  "url": "https://x.com/Ihartitz/status/2136915877673214217",
+  "twitterUrl": "https://twitter.com/Ihartitz/status/2136915877673214217",
+  "text": "Very cool! https://t.co/qG3iogX9XH",
+  "fullText": "Very cool! https://t.co/qG3iogX9XH",
+  "source": "",
+  "retweetCount": 70,
+  "replyCount": 45,
+  "likeCount": 3419,
+  "quoteCount": 17,
+  "viewCount": 125390,
+  "createdAt": "Sat Dec 26 20:03:41 +0000 2026",
+  "lang": "en",
+  "bookmarkCount": 54,
+  "isReply": false,
+  "conversationId": "2136915877673214217",
+  "possiblySensitive": false,
+  "isPinned": false,
+  "author": {
+   "type": "user",
+   "userName": "Ihartitz",
+   "url": "https://x.com/Ihartitz",
+   "twitterUrl": "https://twitter.com/Ihartitz",
+   "id": "43192090",
+   "name": "Ian Hartitz",
+   "isVerified": false,
+   "isBlueVerified": true,
+   "profilePicture": "https://pbs.twimg.com/profile_images/758008372549525504/dNk28IvA_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/43192090/1720906603",
+   "description": "@RotoWire + @OddsJam | Chop wood, carry water | In Jalen Coker we trust | Konata Mumpfield is my favorite player | Great day to be great!",
+   "location": "Columbus, OH",
+   "followers": 240711,
+   "following": 1592,
+   "protected": false,
+   "status": "",
+   "canDm": true,
+   "canMediaTag": true,
+   "createdAt": "Thu May 28 20:43:55 +0000 2009",
+   "entities": {
+    "description": {},
+    "url": {
+     "urls": [
+      {
+       "display_url": "youtube.com/@ihartitz?si=H\u2026",
+       "expanded_url": "https://youtube.com/@ihartitz?si=HPB7vuwlNn2CAO87",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/sgF9v0Ib0b"
+      }
+     ]
+    }
+   },
+   "fastFollowersCount": 0,
+   "favouritesCount": 145436,
+   "hasCustomTimelines": true,
+   "isTranslator": false,
+   "mediaCount": 19722,
+   "statusesCount": 87728,
+   "affiliatesHighlightedLabel": {},
+   "possiblySensitive": false,
+   "pinnedTweetIds": [
+    "2124901111584977025"
+   ],
+   "professional": {
+    "category": [],
+    "professional_type": "Creator",
+    "rest_id": "1643289126379089921"
+   }
+  },
+  "extendedEntities": {
+   "media": [
+    {
+     "allow_download_status": {
+      "allow_download": true
+     },
+     "display_url": "pic.x.com/qG3iogX9XH",
+     "expanded_url": "https://x.com/Ihartitz/status/2136915877673214217/photo/1",
+     "ext_media_availability": {
+      "status": "Available"
+     },
+     "features": {
+      "large": {
+       "faces": []
+      },
+      "medium": {
+       "faces": []
+      },
+      "orig": {
+       "faces": []
+      },
+      "small": {
+       "faces": []
+      }
+     },
+     "id_str": "2136915872627179521",
+     "indices": [
+      11,
+      34
+     ],
+     "media_key": "3_2136915872627179521",
+     "media_results": {
+      "result": {
+       "media_key": "3_2136915872627179521"
+      }
+     },
+     "media_url_https": "https://pbs.twimg.com/media/HafZqg7WQAEHVz4.jpg",
+     "original_info": {
+      "focus_rects": [
+       {
+        "h": 655,
+        "w": 1170,
+        "x": 0,
+        "y": 345
+       },
+       {
+        "h": 1064,
+        "w": 1064,
+        "x": 0,
+        "y": 0
+       },
+       {
+        "h": 1064,
+        "w": 933,
+        "x": 0,
+        "y": 0
+       },
+       {
+        "h": 1064,
+        "w": 532,
+        "x": 114,
+        "y": 0
+       },
+       {
+        "h": 1064,
+        "w": 1170,
+        "x": 0,
+        "y": 0
+       }
+      ],
+      "height": 1064,
+      "width": 1170
+     },
+     "sizes": {
+      "large": {
+       "h": 1064,
+       "resize": "fit",
+       "w": 1170
+      },
+      "medium": {
+       "h": 1064,
+       "resize": "fit",
+       "w": 1170
+      },
+      "small": {
+       "h": 618,
        "resize": "fit",
        "w": 680
       },
@@ -1485,7 +1679,7 @@
       }
      },
      "type": "photo",
-     "url": "https://t.co/57TYMVLY4e"
+     "url": "https://t.co/qG3iogX9XH"
     }
    ]
   },
@@ -1497,8 +1691,8 @@
      "allow_download_status": {
       "allow_download": true
      },
-     "display_url": "pic.x.com/57TYMVLY4e",
-     "expanded_url": "https://x.com/UnderdogNFL/status/2137169735917748495/photo/1",
+     "display_url": "pic.x.com/qG3iogX9XH",
+     "expanded_url": "https://x.com/Ihartitz/status/2136915877673214217/photo/1",
      "ext_media_availability": {
       "status": "Available"
      },
@@ -1516,67 +1710,67 @@
        "faces": []
       }
      },
-     "id_str": "2137169670750740480",
+     "id_str": "2136915872627179521",
      "indices": [
-      137,
-      160
+      11,
+      34
      ],
-     "media_key": "3_2137169670750740480",
+     "media_key": "3_2136915872627179521",
      "media_results": {
       "result": {
-       "media_key": "3_2137169670750740480"
+       "media_key": "3_2136915872627179521"
       }
      },
-     "media_url_https": "https://pbs.twimg.com/media/HajAfgnWIAAnHwo.jpg",
+     "media_url_https": "https://pbs.twimg.com/media/HafZqg7WQAEHVz4.jpg",
      "original_info": {
       "focus_rects": [
        {
-        "h": 2294,
-        "w": 4096,
+        "h": 655,
+        "w": 1170,
+        "x": 0,
+        "y": 345
+       },
+       {
+        "h": 1064,
+        "w": 1064,
         "x": 0,
         "y": 0
        },
        {
-        "h": 2731,
-        "w": 2731,
-        "x": 580,
+        "h": 1064,
+        "w": 933,
+        "x": 0,
         "y": 0
        },
        {
-        "h": 2731,
-        "w": 2396,
-        "x": 747,
+        "h": 1064,
+        "w": 532,
+        "x": 114,
         "y": 0
        },
        {
-        "h": 2731,
-        "w": 1366,
-        "x": 1262,
-        "y": 0
-       },
-       {
-        "h": 2731,
-        "w": 4096,
+        "h": 1064,
+        "w": 1170,
         "x": 0,
         "y": 0
        }
       ],
-      "height": 2731,
-      "width": 4096
+      "height": 1064,
+      "width": 1170
      },
      "sizes": {
       "large": {
-       "h": 1366,
+       "h": 1064,
        "resize": "fit",
-       "w": 2048
+       "w": 1170
       },
       "medium": {
-       "h": 800,
+       "h": 1064,
        "resize": "fit",
-       "w": 1200
+       "w": 1170
       },
       "small": {
-       "h": 453,
+       "h": 618,
        "resize": "fit",
        "w": 680
       },
@@ -1587,105 +1781,89 @@
       }
      },
      "type": "photo",
-     "url": "https://t.co/57TYMVLY4e"
+     "url": "https://t.co/qG3iogX9XH"
     }
    ]
   },
   "isRetweet": false,
   "isQuote": false,
   "media": [
-   "https://pbs.twimg.com/media/HajAfgnWIAAnHwo.jpg"
+   "https://pbs.twimg.com/media/HafZqg7WQAEHVz4.jpg"
   ],
   "videos": [],
   "isConversationControlled": false
  },
  {
   "type": "tweet",
-  "id": "2137169138413883462",
-  "url": "https://x.com/UnderdogNFL/status/2137169138413883462",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2137169138413883462",
-  "text": "Schefter: Lamar Jackson (thumb) not expected to return this season.",
-  "fullText": "Schefter: Lamar Jackson (thumb) not expected to return this season.",
+  "id": "2136880712846291185",
+  "url": "https://x.com/Ihartitz/status/2136880712846291185",
+  "twitterUrl": "https://twitter.com/Ihartitz/status/2136880712846291185",
+  "text": "Rookie year Chris Herndon",
+  "fullText": "Rookie year Chris Herndon",
   "source": "",
-  "retweetCount": 20,
-  "replyCount": 32,
-  "likeCount": 382,
-  "quoteCount": 40,
-  "viewCount": 89849,
-  "createdAt": "Sun Dec 27 12:50:03 +0000 2026",
+  "retweetCount": 24,
+  "replyCount": 39,
+  "likeCount": 772,
+  "quoteCount": 4,
+  "viewCount": 49298,
+  "createdAt": "Sat Dec 26 17:43:57 +0000 2026",
   "lang": "en",
+  "quoteId": "2136835187291865494",
   "bookmarkCount": 7,
   "isReply": false,
-  "conversationId": "2137169138413883462",
+  "conversationId": "2136880712846291185",
   "isPinned": false,
   "author": {
    "type": "user",
-   "userName": "UnderdogNFL",
-   "url": "https://x.com/UnderdogNFL",
-   "twitterUrl": "https://twitter.com/UnderdogNFL",
-   "id": "1449054490062110725",
-   "name": "Underdog NFL",
+   "userName": "Ihartitz",
+   "url": "https://x.com/Ihartitz",
+   "twitterUrl": "https://twitter.com/Ihartitz",
+   "id": "43192090",
+   "name": "Ian Hartitz",
    "isVerified": false,
-   "verifiedType": "Business",
    "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
-   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
-   "location": "",
-   "followers": 442346,
-   "following": 13,
+   "profilePicture": "https://pbs.twimg.com/profile_images/758008372549525504/dNk28IvA_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/43192090/1720906603",
+   "description": "@RotoWire + @OddsJam | Chop wood, carry water | In Jalen Coker we trust | Konata Mumpfield is my favorite player | Great day to be great!",
+   "location": "Columbus, OH",
+   "followers": 240711,
+   "following": 1592,
    "protected": false,
    "status": "",
-   "canDm": false,
+   "canDm": true,
    "canMediaTag": true,
-   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
+   "createdAt": "Thu May 28 20:43:55 +0000 2009",
    "entities": {
     "description": {},
     "url": {
      "urls": [
       {
-       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
-       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
+       "display_url": "youtube.com/@ihartitz?si=H\u2026",
+       "expanded_url": "https://youtube.com/@ihartitz?si=HPB7vuwlNn2CAO87",
        "indices": [
         0,
         23
        ],
-       "url": "https://t.co/3wHuxASkII"
+       "url": "https://t.co/sgF9v0Ib0b"
       }
      ]
     }
    },
    "fastFollowersCount": 0,
-   "favouritesCount": 10,
-   "hasCustomTimelines": false,
+   "favouritesCount": 145436,
+   "hasCustomTimelines": true,
    "isTranslator": false,
-   "mediaCount": 6982,
-   "statusesCount": 39276,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/2136848224141123585/2vx_91sX_bigger.jpg"
-     },
-     "description": "Underdog",
-     "url": {
-      "url": "https://twitter.com/Underdog",
-      "urlType": "DeepLink",
-      "url_type": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel",
-     "user_label_type": "BusinessLabel",
-     "user_label_display_type": "Badge"
-    }
-   },
+   "mediaCount": 19722,
+   "statusesCount": 87728,
+   "affiliatesHighlightedLabel": {},
    "possiblySensitive": false,
    "pinnedTweetIds": [
-    "2137187070968037543"
+    "2124901111584977025"
    ],
    "professional": {
     "category": [],
-    "professional_type": "Business",
-    "rest_id": "2093064754826977383"
+    "professional_type": "Creator",
+    "rest_id": "1643289126379089921"
    }
   },
   "extendedEntities": {},
@@ -1693,205 +1871,62 @@
   "place": {},
   "entities": {},
   "isRetweet": false,
-  "isQuote": false,
-  "media": [],
-  "videos": [],
-  "isConversationControlled": false
- },
- {
-  "type": "tweet",
-  "id": "2137165361770266697",
-  "url": "https://x.com/UnderdogNFL/status/2137165361770266697",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2137165361770266697",
-  "text": "Rap: Drake Maye (fibula) \"likely\" to resume practicing next week.",
-  "fullText": "Rap: Drake Maye (fibula) \"likely\" to resume practicing next week.",
-  "source": "",
-  "retweetCount": 5,
-  "replyCount": 1,
-  "likeCount": 160,
-  "quoteCount": 4,
-  "viewCount": 64936,
-  "createdAt": "Sun Dec 27 12:35:03 +0000 2026",
-  "lang": "en",
-  "bookmarkCount": 4,
-  "isReply": false,
-  "conversationId": "2137165361770266697",
-  "isPinned": false,
-  "author": {
-   "type": "user",
-   "userName": "UnderdogNFL",
-   "url": "https://x.com/UnderdogNFL",
-   "twitterUrl": "https://twitter.com/UnderdogNFL",
-   "id": "1449054490062110725",
-   "name": "Underdog NFL",
-   "isVerified": false,
-   "verifiedType": "Business",
-   "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
-   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
-   "location": "",
-   "followers": 442346,
-   "following": 13,
-   "protected": false,
-   "status": "",
-   "canDm": false,
-   "canMediaTag": true,
-   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
-   "entities": {
-    "description": {},
-    "url": {
-     "urls": [
-      {
-       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
-       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
-       "indices": [
-        0,
-        23
-       ],
-       "url": "https://t.co/3wHuxASkII"
-      }
-     ]
+  "isQuote": true,
+  "quote": {
+   "type": "tweet",
+   "id": "2136835187291865494",
+   "text": "You can't say Gronk, Tony Gonzalez, or Travis Kelce. Your life is on the line and you need one catch. Which tight end are you throwing it to?",
+   "source": "",
+   "retweetCount": 25,
+   "replyCount": 1927,
+   "likeCount": 1095,
+   "quoteCount": 866,
+   "viewCount": 755474,
+   "createdAt": "Sat Dec 26 14:43:03 +0000 2026",
+   "lang": "en",
+   "bookmarkCount": 58,
+   "author": {
+    "type": "user",
+    "userName": "NickPerry8",
+    "url": "https://x.com/NickPerry8",
+    "twitterUrl": "https://twitter.com/NickPerry8",
+    "id": "194738361",
+    "name": "Nick Perry",
+    "isVerified": false,
+    "isBlueVerified": true,
+    "profilePicture": "https://pbs.twimg.com/profile_images/1497750326081949701/OQFrqOOk_normal.jpg",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/194738361/1798170044",
+    "description": "Daily sports debates and tough \"pick one\" questions across NFL, college football, NBA, MLB, boxing, and pro wrestling.",
+    "location": "United States",
+    "followers": 16576,
+    "following": 15318,
+    "protected": false,
+    "status": "",
+    "canDm": true,
+    "canMediaTag": false,
+    "createdAt": "Fri Sep 24 21:57:34 +0000 2010",
+    "entities": {
+     "description": {}
+    },
+    "fastFollowersCount": 0,
+    "favouritesCount": 51940,
+    "hasCustomTimelines": true,
+    "isTranslator": false,
+    "mediaCount": 3593,
+    "statusesCount": 26197,
+    "affiliatesHighlightedLabel": {},
+    "possiblySensitive": false,
+    "professional": {
+     "category": [],
+     "professional_type": "Business",
+     "rest_id": "1517320605858766855"
     }
    },
-   "fastFollowersCount": 0,
-   "favouritesCount": 10,
-   "hasCustomTimelines": false,
-   "isTranslator": false,
-   "mediaCount": 6982,
-   "statusesCount": 39276,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/2136848224141123585/2vx_91sX_bigger.jpg"
-     },
-     "description": "Underdog",
-     "url": {
-      "url": "https://twitter.com/Underdog",
-      "urlType": "DeepLink",
-      "url_type": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel",
-     "user_label_type": "BusinessLabel",
-     "user_label_display_type": "Badge"
-    }
-   },
-   "possiblySensitive": false,
-   "pinnedTweetIds": [
-    "2137187070968037543"
-   ],
-   "professional": {
-    "category": [],
-    "professional_type": "Business",
-    "rest_id": "2093064754826977383"
-   }
+   "extendedEntities": {},
+   "card": {},
+   "place": {},
+   "entities": {}
   },
-  "extendedEntities": {},
-  "card": {},
-  "place": {},
-  "entities": {},
-  "isRetweet": false,
-  "isQuote": false,
-  "media": [],
-  "videos": [],
-  "isConversationControlled": false
- },
- {
-  "type": "tweet",
-  "id": "2137161532412690636",
-  "url": "https://x.com/UnderdogNFL/status/2137161532412690636",
-  "twitterUrl": "https://twitter.com/UnderdogNFL/status/2137161532412690636",
-  "text": "Rap: Some Steelers players felt Mike McCarthy froze while trying to call a play in OT last week.\n\nMcCarthy was receiving clock management advice from assistant Tim Berbenich.",
-  "fullText": "Rap: Some Steelers players felt Mike McCarthy froze while trying to call a play in OT last week.\n\nMcCarthy was receiving clock management advice from assistant Tim Berbenich.",
-  "source": "",
-  "retweetCount": 23,
-  "replyCount": 26,
-  "likeCount": 691,
-  "quoteCount": 13,
-  "viewCount": 90183,
-  "createdAt": "Sun Dec 27 12:19:50 +0000 2026",
-  "lang": "en",
-  "bookmarkCount": 31,
-  "isReply": false,
-  "conversationId": "2137161532412690636",
-  "isPinned": false,
-  "author": {
-   "type": "user",
-   "userName": "UnderdogNFL",
-   "url": "https://x.com/UnderdogNFL",
-   "twitterUrl": "https://twitter.com/UnderdogNFL",
-   "id": "1449054490062110725",
-   "name": "Underdog NFL",
-   "isVerified": false,
-   "verifiedType": "Business",
-   "isBlueVerified": true,
-   "profilePicture": "https://pbs.twimg.com/profile_images/2089376088556494848/6qJjQx5n_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/1449054490062110725/1786981064",
-   "description": "Breaking NFL news and storylines. Pick a side on @Underdog.",
-   "location": "",
-   "followers": 442346,
-   "following": 13,
-   "protected": false,
-   "status": "",
-   "canDm": false,
-   "canMediaTag": true,
-   "createdAt": "Fri Oct 15 16:48:15 +0000 2021",
-   "entities": {
-    "description": {},
-    "url": {
-     "urls": [
-      {
-       "display_url": "underdogfantasy.onelink.me/vgwg/UDNFL",
-       "expanded_url": "https://underdogfantasy.onelink.me/vgwg/UDNFL",
-       "indices": [
-        0,
-        23
-       ],
-       "url": "https://t.co/3wHuxASkII"
-      }
-     ]
-    }
-   },
-   "fastFollowersCount": 0,
-   "favouritesCount": 10,
-   "hasCustomTimelines": false,
-   "isTranslator": false,
-   "mediaCount": 6982,
-   "statusesCount": 39276,
-   "affiliatesHighlightedLabel": {
-    "label": {
-     "badge": {
-      "url": "https://pbs.twimg.com/profile_images/2136848224141123585/2vx_91sX_bigger.jpg"
-     },
-     "description": "Underdog",
-     "url": {
-      "url": "https://twitter.com/Underdog",
-      "urlType": "DeepLink",
-      "url_type": "DeepLink"
-     },
-     "userLabelDisplayType": "Badge",
-     "userLabelType": "BusinessLabel",
-     "user_label_type": "BusinessLabel",
-     "user_label_display_type": "Badge"
-    }
-   },
-   "possiblySensitive": false,
-   "pinnedTweetIds": [
-    "2137187070968037543"
-   ],
-   "professional": {
-    "category": [],
-    "professional_type": "Business",
-    "rest_id": "2093064754826977383"
-   }
-  },
-  "extendedEntities": {},
-  "card": {},
-  "place": {},
-  "entities": {},
-  "isRetweet": false,
-  "isQuote": false,
   "media": [],
   "videos": [],
   "isConversationControlled": false
