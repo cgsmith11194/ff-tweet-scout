@@ -1,0 +1,117 @@
+{
+ "captured_at": "2026-12-31",
+ "games": [
+  {
+   "game": "BAL @ CIN",
+   "date": "2027-01-01T01:15Z",
+   "spread": "CIN -11.5",
+   "over_under": 51.5,
+   "provider": "DraftKings"
+  },
+  {
+   "game": "WSH @ JAX",
+   "date": "2027-01-02T21:30Z",
+   "spread": "JAX -6.5",
+   "over_under": 43.5,
+   "provider": "DraftKings"
+  },
+  {
+   "game": "KC @ LAC",
+   "date": "2027-01-03T01:00Z",
+   "spread": "KC -7.5",
+   "over_under": 43.5,
+   "provider": "DraftKings"
+  },
+  {
+   "game": "NO @ ATL",
+   "date": "2027-01-03T18:00Z",
+   "spread": "NO -2.5",
+   "over_under": 45.5,
+   "provider": "DraftKings"
+  },
+  {
+   "game": "IND @ CLE",
+   "date": "2027-01-03T18:00Z",
+   "spread": "CLE -6",
+   "over_under": 40.5,
+   "provider": "DraftKings"
+  },
+  {
+   "game": "NYG @ DAL",
+   "date": "2027-01-03T18:00Z",
+   "spread": "DAL -3",
+   "over_under": 53.5,
+   "provider": "DraftKings"
+  },
+  {
+   "game": "PIT @ TEN",
+   "date": "2027-01-03T18:00Z",
+   "spread": "PIT -2.5",
+   "over_under": 38.5,
+   "provider": "DraftKings"
+  },
+  {
+   "game": "BUF @ MIA",
+   "date": "2027-01-03T18:00Z",
+   "spread": "BUF -15.5",
+   "over_under": 43.5,
+   "provider": "DraftKings"
+  },
+  {
+   "game": "MIN @ NYJ",
+   "date": "2027-01-03T18:00Z",
+   "spread": "MIN -4.5",
+   "over_under": 38.5,
+   "provider": "DraftKings"
+  },
+  {
+   "game": "LAR @ TB",
+   "date": "2027-01-03T18:00Z",
+   "spread": "LAR -3.5",
+   "over_under": 40.5,
+   "provider": "DraftKings"
+  },
+  {
+   "game": "SEA @ CAR",
+   "date": "2027-01-03T18:00Z",
+   "spread": "SEA -3.5",
+   "over_under": 45.5,
+   "provider": "DraftKings"
+  },
+  {
+   "game": "LV @ ARI",
+   "date": "2027-01-03T21:05Z",
+   "spread": "LV -5.5",
+   "over_under": 46.5,
+   "provider": "DraftKings"
+  },
+  {
+   "game": "DET @ CHI",
+   "date": "2027-01-03T21:25Z",
+   "spread": "CHI -5.5",
+   "over_under": 50.5,
+   "provider": "DraftKings"
+  },
+  {
+   "game": "PHI @ SF",
+   "date": "2027-01-03T21:25Z",
+   "spread": "SF -16.5",
+   "over_under": 41.5,
+   "provider": "DraftKings"
+  },
+  {
+   "game": "DEN @ NE",
+   "date": "2027-01-04T01:20Z",
+   "spread": "DEN -2.5",
+   "over_under": 38.5,
+   "provider": "DraftKings"
+  },
+  {
+   "game": "HOU @ GB",
+   "date": "2027-01-05T01:15Z",
+   "spread": "GB -3.5",
+   "over_under": 41.5,
+   "provider": "DraftKings"
+  }
+ ]
+}
